@@ -36,6 +36,19 @@ const MUSIC_TRACKS = [
   }
 ];
 
+// Fun poke: one short cinema break after every 20 study cards. The list rotates
+// so the break changes each time; these are the exact reels from the preview.
+const CINEMA_REELS = [
+  { shortcode: 'Dd9qDGZzoF0', label: 'Dune' },
+  { shortcode: 'Dfh03r-tgAa', label: 'Dune' },
+  { shortcode: 'Df4-QJ9olLx', label: 'Doomsday' },
+  { shortcode: 'DgGCWssuTwj', label: 'Doomsday' },
+  { shortcode: 'DejIKD_o18j', label: 'Doomsday' }
+];
+const CINEMA_EVERY = 20;
+let cinemaSerial = 0;
+let cinemaEmbedLoading = false;
+
 // Progressive subtitle state for the reel transcript.
 let subtitleUnits = [];
 let subtitleCurrentIndex = -1;
@@ -352,6 +365,9 @@ function positionForFeed(feedKey = currentFeedKey()) {
 }
 
 function rememberPosition(card) {
+  // A cinema break has no source atom to anchor; leaving it out keeps restore
+  // pointing at the last real study card.
+  if (isCinemaCard(card)) return;
   // For carousel cards, use the current slide's atoms
   const currentAtoms = card.isMultiSlide ? card.groups[card.currentSlide] : card.groups[0];
   const position = {
@@ -933,6 +949,119 @@ function buildCardElement(entry, atoms, index, total, continuation = false) {
   return article;
 }
 
+function isCinemaCard(card) {
+  return card?.entry?.kind === 'cinema';
+}
+
+function makeCinemaCard(index, previous, next) {
+  const reel = CINEMA_REELS[cinemaSerial % CINEMA_REELS.length];
+  const id = `cinema-${cinemaSerial}`;
+  cinemaSerial += 1;
+  const url = `https://www.instagram.com/reel/${reel.shortcode}/`;
+  // Inherit the surrounding unit so a unit-filtered feed stays pure, and pick
+  // a skin neither neighbour wears so the no-adjacent-repeat rule still holds.
+  const neighborSkins = [previous?.presentation?.skin, next?.presentation?.skin].filter(Boolean);
+  const skin = SKIN_IDS.find(item => !neighborSkins.includes(item)) || SKIN_IDS[0];
+  const unit = previous?.entry?.unit ?? state.unit;
+  return {
+    key: id,
+    entry: {
+      id,
+      kind: 'cinema',
+      title: `${reel.label} reel`,
+      unit,
+      unitTitle: previous?.entry?.unitTitle || 'Bonus',
+      sourceUrl: url
+    },
+    entryIndex: index,
+    groups: [[]],
+    isMultiSlide: false,
+    currentSlide: 0,
+    presentation: { skin, layout: 'caption' },
+    narratorVoice: null,
+    cinema: { ...reel, url }
+  };
+}
+
+function buildCinemaCardElement(card, index) {
+  const reel = card.cinema;
+  const article = document.createElement('article');
+  article.className = 'reel-card reel-card--cinema';
+  article.dataset.entryId = card.entry.id;
+  article.dataset.cardIndex = String(index);
+  article.dataset.kind = 'cinema';
+  article.dataset.unit = String(card.entry.unit);
+  article.dataset.mode = 'cinema';
+  article.innerHTML = `
+    <nav class="reel-card__navigation cinema-nav" aria-label="Card navigation">
+      <button class="reel-navigation-button" type="button" data-action="previous" aria-label="Previous card" title="Previous card (Up)">
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="m6 14 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="reel-navigation-button cinema-expand" type="button" data-action="expand" aria-label="Expand to fullscreen" title="Fullscreen (F)">
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="reel-navigation-button" type="button" data-action="next" aria-label="Next card" title="Next card (Down)">
+        <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="m6 10 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </nav>
+    <div class="reel-card__body cinema-embed" tabindex="0" aria-label="${escapeHtml(reel.label)} Instagram reel" role="region">
+      <blockquote class="instagram-media" data-instgrm-permalink="${reel.url}" data-instgrm-version="14" data-instgrm-captioned>
+        <a href="${reel.url}">View this reel on Instagram</a>
+      </blockquote>
+    </div>
+    <footer class="reel-card__footer cinema-footer">
+      <div class="reel-card__source-row">
+        <a class="reel-source-link" href="${reel.url}" target="_blank" rel="noopener">Open on Instagram</a>
+        <span class="reel-state">Bonus</span>
+      </div>
+    </footer>
+  `;
+  return article;
+}
+
+// Instagram replaces the blockquote with its iframe once embed.js is loaded.
+// Tests can provide a process() stub so no third-party script or iframe loads.
+function activateCinemaEmbed() {
+  if (window.instgrm?.Embeds?.process) {
+    window.instgrm.Embeds.process();
+    return;
+  }
+  if (cinemaEmbedLoading) return;
+  cinemaEmbedLoading = true;
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.instagram.com/embed.js';
+  script.onload = () => {
+    cinemaEmbedLoading = false;
+    window.instgrm?.Embeds?.process?.();
+  };
+  script.onerror = () => { cinemaEmbedLoading = false; };
+  document.head.appendChild(script);
+}
+
+// Stop Instagram iframe playback by blanking its src. Store the original src
+// on the element so we can restore it when the card becomes active again.
+function deactivateCinemaEmbed(card) {
+  if (!card?.element) return;
+  const iframe = card.element.querySelector('.cinema-embed iframe');
+  if (iframe) {
+    // Save current src if not already saved
+    if (iframe.src && iframe.src !== 'about:blank') {
+      iframe.dataset.embedSrc = iframe.src;
+    }
+    iframe.src = 'about:blank';
+  }
+}
+
+// Restore the Instagram iframe src after it was blanked by deactivateCinemaEmbed.
+function restoreCinemaEmbed(card) {
+  if (!card?.element) return;
+  const iframe = card.element.querySelector('.cinema-embed iframe');
+  if (iframe && iframe.dataset.embedSrc) {
+    iframe.src = iframe.dataset.embedSrc;
+  }
+}
+
 function ensureMeasurementCard() {
   if (measurementCard) return measurementCard;
   measurementCard = document.createElement('article');
@@ -1343,12 +1472,25 @@ function buildFeed({ restore = null, speak = false, markSeen = true, persistPosi
     });
   });
 
+  // Insert cinema breaks after every 20 study cards. Count study cards only so
+  // filtering and shuffling never change the rhythm or duplicate a break.
+  const studyCards = cards;
+  cards = [];
+  studyCards.forEach((card, index) => {
+    cards.push(card);
+    if ((index + 1) % CINEMA_EVERY === 0) {
+      cards.push(makeCinemaCard(cards.length, card, studyCards[index + 1]));
+    }
+  });
+
   elements.cardTrack.replaceChildren();
   cards.forEach((card, index) => {
-    // Use carousel card for multi-slide entries, regular card for single-slide
-    const element = card.isMultiSlide
-      ? buildCarouselCardElement(card.entry, card.groups, index, total)
-      : buildCardElement(card.entry, card.groups[0], index, total, false);
+    // Cinema breaks use their own shell; study cards keep carousel/regular.
+    const element = isCinemaCard(card)
+      ? buildCinemaCardElement(card, index)
+      : card.isMultiSlide
+        ? buildCarouselCardElement(card.entry, card.groups, index, total)
+        : buildCardElement(card.entry, card.groups[0], index, total, false);
     element.dataset.cardKey = card.key;
     element.dataset.skin = card.presentation.skin;
     element.dataset.layout = card.presentation.layout;
@@ -1487,7 +1629,7 @@ function updateProgressUi() {
 }
 
 function updateCardState(card) {
-  if (!card?.element) return;
+  if (!card?.element || isCinemaCard(card)) return;
   const seen = stateSet('seen').has(card.entry.id);
   const done = stateSet('done').has(card.entry.id);
   const saved = stateSet('saved').has(card.entry.id);
@@ -1526,14 +1668,14 @@ function updateCurrentCard({ speak = false, markSeen = true, persistPosition = t
     item.element.querySelector('[data-action="next"]').disabled = index === cards.length - 1;
   });
 
-  if (markSeen) {
+  if (markSeen && !isCinemaCard(card)) {
     const seen = stateSet('seen');
     if (!seen.has(card.entry.id)) stateChanged = true;
     seen.add(card.entry.id);
     state.seen = [...seen];
   }
 
-  if (persistPosition) {
+  if (persistPosition && !isCinemaCard(card)) {
     rememberPosition(card);
     stateChanged = true;
   }
@@ -1546,10 +1688,16 @@ function updateCurrentCard({ speak = false, markSeen = true, persistPosition = t
   renderAiTranscript(card);
 
   if (elements.cardAnnouncement) {
-    const label = card.entry.kind === 'question' ? card.entry.questionText : card.entry.title;
+    const label = isCinemaCard(card)
+      ? `${card.cinema.label} cinema break`
+      : card.entry.kind === 'question' ? card.entry.questionText : card.entry.title;
     elements.cardAnnouncement.textContent = `${label}. Card ${currentIndex + 1} of ${cards.length}.`;
   }
 
+  if (isCinemaCard(card)) {
+    restoreCinemaEmbed(card);
+    activateCinemaEmbed();
+  }
   if (speak && hasUserGesture && !state.muted) playCurrentAudio();
 }
 
@@ -1604,6 +1752,7 @@ function goTo(index, { speak = true } = {}) {
   const moveFocus = Boolean(previousCard?.element?.contains(document.activeElement));
   stopCurrentAudio();
   abortAiPrefetches();
+  if (isCinemaCard(previousCard)) deactivateCinemaEmbed(previousCard);
   currentIndex = clamp(index, 0, cards.length - 1);
   updateCurrentCard({ speak });
   prefetchNarrationAround(currentIndex, 2);
@@ -2376,6 +2525,14 @@ function playCurrentAudio() {
   const card = cards[currentIndex];
   if (!card) return;
 
+  if (isCinemaCard(card)) {
+    // The reel owns its own sound. Never narrate a card with no transcript.
+    stopCurrentAudio();
+    clearSubtitle();
+    elements.audioStatus.textContent = 'Cinema break · play the reel in the embed.';
+    return;
+  }
+
   if (card.element.dataset.mode === 'visual') {
     // The one visual card keeps its music bed and has no narration.
     stopSpeech();
@@ -2399,7 +2556,7 @@ function stopCurrentAudio() {
 
 function updatePlayControls() {
   const card = cards[currentIndex];
-  if (!card) return;
+  if (!card || isCinemaCard(card)) return;
   const button = card.element.querySelector('[data-action="play"]');
   const label = button.querySelector('[data-play-label]');
   const icon = button.querySelector('[data-play-icon]');
@@ -2624,7 +2781,7 @@ function showPlaybackFeedback(icon, label = '') {
 function togglePlayback() {
   markGesture();
   const card = cards[currentIndex];
-  if (!card) return;
+  if (!card || isCinemaCard(card)) return;
 
   if (card.element.dataset.mode === 'visual') {
     const wasPaused = elements.musicPlayer.paused;
@@ -2990,6 +3147,7 @@ function isBlankCardTap(event) {
   if (!body) return false;
 
   const card = body.closest('.reel-card');
+  if (card?.dataset.kind === 'cinema') return false;
   const isVisual = card?.dataset.mode === 'visual';
 
   // If the click is directly on the body element (not a child), allow it
@@ -3178,6 +3336,12 @@ function bindControls() {
         cardPointerStart = null;
         return;
       }
+      if (action === 'expand') {
+        const embed = card.element?.querySelector('.cinema-embed');
+        if (embed?.requestFullscreen) embed.requestFullscreen();
+        cardPointerStart = null;
+        return;
+      }
       cardPointerStart = null;
       return;
     }
@@ -3336,17 +3500,26 @@ function bindControls() {
     }
     if (key === 's') {
       event.preventDefault();
-      toggleState('saved', cards[currentIndex].entry.id);
+      if (!isCinemaCard(cards[currentIndex])) toggleState('saved', cards[currentIndex].entry.id);
       return;
     }
     if (key === 'd') {
       event.preventDefault();
-      toggleState('done', cards[currentIndex].entry.id);
+      if (!isCinemaCard(cards[currentIndex])) toggleState('done', cards[currentIndex].entry.id);
       return;
     }
     if (key === 'm') {
       event.preventDefault();
       toggleMute();
+      return;
+    }
+    if (key === 'f') {
+      event.preventDefault();
+      const card = cards[currentIndex];
+      if (isCinemaCard(card)) {
+        const embed = card.element?.querySelector('.cinema-embed');
+        if (embed?.requestFullscreen) embed.requestFullscreen();
+      }
       return;
     }
   });

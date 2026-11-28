@@ -861,6 +861,104 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   margin-bottom: 0;
 }
 
+/* Cinema break: immersive full-bleed reel. The embed script replaces the
+   blockquote with an iframe. We size the iframe to fill the card body. */
+.reel-card--cinema {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.reel-card--cinema .cinema-nav {
+  flex-shrink: 0;
+}
+
+.reel-card--cinema .cinema-embed {
+  flex: 1 1 auto;
+  min-height: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 0;
+  background: #000;
+}
+
+.reel-card--cinema .cinema-footer {
+  flex-shrink: 0;
+}
+
+.reel-card--cinema .cinema-embed .instagram-media {
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: transparent !important;
+  font-size: 0;
+  height: 100% !important;
+}
+
+.reel-card--cinema .cinema-embed iframe {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  border-radius: 0 !important;
+  border: 0 !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+}
+
+/* Navigation: prev | expand | next (centered expand) */
+.reel-card--cinema .cinema-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  gap: 8px;
+  background: linear-gradient(180deg, transparent, rgba(0,0,0,0.35));
+  backdrop-filter: blur(4px);
+}
+.reel-card--cinema .cinema-nav .reel-navigation-button {
+  color: #fff;
+  background: rgba(0,0,0,0.35);
+  border: 0;
+  border-radius: 999px;
+  padding: 6px;
+  display: grid;
+  place-items: center;
+}
+.reel-card--cinema .cinema-nav .reel-navigation-button:hover,
+.reel-card--cinema .cinema-nav .reel-navigation-button:focus {
+  background: rgba(0,0,0,0.55);
+}
+
+/* Footer minimal: only source link */
+.reel-card--cinema .cinema-footer {
+  display: flex;
+  justify-content: center;
+  padding: 8px 12px;
+  background: linear-gradient(0deg, rgba(0,0,0,0.45), transparent);
+  backdrop-filter: blur(4px);
+}
+.reel-card--cinema .cinema-footer .reel-source-link {
+  color: #fff;
+  font-size: 0.75rem;
+  text-decoration: none;
+  opacity: 0.9;
+}
+.reel-card--cinema .cinema-footer .reel-source-link:hover {
+  opacity: 1;
+  text-decoration: underline;
+}
+.reel-card--cinema .cinema-footer .reel-state {
+  display: none;
+}
+
 .reel-card__body .reel-list {
   margin: 0 0 11px;
   padding-left: 1.3em;

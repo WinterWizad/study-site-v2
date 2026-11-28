@@ -289,6 +289,8 @@ function startServer() {
   }));
 
   await context.addInitScript(() => {
+    // Cinema breaks must not fetch Instagram's embed script in the suite.
+    window.instgrm = { Embeds: { process() {} } };
     const log = {
       speaks: [],
       speechEvents: [],
@@ -2386,12 +2388,85 @@ function startServer() {
     check('Migrated last position carries the BI feed key', migratedState.lastPosition?.feedKey === 'ordered|bi|all|all', JSON.stringify(migratedState.lastPosition));
     await migrationContext.close();
 
+    // Cinema breaks: one inline poke every 20 study cards. Instagram's embed
+    // is stubbed so no third-party script or iframe loads during the suite.
+    const cinemaContext = await browser.newContext({ viewport: { width: 390, height: 844 } });
+    await cinemaContext.addInitScript(() => {
+      localStorage.setItem('quickReels.state.v1', JSON.stringify({
+        version: 1, seen: [], done: [], saved: [], lastPosition: null, positions: {},
+        voice: 'random', narratorVersion: 3, speechRate: 1, shuffleSeed: 541385059,
+        order: 'ordered', unit: 'all', subject: 'bi', savedOnly: false,
+        musicVolume: 0.28, muted: true, subtitlesEnabled: true
+      }));
+      window.__embedProcessCalls = 0;
+      window.instgrm = { Embeds: { process: () => { window.__embedProcessCalls += 1; } } };
+      window.__speech = [];
+      Object.defineProperty(window, 'speechSynthesis', { configurable: true, value: {
+        getVoices: () => [], cancel() {}, pause() {}, resume() {},
+        speak(utterance) { window.__speech.push(utterance.text || ''); }, addEventListener() {}
+      } });
+    });
+    const cinemaPage = await cinemaContext.newPage();
+    const cinemaErrors = [];
+    cinemaPage.on('console', message => { if (message.type() === 'error') cinemaErrors.push(message.text()); });
+    cinemaPage.on('pageerror', error => cinemaErrors.push(error.message));
+    await cinemaPage.goto(`${baseUrl}/reels/`, { waitUntil: 'domcontentloaded', timeout: 30000 });
+    await waitForFeed(cinemaPage);
+    const cinemaLayout = await cinemaPage.evaluate(() => {
+      const cards = [...document.querySelectorAll('#cardTrack .reel-card:not(.reel-measure)')];
+      const positions = [];
+      let studyBefore = 0;
+      cards.forEach((element, index) => {
+        if (element.dataset.kind === 'cinema') positions.push({ index, studyBefore });
+        else studyBefore += 1;
+      });
+      const pokes = positions.map(position => cards[position.index]);
+      return {
+        study: studyBefore,
+        count: pokes.length,
+        positions,
+        permalinks: pokes.map(card => card.querySelector('.instagram-media')?.dataset.instgrmPermalink),
+        linked: pokes.every(card => Boolean(card.querySelector('.instagram-media a[href]'))),
+        hasPlay: pokes.some(card => card.querySelector('[data-action="play"]')),
+        hasDoneSave: pokes.some(card => card.querySelector('[data-action="done"], [data-action="save"]')),
+        hasNav: pokes.every(card => card.querySelector('[data-action="previous"]') && card.querySelector('[data-action="next"]')),
+        overflows: pokes.map(card => { const body = card.querySelector('.reel-card__body'); return body.scrollHeight - body.clientHeight; })
+      };
+    });
+    check('A cinema break sits after every 20 study cards', cinemaLayout.count === Math.floor(cinemaLayout.study / 20), JSON.stringify(cinemaLayout.positions));
+    check('Cinema breaks follow the study-card count, not the padded index', cinemaLayout.positions.every(position => position.studyBefore % 20 === 0), JSON.stringify(cinemaLayout.positions));
+    check('Cinema breaks rotate the five source reels', new Set(cinemaLayout.permalinks).size === 5, JSON.stringify(cinemaLayout.permalinks));
+    check('Each cinema blockquote links to its Instagram reel', cinemaLayout.linked);
+    check('A cinema break has no narration or progress controls', !cinemaLayout.hasPlay && !cinemaLayout.hasDoneSave);
+    check('A cinema break keeps previous/next navigation', cinemaLayout.hasNav);
+    check('Cinema bodies fit without overflow', cinemaLayout.overflows.every(value => value <= 2), JSON.stringify(cinemaLayout.overflows));
+
+    await activateCard(cinemaPage, `[data-card-index="${cinemaLayout.positions[0].index}"][data-kind="cinema"]`);
+    await cinemaPage.waitForTimeout(200);
+    await cinemaPage.keyboard.press('Space');
+    await cinemaPage.waitForTimeout(200);
+    const cinemaAfter = await cinemaPage.evaluate(() => ({
+      kind: document.querySelector('.reel-card[aria-hidden="false"]')?.dataset.kind,
+      speech: window.__speech.length,
+      embedCalls: window.__embedProcessCalls,
+      scripts: document.querySelectorAll('script[src*="instagram.com/embed.js"]').length,
+      seen: JSON.parse(localStorage.getItem('quickReels.state.v1')).seen
+    }));
+    check('A cinema break becomes the active card', cinemaAfter.kind === 'cinema', cinemaAfter.kind);
+    check('Activating a cinema break runs the embed without a script load', cinemaAfter.embedCalls > 0 && cinemaAfter.scripts === 0, JSON.stringify(cinemaAfter));
+    check('Space on a cinema break speaks nothing', cinemaAfter.speech === 0, String(cinemaAfter.speech));
+    check('A cinema break adds no progress entry', !cinemaAfter.seen.some(id => String(id).startsWith('cinema-')), JSON.stringify(cinemaAfter.seen));
+    check('Cinema breaks produce no browser errors', cinemaErrors.length === 0, cinemaErrors.join(' | '));
+    await cinemaContext.close();
+
     // Mobile swipe (Phase 1). Real touch events go through CDP so the browser's
     // touch-action decision is exercised, not just the JS pointer handlers.
     const swipeContext = await browser.newContext({
       viewport: { width: 390, height: 640 }, hasTouch: true, isMobile: true
     });
     await swipeContext.addInitScript(() => {
+      // Cinema breaks must not fetch Instagram's embed script in the suite.
+      window.instgrm = { Embeds: { process() {} } };
       localStorage.setItem('quickReels.state.v1', JSON.stringify({
         version: 1,
         seen: [], done: [], saved: [], lastPosition: null, positions: {},
