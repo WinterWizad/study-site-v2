@@ -166,6 +166,11 @@ const SWIPE_RUBBER_BAND = 0.3;
 const SWIPE_VELOCITY_WINDOW_MS = 100;
 const SWIPE_SNAP_TIMEOUT_MS = 700;
 
+// Carousel horizontal swipe constants
+const CAROUSEL_SWIPE_COMMIT_RATIO = 0.25;
+const CAROUSEL_SWIPE_COMMIT_VELOCITY = 0.5; // px per ms
+const CAROUSEL_RUBBER_BAND = 0.25;
+
 let currentRestore = null;
 let cardPointerStart = null;
 let swipeState = null;
@@ -867,18 +872,16 @@ function buildCarouselCardElement(entry, allGroups, index, total) {
   article.dataset.unit = String(entry.unit);
   article.dataset.mode = allGroups[0].some(atom => atom.part?.type === 'visual') ? 'visual' : 'text';
   
-  // Build slides for carousel
+  // Build slides for carousel — all slides rendered, track uses transform
   const slidesHtml = allGroups.map((atoms, slideIndex) => {
     const continuation = slideIndex > 0;
-    const isActive = slideIndex === initialSlide;
-    
     return `
-      <div class="reel-carousel__slide${isActive ? ' reel-carousel__slide--active' : ''}" 
+      <div class="reel-carousel__slide" 
            data-slide-index="${slideIndex}" 
            role="group" 
            aria-roledescription="slide" 
            aria-label="${allGroups.length > 1 ? `Slide ${slideIndex + 1} of ${allGroups.length}` : 'Content'}"
-           ${slideIndex !== initialSlide ? 'hidden' : ''}>
+           aria-hidden="${slideIndex !== initialSlide}">
         <div class="reel-card__body" tabindex="0" aria-label="${continuation ? 'Answer continued' : 'Card content'}">${cardBodyHtml(entry, atoms, continuation)}</div>
       </div>
     `;
@@ -1711,14 +1714,14 @@ function carouselGoToSlide(card, slideIndex, { speak = false } = {}) {
   
   card.currentSlide = slideIndex;
   
-  // Update slide visibility
+  // Update slide transform
   const track = card.element?.querySelector('.reel-carousel__track');
   if (track) {
+    track.style.transform = `translateX(-${slideIndex * 100}%)`;
     const slides = track.querySelectorAll('.reel-carousel__slide');
     slides.forEach((slide, i) => {
       const isActive = i === slideIndex;
-      slide.hidden = !isActive;
-      slide.classList.toggle('reel-carousel__slide--active', isActive);
+      slide.setAttribute('aria-hidden', String(!isActive));
       slide.setAttribute('aria-label', `Slide ${i + 1} of ${totalSlides}`);
     });
   }
@@ -2937,8 +2940,8 @@ function swipeVelocity(swipe) {
   return elapsed > 0 ? (last.y - first.y) / elapsed : 0;
 }
 
-function recordSwipeSample(swipe, y, time) {
-  swipe.samples.push({ y, t: time });
+function recordSwipeSample(swipe, y, x, time) {
+  swipe.samples.push({ y, x, t: time });
   while (swipe.samples.length > 2 && time - swipe.samples[0].t > SWIPE_VELOCITY_WINDOW_MS) {
     swipe.samples.shift();
   }
@@ -2958,6 +2961,8 @@ function beginSwipe(event) {
 
   cancelBodyInertia();
   const body = activeScrollableBody();
+  const card = cards[currentIndex];
+  const isCarousel = card?.isMultiSlide && card.element?.querySelector('.reel-carousel__track');
   const now = performance.now();
   swipeState = {
     pointerId: event.pointerId,
@@ -2966,9 +2971,13 @@ function beginSwipe(event) {
     body,
     bodyLimit: body ? Math.max(0, body.scrollHeight - body.clientHeight) : 0,
     startScrollTop: body ? body.scrollTop : 0,
-    mode: 'undecided', // undecided -> body -> card, or undecided -> locked
+    mode: 'undecided', // undecided -> body -> card, or undecided -> locked, or undecided -> carousel
     direction: 0,
     offset: 0,
+    isCarousel,
+    carouselTrack: isCarousel ? card.element.querySelector('.reel-carousel__track') : null,
+    carouselSlideCount: isCarousel ? card.groups.length : 0,
+    carouselCurrentSlide: isCarousel ? card.currentSlide : 0,
     samples: [{ y: event.clientY, t: now }]
   };
   window.addEventListener('pointermove', onSwipeMove, { passive: false });
@@ -2980,14 +2989,21 @@ function onSwipeMove(event) {
   const swipe = swipeState;
   if (!swipe || event.pointerId !== swipe.pointerId) return;
   const now = performance.now();
-  recordSwipeSample(swipe, event.clientY, now);
+  recordSwipeSample(swipe, event.clientY, event.clientX, now);
 
   const dx = event.clientX - swipe.startX;
   const dy = event.clientY - swipe.startY;
 
   if (swipe.mode === 'undecided') {
     if (Math.hypot(dx, dy) < SWIPE_ACTIVATION_PX) return;
-    if (Math.abs(dx) > Math.abs(dy)) {
+    if (swipe.isCarousel && Math.abs(dx) > Math.abs(dy)) {
+      // Horizontal swipe on carousel -> carousel mode
+      swipe.mode = 'carousel';
+      swipe.direction = dx < 0 ? -1 : 1;
+      swipe.carouselTrack?.classList.add('is-dragging');
+      return;
+    }
+    if (!swipe.isCarousel && Math.abs(dx) > Math.abs(dy)) {
       swipe.mode = 'locked'; // Phase 1 keeps horizontal gestures out of card nav.
       return;
     }
@@ -3006,6 +3022,24 @@ function onSwipeMove(event) {
   }
 
   if (swipe.mode === 'locked') return;
+
+  if (swipe.mode === 'carousel') {
+    const track = swipe.carouselTrack;
+    if (!track) return;
+    const dx = event.clientX - swipe.startX;
+    const slideWidth = track.getBoundingClientRect().width;
+    let offset = -swipe.carouselCurrentSlide * slideWidth + dx;
+    
+    // Rubber band at edges
+    const maxSlide = swipe.carouselSlideCount - 1;
+    if ((swipe.carouselCurrentSlide === 0 && dx > 0) || (swipe.carouselCurrentSlide === maxSlide && dx < 0)) {
+      offset = -swipe.carouselCurrentSlide * slideWidth + dx * CAROUSEL_RUBBER_BAND;
+    }
+    
+    track.style.transform = `translateX(${offset}px)`;
+    if (event.cancelable) event.preventDefault();
+    return;
+  }
 
   if (swipe.mode === 'body') {
     const targetScroll = Math.max(0, Math.min(swipe.bodyLimit, swipe.startScrollTop - dy));
@@ -3100,13 +3134,46 @@ function onSwipeEnd(event) {
   }
 
   if (swipe.mode === 'body') {
-    recordSwipeSample(swipe, event.clientY, performance.now());
+    recordSwipeSample(swipe, event.clientY, event.clientX, performance.now());
     startBodyInertia(swipe.body, swipeVelocity(swipe));
+    return;
+  }
+  if (swipe.mode === 'carousel') {
+    const track = swipe.carouselTrack;
+    if (!track) return;
+    track.classList.remove('is-dragging');
+    
+    // Calculate velocity for horizontal
+    const samples = swipe.samples;
+    if (samples.length < 2) return;
+    const first = samples[0];
+    const last = samples[samples.length - 1];
+    const elapsed = last.t - first.t;
+    const velocity = elapsed > 0 ? (last.x - first.x) / elapsed : 0;
+    
+    const slideWidth = track.getBoundingClientRect().width;
+    const farEnough = Math.abs(event.clientX - swipe.startX) >= slideWidth * CAROUSEL_SWIPE_COMMIT_RATIO;
+    const fastEnough = Math.abs(velocity) >= CAROUSEL_SWIPE_COMMIT_VELOCITY
+      && Math.sign(velocity) === -Math.sign(event.clientX - swipe.startX); // dx negative = swipe left = next slide
+    const atEdge = (swipe.carouselCurrentSlide === 0 && event.clientX - swipe.startX > 0)
+      || (swipe.carouselCurrentSlide === swipe.carouselSlideCount - 1 && event.clientX - swipe.startX < 0);
+    const target = clamp(swipe.carouselCurrentSlide + (event.clientX - swipe.startX < 0 ? 1 : -1), 0, swipe.carouselSlideCount - 1);
+    
+    if (atEdge || target === swipe.carouselCurrentSlide || (!farEnough && !fastEnough)) {
+      // Snap back to current slide
+      track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+      track.style.transform = `translateX(-${swipe.carouselCurrentSlide * slideWidth}px)`;
+      return;
+    }
+    // Commit to target slide
+    track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+    track.style.transform = `translateX(-${target * slideWidth}px)`;
+    carouselGoToSlide(cards[currentIndex], target, { speak: hasUserGesture });
     return;
   }
   if (swipe.mode !== 'card') return;
 
-  recordSwipeSample(swipe, event.clientY, performance.now());
+  recordSwipeSample(swipe, event.clientY, event.clientX, performance.now());
   const velocity = swipeVelocity(swipe);
   const cardHeight = cards[currentIndex]?.element?.getBoundingClientRect().height
     || elements.cardViewport.clientHeight;
@@ -3136,6 +3203,14 @@ function onSwipeCancel(event) {
     snapSwipeBack(swipe.offset);
   } else if (swipe.mode === 'body') {
     elements.cardTrack.style.transform = trackTransformForIndex(currentIndex);
+  } else if (swipe.mode === 'carousel') {
+    const track = swipe.carouselTrack;
+    if (track) {
+      track.classList.remove('is-dragging');
+      track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+      const slideWidth = track.getBoundingClientRect().width;
+      track.style.transform = `translateX(-${swipe.carouselCurrentSlide * slideWidth}px)`;
+    }
   }
 }
 
