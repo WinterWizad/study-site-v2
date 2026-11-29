@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nImagine selling a car without a showroom.\nYou are selling trust in traffic.\n\n[PAUSE]\n\n[REFRAME]\nThink of the market as a crowded bazaar.\nYou need four loudspeakers to be heard.\nThen three shaking hands to close the deal.\n\n[PAUSE]\n\nFirst, search.\nThis is your shop sign.\nOptimize for terms like \"ride sharing Kathmandu\".\nRun Google Ads on high-intent keywords.\nWhen someone types it, you appear first.\n\n[PAUSE]\n\nSecond, social media.\nThis is your window display.\nPost safety-first content and driver stories.\nUse user-generated rider photos.\nTarget professionals aged twenty-five to forty.\n\n[PAUSE]\n\nThird, referral.\nThis is word of mouth.\nSay \"Give NPR 100, Get NPR 100\".\nNetwork effects lower your cost.\nTrust builds fast.\n\n[PAUSE]\n\nFourth, content and email.\nThis is your follow-up letter.\nSend onboarding sequences and ride receipts.\nReactivate dormant users with safety tips.\n\n[PAUSE]\n\nNow, the sales handshake.\nFirst, B2B corporate sales.\nPitch \"employee commute solution\" to HR.\nOffer monthly billing and dashboards.\n\n[PAUSE]\n\nSecond, driver acquisition.\nHold on-ground camps.\nGive referral bonuses.\nOffer low-commission launch periods.\n\n[PAUSE]\n\nThird, channel partnerships.\nIntegrate with hotel and airline bookings.\nTap into corporate travel desks.\n\n[PAUSE]\n\nHere is the proof from Nepal.\n\n[PAUSE]\n\nPathao publicly launched a \"Give NPR 100, Get NPR 100\" rider referral in 2017.\n\n[PAUSE]\n\nIt cuts first-use friction.\nBut you must test repeat use.\nAnd watch the cost per rider.\n\n[PAUSE]\n\nYour sign gets them to look.\nYour handshake gets them to pay.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.047302328,
+    "prompt_tokens": 1234,
+    "prompt_time": 0.08483818,
+    "completion_tokens": 433,
+    "completion_time": 0.849933822,
+    "total_tokens": 1667,
+    "total_time": 0.934772002
+  }
+}

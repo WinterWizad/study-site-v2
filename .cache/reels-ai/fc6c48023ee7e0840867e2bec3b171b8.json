@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing what people want.\nStart looking at where they break.\n\n[REFRAME]\nFinding a market need is like being a detective.\nYou don't ask the suspect what they did.\nYou find the footprints.\nHere is the four-step process.\nFirst, Observe.\nWatch users in their natural habitat.\nLook for the hacks.\nNote the complaints.\nIn Kathmandu, you see commuters queuing for microbuses.\nThey use multiple apps.\nThey beg drivers for cash discounts.\nThat is your clue.\n[PAUSE]\nSecond, Interview.\nAsk about problems, not solutions.\nNever say, \"Would you use this?\"\nSay, \"Tell me about the last time...\"\nAsk, \"What is the hardest part?\"\nInterview riders about peak-hour pain points.\nFocus on safety.\nCancellation.\nFare uncertainty.\n[PAUSE]\nThird, Quantify.\nHow many people?\nHow often?\nWhat do they pay?\nCount the commuters in one specific route.\nTest price sensitivity with a survey.\nRun a pilot booking.\n[PAUSE]\nFourth, Validate.\nBuild a minimum test.\nA landing page.\nA demo.\nA concierge MVP.\nLaunch a WhatsApp ride-booking pilot in one corridor.\nMeasure completion.\nCheck repeat use.\nTrack complaints.\nGauge willingness to pay.\nDo this before building the full app.\n[PAUSE]\nIf you skip the footprints, you build a castle in the air.\nDid you see the hack?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057437588,
+    "prompt_tokens": 1165,
+    "prompt_time": 0.121424191,
+    "completion_tokens": 342,
+    "completion_time": 0.724408049,
+    "total_tokens": 1507,
+    "total_time": 0.84583224
+  }
+}

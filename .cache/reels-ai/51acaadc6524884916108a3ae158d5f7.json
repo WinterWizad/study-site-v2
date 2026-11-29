@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThinking your startup is just code?\nWrong.\nIt is a legal minefield.\n[PAUSE]\nImagine your startup as a ship.\nThe law is the ocean.\nIf you do not map the currents, you sink.\n[PAUSE]\nFirst, the water is muddy.\nAmbiguous classification.\nIs your driver a worker?\nA contractor?\nA partner?\nThe law is not clear.\n[PAUSE]\nSecond, you need a passport.\nLicensing and permits.\nPayments, telecom, transport, food.\nEach needs a specific stamp.\nNo stamp, no sailing.\n[PAUSE]\nThird, the fuel costs.\nTax compliance.\nKnow the numbers.\nCIT is twenty-five percent.\nBut for notified IT income?\nIt drops to twenty percent.\nVAT kicks in at fifty lakh turnover.\nOr thirty lakh in transactions.\nMiss the advance tax schedule?\nYou pay penalties.\n[PAUSE]\nFourth, your crew.\nEmployment rules.\nContracts, gratuity, provident fund.\nIgnore these, and your crew mutinies.\n[PAUSE]\nFifth, your treasure.\nIntellectual property.\nCode, design, brand.\nIf it is not documented, it is not yours.\n[PAUSE]\nSixth, the storm.\nData and cybersecurity.\nHere is the shock.\n[PAUSE]\nThe Privacy Act 2075 does not require a DPO, a 72-hour breach notice, or cross-border transfer rules.\n[PAUSE]\nBut you still need consent.\nAnd purpose limitation.\n[PAUSE]\nFinally, the passengers.\nConsumer liability.\nRefunds, accidents, fraud.\nNo clear platform rules exist.\nYou must write them yourself.\n[PAUSE]\nSo, how do you survive?\nBuild a legal map.\nAssign a compliance lead.\nCreate a dated legal register.\nBefore launch, record who uses it.\nWhere money flows.\nWhat data you hold.\nIf you are unsure, get a written opinion.\nDo not assume.\nTrain your staff.\nGive customers clear terms.\nReview incidents every quarter.\nTurn legal work into a cycle.\nPrevent, detect, correct, learn.\n[PAUSE]\nYour ship does not need luck.\nIt needs a chart.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050845011,
+    "prompt_tokens": 1566,
+    "prompt_time": 0.107639369,
+    "completion_tokens": 516,
+    "completion_time": 1.073132982,
+    "total_tokens": 2082,
+    "total_time": 1.1807723509999999
+  }
+}

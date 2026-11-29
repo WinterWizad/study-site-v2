@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou think revenue is the score.\nIt is not.\nIt is just the entry ticket.\n[PAUSE]\nImagine a funnel.\nRevenue is the water pouring in.\nCosts are the holes in the bottom.\nIf the holes are bigger than the water, you drown.\n[PAUSE]\nRevenue streams are how money arrives.\nTransaction revenue charges per ride or order.\nSubscription revenue hits on a fixed schedule.\nUsage-based revenue tracks your consumption.\nThen there is advertising, licensing, marketplace fees, and data insights.\nEach stream needs a target customer, a price, a billing method, and a margin test.\n[PAUSE]\nNow, look at the holes.\nCost structure analysis separates fixed from variable costs.\nFixed costs are salaries and software.\nVariable costs are payment fees, cloud usage, and commissions.\nTools like accounting software and unit-economics dashboards map these.\n[PAUSE]\n> The core principle is simple: revenue is an input, but contribution and cash are the outcome.\n[PAUSE]\nWhy does this matter?\nRevenue alone hides sustainability.\nAnalysis reveals gross margin, customer acquisition cost, and break-even volume.\nIt shows if a popular service creates value or just work.\nFor one ride, subtract gateway charges and driver incentives from the fare.\nFor software, match hosting and support costs to subscription fees.\n[PAUSE]\nA good dashboard displays contribution margin and payback period by channel.\nIt shows trends, not just monthly totals.\nIf margins are weak, raise prices or cut discounts.\nIf acquisition costs are high, fix onboarding.\nReview this monthly.\nRevenue is the input.\nCash is the outcome.\nDoes your funnel hold water?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.059651888,
+    "prompt_tokens": 1447,
+    "prompt_time": 0.146057961,
+    "completion_tokens": 373,
+    "completion_time": 0.605737331,
+    "total_tokens": 1820,
+    "total_time": 0.751795292
+  }
+}

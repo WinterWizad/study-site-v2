@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou have a million ideas. Most are garbage.\n[PAUSE]\nHere is the filter that keeps the gold.\n\nThink of your business idea as a raw ore sample.\nYou do not buy the whole mine.\nYou test the sample first.\n[PAUSE]\nFirst, check the market size.\nIs the hole in the ground big enough?\nIf the customer base is tiny, the ore is useless.\nNo demand means no revenue.\n[PAUSE]\nSecond, analyze the competition.\nWho else is digging there?\nIf giants hold the shovels, your chances drop.\nYou need a clear gap to survive.\n[PAUSE]\nThird, look at your own resources.\nDo you have the money?\nThe skills?\nThe time?\nIf you lack the tools, the idea dies in the drawer.\n[PAUSE]\nThis is the core truth.\nA good idea without a viable business model is just a hobby.\n[EMPHASIS]\nDo not confuse passion with profit.\n[PAUSE]\nFinally, calculate the risk.\nWhat is the worst case scenario?\nCan you survive the loss?\nIf the downside is fatal, walk away.\n[PAUSE]\nSo, is your idea ready?\nOr is it just a shiny rock?\n[PAUSE]\nTest it before you bet the farm.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.058488684,
+    "prompt_tokens": 930,
+    "prompt_time": 0.084283912,
+    "completion_tokens": 299,
+    "completion_time": 0.787200045,
+    "total_tokens": 1229,
+    "total_time": 0.871483957
+  }
+}

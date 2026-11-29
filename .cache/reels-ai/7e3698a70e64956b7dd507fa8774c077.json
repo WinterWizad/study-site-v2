@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink your business plan is just paperwork for the bank?\nWrong.\nIt is your survival map.\n\n[REFRAME]\nImagine driving blindfolded through a foggy city.\nYou need a GPS.\nThat is your plan.\n\n[PAUSE]\n[EMPHASIS]\nA business plan is a roadmap.\nIt explains nine things.\n[PAUSE]\nFirst, the problem.\nSecond, your solution.\nThird, the market.\n[PAUSE]\nThen the model.\nOperations.\nMarketing.\n[PAUSE]\nFinancial needs.\nRisks.\nAnd finally, the funding request.\n[PAUSE]\nWhy bother?\nYou test assumptions.\nYou align the team.\nNo more guessing.\n[PAUSE]\nInvestors read this.\nThey check for a credible market.\nAn executable plan.\nClear goals.\nAnd specific use of funds.\n[PAUSE]\nHere is the secret.\nA plan states assumptions.\nThen you update them as evidence changes.\nIt is a living document.\n[PAUSE]\n[EMPHASIS]\nSo, are you driving blind?\nOr do you have the map?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.053329673,
+    "prompt_tokens": 1010,
+    "prompt_time": 0.071701523,
+    "completion_tokens": 263,
+    "completion_time": 0.501628922,
+    "total_tokens": 1273,
+    "total_time": 0.573330445
+  }
+}

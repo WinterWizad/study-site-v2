@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop staring at a blank page.\nIt is the fastest way to fail.\n\n[PAUSE]\n\n[REFRAME]\nIdea generation is not magic.\nIt is scanning.\nThink of your brain as a radar dish.\nYou do not guess what is coming.\nYou detect the signals already in the air.\n\n[PAUSE]\n\n[BODY]\nFirst, you scan three specific channels.\nTechnology.\nMarket.\nSocial.\nThis is the definition of trend analysis.\nIt is not about predicting the future.\nIt is about reading the present.\nYou look at each channel.\nThen you ask one brutal question.\nWhat new problems does this create?\nOr what new solutions does it unlock?\nIf you ignore the social trend, you miss the human need.\nIf you ignore the tech trend, you miss the tool.\nYou need both.\nThe radar spins.\nIt catches a blip.\nThat blip is your idea.\nNot a guess.\nA reaction.\n\n[PAUSE]\n\n[CLOSE]\nSo, what is your radar picking up today?\nScan.\nAsk.\nGenerate.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.059563078,
+    "prompt_tokens": 950,
+    "prompt_time": 0.08332171,
+    "completion_tokens": 248,
+    "completion_time": 0.562075944,
+    "total_tokens": 1198,
+    "total_time": 0.645397654
+  }
+}

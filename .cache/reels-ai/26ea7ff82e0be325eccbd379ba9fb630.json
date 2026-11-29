@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nHow does an app actually make money? It is not just one fee. It is a portfolio.\n\n[REFRAME]\nThink of your ride-sharing app as a busy restaurant. You do not just charge for the main meal. You charge for the cover, the wine, and the parking spot.\n\n[PAUSE]\n\nFirst, transaction revenue. This is a per-use fee. In our industry, that is the commission per ride. You pay when you go. Simple.\n\n[PAUSE]\n\nSecond, recurring revenue. This is a subscription. Imagine a rider monthly pass. Or a driver premium tier. They pay you every month, whether they ride or not.\n\n[PAUSE]\n\nThird, advertising revenue. These are third-party ads. Think in-app banners. Or partnered offers popping up while you wait.\n\n[PAUSE]\n\nFourth, data and insights revenue. This uses aggregated, anonymised data. We sell traffic patterns to city planners. We do not sell your name. We sell the flow.\n\n[PAUSE]\n\nFifth, partnership revenue. This covers referral and affiliate deals. Like an insurance upsell. Or vehicle financing. We introduce you to the lender. They pay us.\n\n[PAUSE]\n\n[EMPHASIS]\nBack to the restaurant. The meal is the commission. The membership is the recurring pass. The wine list is the ads. The floor plan is the data. And the parking garage is the partnership.\n\n[PAUSE]\n\nSo next time you book a ride, remember. You are not just buying a car. You are funding five different revenue engines. Which one are you paying for right now?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.047184028,
+    "prompt_tokens": 999,
+    "prompt_time": 0.070792191,
+    "completion_tokens": 349,
+    "completion_time": 0.709845081,
+    "total_tokens": 1348,
+    "total_time": 0.780637272
+  }
+}

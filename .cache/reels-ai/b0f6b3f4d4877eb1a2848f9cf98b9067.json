@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder how startups fit all their ideas on one sheet?  \n[REFRAME] Think of the Business Model Canvas as a pizza—nine slices that together keep the whole pie delicious.  \n[PAUSE]  \nFirst slice: Customer Segments. Who are you feeding? Identify each group you serve.  \n[PAUSE]  \nSecond slice: Value Propositions. What tasty dish do you offer that no one else can?  \n[PAUSE]  \nThird slice: Channels. How do you deliver the pizza—delivery, dine‑in, or take‑out?  \n[PAUSE]  \nFourth slice: Customer Relationships. Do you treat customers like regulars or one‑time guests?  \n[PAUSE]  \nFifth slice: Revenue Streams. How does the pizza shop make money—per slice, subscription, or tips?  \n[PAUSE]  \nSixth slice: Key Resources. What ovens, dough, and toppings are essential?  \n[PAUSE]  \nSeventh slice: Key Activities. What must you do daily—kneading dough, baking, marketing?  \n[PAUSE]  \nEighth slice: Key Partnerships. Who supplies the cheese, the delivery riders, the marketing agency?  \n[PAUSE]  \nNinth slice: Cost Structure. What costs keep the kitchen running—rent, ingredients, staff wages?  \n[PAUSE]  \n[VERBATIM BLOCK]  \n> The Business Model Canvas is a one-page framework that describes how a venture creates, delivers, and captures value — nine building blocks covering customers, offer, infrastructure, and financial viability.  \n[PAUSE]  \n[EMPHASIS] Remember: each slice feeds the whole pizza. If one melts, the whole pie fails.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.330703137,
+    "prompt_tokens": 974,
+    "prompt_time": 0.111662909,
+    "completion_tokens": 374,
+    "completion_time": 0.397394312,
+    "total_tokens": 1348,
+    "total_time": 0.509057221,
+    "completion_tokens_details": {
+      "reasoning_tokens": 10
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy do most startups fail?\nThey forgot the blueprint.\n[PAUSE]\nThink of your business as a ride-share app in Nepal.\nYou have nine blocks.\nGet one wrong, and the app crashes.\n[PAUSE]\nFirst, Customer Segments.\nWho are you serving?\nIn our example, it is riders, drivers, and advertisers.\nKnow exactly who you are chasing.\n[PAUSE]\nSecond, Value Propositions.\nWhat problem do you solve?\nRiders want safe, affordable rides.\nDrivers want flexible income and low commissions.\nIf you do not fix their pain, they leave.\n[PAUSE]\nThird, Channels.\nHow do you reach them?\nUse the mobile app, the website, or referrals.\nIf they cannot find you, you do not exist.\n[PAUSE]\nFourth, Customer Relationships.\nHow do you keep them?\nAutomated app support, twenty-four seven help, and loyalty perks.\nMake them feel seen, not processed.\n[PAUSE]\nFifth, Revenue Streams.\nHow do you make money?\nTake a commission per ride.\nUse surge pricing when demand spikes.\nSell rider passes or display ads.\nProfit is not a guess; it is a design choice.\n[PAUSE]\nSixth, Key Resources.\nWhat assets do you need?\nThe platform code, the driver network, your brand, data, and capital.\nThese are your raw materials.\n[PAUSE]\nSeventh, Key Activities.\nWhat do you do every day?\nDevelop the platform.\nOnboard new drivers.\nRun safety operations.\nMarket the service.\nSupport users.\nThis is the daily grind that keeps the lights on.\n[PAUSE]\nEighth, Key Partnerships.\nWho helps you?\nTelecom companies for connectivity.\nPayment gateways like eSewa or Khalti.\nInsurance providers.\nRegulators.\nYou cannot build this alone.\n[PAUSE]\nNinth, Cost Structure.\nWhat are your major costs?\nPlatform development.\nMarketing spend.\nDriver incentives.\nSupport teams.\nOperations and legal compliance.\nKnow where your money burns.\n[PAUSE]\nNine blocks.\nOne app.\nIf you miss a block, the ride stops.\nDo you have all nine?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054732979,
+    "prompt_tokens": 1207,
+    "prompt_time": 0.08310335,
+    "completion_tokens": 509,
+    "completion_time": 0.9941433,
+    "total_tokens": 1716,
+    "total_time": 1.07724665
+  }
+}

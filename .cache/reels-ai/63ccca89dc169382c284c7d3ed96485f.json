@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing what people want.\nGuessing is how startups die.\n[PAUSE]\nThink of it like being a detective.\nYou need evidence, not opinions.\nHere is your four-step investigation.\n[PAUSE]\nFirst, you observe.\nYou watch users in their actual context.\nYou note workarounds, complaints, and hacks.\nYour tools? Contextual inquiry, shadowing,\nand forum or social listening.\nDo not ask them what they want.\nWatch what they do.\n[PAUSE]\nSecond, you interview.\nYou ask open-ended questions about problems.\nNever about solutions.\nTry \"Tell me about the last time you...\"\nOr \"What is the hardest part of...?\"\nThis digs up the real pain.\n[PAUSE]\nThird, you quantify.\nNow you count the bodies.\nHow many have this need?\nHow often does it happen?\nHow much would they pay?\nUse surveys, keyword search volume,\nand market reports.\nThis proves the market exists.\n[PAUSE]\nFourth, you validate.\nYou build a minimum test.\nA landing page, a demo,\nor a concierge MVP.\nRun a smoke test.\nTry a pre-sell.\nGet a letter of intent.\nThis is the final proof.\n[PAUSE]\n[EMPHASIS]\nIf you skip a step,\nyou are not a detective.\nYou are a gambler.\n[PAUSE]\nNow go look for the clues.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.064641052,
+    "prompt_tokens": 1053,
+    "prompt_time": 0.097175163,
+    "completion_tokens": 334,
+    "completion_time": 0.728776713,
+    "total_tokens": 1387,
+    "total_time": 0.825951876
+  }
+}

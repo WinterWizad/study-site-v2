@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStaring at a blank page?\nYour brain is frozen solid.\n[PAUSE]\nA3 asks for two techniques.\nNot one.\nNot four.\nTwo.\n[PAUSE]\nThink of your idea as a messy room.\nYou need the right tool to clean it.\n[EMPHASIS]\nTechnique one: Brainstorming.\nThis is for early divergence.\nYou want many options.\nIn a group setting.\n[EMPHASIS]\nThe rule?\nDefer judgement.\nDo not criticise immediately.\nJudge later.\nGenerate now.\n[PAUSE]\nTechnique two: SCAMPER.\nUse this to improve an existing idea.\nYou are pivoting, not starting from zero.\nIt stands for Substitute, Combine, Adapt, Modify, Put to another use, Eliminate, Reverse.\nApply these to what you already have.\n[PAUSE]\nTechnique three: Mind Mapping.\nThis is for solo exploration.\nVisual thinkers, this is your home.\nStart with the central problem.\nBranch out.\nWho, what, where, how, why.\nThen sub-branches.\n[PAUSE]\nTechnique four: Trend Analysis.\nSpotting new opportunities.\nScan tech, market, social trends.\nAsk: what if this continues?\nOr: what is the opposite?\n[PAUSE]\nWhich two will you pick?\nThe room is still messy.\nChoose your hammer or your broom.\n[PAUSE]\nGo clean it up.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.067141865,
+    "prompt_tokens": 1073,
+    "prompt_time": 0.103417645,
+    "completion_tokens": 339,
+    "completion_time": 0.582527408,
+    "total_tokens": 1412,
+    "total_time": 0.685945053
+  }
+}

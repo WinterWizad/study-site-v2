@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder how a ride‑sharing app in Kathmandu turns strangers into daily commuters?  \n[PAUSE]  \n[REFRAME] Think of your app as a digital highway, and every marketing tactic is a toll booth that guides riders straight to the destination.  \n[PAUSE]  \nFirst, the search booth: SEO and SEM. You tune your site to the exact phrase “ride sharing Kathmandu.” Google Ads shout at people who already want a ride.  \n[PAUSE]  \nSecond, the social booth: Meta and Instagram. Post safety tips, driver stories, and referral campaigns. Target professionals 25–40, the most likely to need daily transport.  \n[PAUSE]  \nThird, the referral booth: give both sides a sweet deal—app credit for the referrer and the newcomer. Test if they keep using the app, not just installing it.  \n[PAUSE]  \nFourth, the content booth: push emails, push notifications, and receipts. Onboard new users, remind them of safety, and bring back those who drifted away.  \n[PAUSE]  \nNow switch lanes to sales.  \n[PAUSE] First, B2B corporate: pitch the app as an employee commute solution to HR or Finance. Offer monthly billing and a dashboard so managers see the value.  \n[PAUSE] Second, driver acquisition: set up on‑ground camps, give referral bonuses, and partner with vehicle financing firms to lower entry costs.  \n[PAUSE] Third, partnership channels: weave your rides into hotels, airlines, and events so travelers get a seamless journey.  \n[PAUSE] In Nepal, a referral program can cut first‑use friction, but remember—test repeat usage and cost per rider.  \n[PAUSE]  \n[CLOSE] Just like a highway needs clear signs, every marketing booth must direct, reward, and keep riders on the road.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.368834568,
+    "prompt_tokens": 1122,
+    "prompt_time": 0.059932939,
+    "completion_tokens": 423,
+    "completion_time": 0.474272681,
+    "total_tokens": 1545,
+    "total_time": 0.53420562,
+    "completion_tokens_details": {
+      "reasoning_tokens": 27
+    }
+  }
+}

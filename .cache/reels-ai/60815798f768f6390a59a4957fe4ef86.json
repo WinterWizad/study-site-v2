@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy do startups thrive in some cities and die in others?\nIt is not luck.\nIt is the ecosystem.\n\n[PAUSE]\n\nThink of it as a rainforest.\nYou need the soil, the water, the sun, and the bugs.\nIf one is missing, the tree dies.\n\n[PAUSE]\n\nFirst, policy and regulation.\nThis is the soil.\nIn Nepal, look at the Company Act 2063.\nAnd the draft Startup Policy.\nClear rules let roots grow.\n\n[PAUSE]\n\nSecond, finance.\nThis is the water.\nAngels, venture capital, grants.\nNepal is still nascent here.\nMost founders bootstrap.\nThey use their own savings.\nOr hunt for grants.\n\n[PAUSE]\n\nThird, human capital.\nThe workers and mentors.\nNepal has growing graduates.\nBut brain drain hurts.\nAccelerators help keep the talent local.\n\n[PAUSE]\n\nFourth, markets.\nWho buys the product?\nEarly adopters and corporate buyers.\nNepal’s domestic market is small.\nSo startups look to digital export.\n\n[PAUSE]\n\nFifth, culture.\nRisk tolerance and role models.\nNepal is shifting.\nLook at eSewa.\nLook at Pathao.\nThey prove it can be done.\n\n[PAUSE]\n\nSixth, support infrastructure.\nIncubators and co-working spaces.\nIn Nepal, these are Kathmandu-centric.\nYou need a place to build.\n\n[PAUSE]\n\nThe definition is simple.\nIt is the interconnected set of actors, institutions, and conditions enabling new venture creation in a geography.\n\n[PAUSE]\n\nYou are not just building a company.\nYou are planting a tree.\nDoes your rainforest have water?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.065045946,
+    "prompt_tokens": 1110,
+    "prompt_time": 0.107175703,
+    "completion_tokens": 398,
+    "completion_time": 0.855696843,
+    "total_tokens": 1508,
+    "total_time": 0.962872546
+  }
+}

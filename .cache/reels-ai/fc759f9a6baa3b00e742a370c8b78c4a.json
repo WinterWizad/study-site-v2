@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour startup is not just an app. It is a legal beast.\n\n[PAUSE]\n\nThink of your business as a car.\nYou need a chassis, an engine, and insurance.\nWithout them, you stall.\n\n[PAUSE]\n\nFirst, the chassis.\nA Pvt Ltd is a private limited company.\nIt separates you from the business.\nThe OCR, the Office of Company Registrar, handles this.\nThey manage registration and filings.\n\n[PAUSE]\n\nNext, the engine.\nYou need a PAN.\nThis is your Permanent Account Number.\nIt identifies you to the Inland Revenue Department.\nThen comes the tax.\nCIT is corporate income tax on profit.\nVAT is value-added tax on sales.\nTDS means the payer withholds tax before paying you.\nAdvance tax reserves cash before the year-end bill.\n\n[PAUSE]\n\nNow, the passengers.\nSST and SSF cover social-security contributions.\nPF is your Provident Fund retirement savings.\nGratuity is a service-linked payment later.\nThese affect your payroll and records.\n\n[PAUSE]\n\nDo not forget the rules of the road.\nThe Companies Act, 2063, governs registration and winding up.\nThe Electronic Transactions Act covers digital signatures and cybercrime.\nThe Income Tax Act handles your deductions.\nThe Labour Act, 2074, manages contracts and wages.\nIntellectual Property laws protect your code and brand.\nThe Foreign Investment Act of 2075 manages FDI and repatriation.\nAnd the Individual Privacy Act, 2075, requires a DPO.\nThat is your data protection officer.\n\n[PAUSE]\n\nIf you ignore the statutes, the car breaks.\nKnow your chassis, fuel your engine, and respect the road.\nReady to drive?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.053935291,
+    "prompt_tokens": 1442,
+    "prompt_time": 0.104204914,
+    "completion_tokens": 399,
+    "completion_time": 0.759234637,
+    "total_tokens": 1841,
+    "total_time": 0.863439551
+  }
+}

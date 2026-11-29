@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou are losing marks. Not because you are wrong. Because you are lazy.\n[PAUSE]\nThink of your exam answer as a house.\nMost students build a cardboard box.\nExaminers want a fortress.\nHere is how to build it.\n[PAUSE]\nFirst, the trap is listing sources.\nYou write \"venture capital\".\nStop.\n\"Explain\" means you must show the engine.\nHow does it work?\nWhat are the pros?\nWhat are the cons?\nGive a Nepal example.\nOne source without a mechanism is a ghost.\n[PAUSE]\nSecond, do not pick sources you fear.\nYou must explain three.\nPick the three you know cold.\nBootstrapping.\nAngels.\nVenture Capital.\nThese are the standard trio.\nIf you cannot explain them, you are blind.\n[PAUSE]\nThird, digital marketing is not just Facebook ads.\nThe exam demands four channels.\nSEO and SEM.\nSocial media.\nReferral programs.\nContent, email, or push notifications.\nOne channel is a whisper.\nFour is a shout.\n[PAUSE]\nFourth, sales is not just cold calling.\nYou need three techniques.\nB2B corporate deals.\nDriver acquisition.\nPartnerships.\nCold calling is a hammer.\nYou need a toolbox.\n[PAUSE]\nFifth, CRM is not just software.\nIt is a system.\nIt is a process.\nIt has three functions.\nAcquisition tracking.\nRetention.\nExpansion.\nIf you only say \"software\", you fail the role question.\n[PAUSE]\nSixth, add local context.\nThe paper rewards Nepal.\nUse SastoDeal.\nPathao.\nOne Ladder.\nDolma.\nGeneric answers are invisible.\nLocal answers are loud.\n[PAUSE]\nFinally, do not confuse CAC with marketing spend.\nCAC is total cost divided by new customers.\nInclude sales and marketing.\nTrack the fully loaded cost.\nIf you miss the sales cost, your math is wrong.\n[PAUSE]\nYour answer is a house.\nBuild it with walls.\nNot with hope.\n[PAUSE]\nWhich trap are you holding?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057573703,
+    "prompt_tokens": 1142,
+    "prompt_time": 0.121971986,
+    "completion_tokens": 497,
+    "completion_time": 0.798132343,
+    "total_tokens": 1639,
+    "total_time": 0.920104329
+  }
+}

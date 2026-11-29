@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nEver built a rocket without a launch pad?\nThat is a Nepali startup without legal setup.\nYou need the foundation before the flight.\n\n[REFRAME]\nThink of compliance as a skeleton.\nWithout bones, you are just a pile of meat.\nLet’s build the frame.\n\nFirst, register with the Office of Company Registrar.\nThis is your birth certificate.\nNo name, no existence.\n\nSecond, talk to the Inland Revenue Department.\nGet your PAN.\nGet VAT if your turnover hits the threshold.\nTax is not optional. It is physics.\n\nThird, protect your mind.\nRegister patents, trademarks, copyright, or designs.\nSign written agreements with every employee and contractor.\nIf it is not written, it did not happen.\n\nFourth, check sector permission.\nFintech, payment, telecom, transport, food, or health?\nYou might need NRB, NTA, DoTM, or a local body.\nCross that bridge before you walk on it.\n\nFifth, respect labour laws.\nClear contracts. Minimum wage.\nWorking hours. Leave. Social security. Safety.\nHappy workers build better rockets.\n\nSixth, guard the data.\nThe Individual Privacy Act 2075 is your shield.\nGet consent. Limit collection.\nSecure the data. Have breach procedures.\n\nSeventh, keep the books.\nAccounting, tax, VAT, TDS, and corporate filings.\nPaper trails save lives.\n\n[PAUSE]\nThe exact mix depends on structure, sector, staff, and location.\nUse written compliance checklists.\nAssign an owner to every recurring obligation.\nKeep certificates, tax records, contracts, policies, and renewal dates in one accessible file.\n\n[PAUSE]\nReview your setup when things change.\nNew product? More staff? New location? New funding?\nCheck the skeleton.\n\nEarly professional advice is cheaper than correcting a misclassified worker, missing permit, ownership dispute, or data breach after launch.\n\n[PAUSE]\n\nYour bones are ready.\nNow, launch the rocket.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.18298917,
+    "prompt_tokens": 1232,
+    "prompt_time": 0.08722477,
+    "completion_tokens": 447,
+    "completion_time": 0.889710559,
+    "total_tokens": 1679,
+    "total_time": 0.976935329
+  }
+}

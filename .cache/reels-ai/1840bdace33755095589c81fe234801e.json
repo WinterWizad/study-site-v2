@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop calling it \"stealing.\"\nIt is not theft.\nIt is a permission slip.\n[PAUSE]\nThink of IPR as a digital fence.\nYou built a house.\nThe fence keeps people out.\nBut only for a while.\n[PAUSE]\nIntellectual Property Rights.\nThat is the legal name.\nThey cover four things.\nInventions.\nBrands.\nCode.\nAnd designs.\n[PAUSE]\nHere is the trap.\nThese rights are not forever.\nThey are a lease.\nYou get control.\nYou get to say who pays.\nWho builds.\nWho sells.\n[PAUSE]\nBut the clock is ticking.\nThere is a set period.\nWhen it ends, the fence falls.\nThe invention becomes common.\nAnyone can use it.\n[PAUSE]\nSo what is IPR really?\nIt is a trade-off.\nYou get a monopoly.\nFor a limited time.\nTo pay for your creation.\nThen, the world gets the benefit.\n[PAUSE]\nRemember the four buckets.\nInventions.\nBrands.\nCode.\nDesigns.\nAnd the two rules.\nLegal control.\nTime limit.\n[PAUSE]\nNext time you see a logo.\nAsk yourself.\nWho owns this fence?\nAnd how long until it opens?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.18387467,
+    "prompt_tokens": 952,
+    "prompt_time": 0.06935795,
+    "completion_tokens": 303,
+    "completion_time": 0.601034158,
+    "total_tokens": 1255,
+    "total_time": 0.670392108
+  }
+}

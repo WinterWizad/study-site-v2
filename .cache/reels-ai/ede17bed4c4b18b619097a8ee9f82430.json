@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing how to sell your startup.\nYou have five distinct weapons.\nPick the right one.\nOr lose the deal.\n\n[PAUSE]\n\nThink of sales like driving an Uber in Kathmandu.\nYou need the right ride.\nNot just any ride.\nThe specific one that fits your street.\n\n[PAUSE]\n\nFirst, Founder-led sales.\nThis is for early stage startups.\nHigh touch. Complex B2B deals.\nThe founder pitches corporate commute plans directly to HR.\nYou are the product.\nYour face is the trust signal.\n\n[PAUSE]\n\nSecond, Inbound or Product-led sales.\nThis is self-serve.\nLow friction. No sales call needed.\nA rider downloads your app.\nBooks a ride instantly.\nThe product sells itself.\nYou just build it right.\n\n[PAUSE]\n\nThird, Channel or Partnership sales.\nYou borrow someone else’s customer list.\nAccess is everything.\nA hotel concierge books rides for guests.\nYou get the sale.\nThey get the credit.\nEveryone wins.\n\n[PAUSE]\n\nFourth, Referral or Viral sales.\nThis relies on network effects.\nLow Customer Acquisition Cost.\nYour riders bring new riders.\nThe \"Give 100, Get 100\" offer works here.\nTrust spreads through friends.\nNot through ads.\n\n[PAUSE]\n\nFinally, Outbound or Cold sales.\nThis is for high-value targets.\nYou know exactly who the decision-makers are.\nYour team calls corporate travel managers directly.\nNo waiting.\nNo hoping.\nYou hunt.\n\n[PAUSE]\n\nDo not mix these up.\nUse the tool that fits the stage.\nYour startup is a vehicle.\nChoose the road wisely.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050843634,
+    "prompt_tokens": 1037,
+    "prompt_time": 0.073475856,
+    "completion_tokens": 388,
+    "completion_time": 0.801256714,
+    "total_tokens": 1425,
+    "total_time": 0.87473257
+  }
+}

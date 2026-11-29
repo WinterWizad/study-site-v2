@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop scrolling. You are leaving twelve marks on the table.\n\n[PAUSE]\n\nThis unit is the blueprint. You validated the idea in Unit 2. Now you build the machine.\n\n[PAUSE]\n\nThink of the Business Model Canvas as a skeleton. It has nine bones.\nFirst, value proposition. What does the customer get?\nSecond, key activities. What do you do daily?\nThird, customer relationships. How do you keep them?\nFourth, key partnerships. Who helps you?\nIf you miss one bone, the skeleton collapses.\n\n[PAUSE]\n\n> Business Model Canvas Framework · Identifying Revenue Sources · Cost Structure Analysis · Sustainability Business Models · Essential Elements of a Business Plan · Financial Projections Development · Marketing Strategy Formulation · Operational Planning Essentials · Risk Management Strategies · Case Study: Emerging Nepali tech startups\n\n[PAUSE]\n\nNow, the Business Plan. This is the flesh on the bones.\nC21 asks for ten essential elements.\nDo not just list them. Explain the flow.\nRevenue sources fund the cost structure.\nMarketing strategy drives the customer acquisition.\nOperational planning keeps the lights on.\nRisk management stops the fire.\n\n[PAUSE]\n\nHere is the trap.\nQuestion D22 asks about rider trust.\nMany students recite the canvas. They fail.\nYou must connect the dots.\nValue proposition becomes fare transparency.\nKey activities become verified drivers.\nCustomer relationships become instant support.\nPartnerships become insurance coverage.\n\n[PAUSE]\n\nMemorise the lists. But explain the connections.\nVague answers lose marks. Precise answers win.\nTwelve marks. That is a full grade swing.\nDo not let them walk away.\n\n[PAUSE]\n\nCan you build the skeleton?\nOr will it crumble under pressure?\n\n[EMPHASIS]\nBuild the model. Own the marks.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050759273,
+    "prompt_tokens": 1238,
+    "prompt_time": 0.085649543,
+    "completion_tokens": 407,
+    "completion_time": 0.779005138,
+    "total_tokens": 1645,
+    "total_time": 0.864654681
+  }
+}

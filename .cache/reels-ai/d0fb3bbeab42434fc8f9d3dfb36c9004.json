@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop fighting. Start fixing.\n\n[PAUSE]\n\nImagine your startup is a kitchen.\nFive cooks. One stove.\nYou need to serve dinner fast.\n\n[PAUSE]\n\nFirst technique: Collaborating.\nThis is the Win-Win zone.\nBoth parties build the solution together.\nUse it when the relationship is complex.\nTime is on your side.\nCo-founders disagree on direction.\nYou run a workshop.\nYou merge both visions.\nThe cake gets bigger.\n\n[PAUSE]\n\nSecond: Compromising.\nSplit the difference.\nEveryone gives up a slice.\nUse it under time pressure.\nOr when power is equal.\nMarketing wants launch now.\nProduct wants perfect code.\nYou launch the MVP.\nFeatures come in version one point one.\nNobody wins fully.\nBut the ship sails.\n\n[PAUSE]\n\nThird: Accommodating.\nYou yield.\nOne side backs down.\nUse it to preserve trust.\nThe designer wants a specific button.\nThe PM says no.\nBut the PM yields instead.\nWhy?\nTo build long-term respect.\nThe issue matters more to them.\nYour relationship is the asset.\n\n[PAUSE]\n\nFourth: Competing.\nAssert your power.\nYou push your view hard.\nUse it for emergencies.\nSafety issues. Ethical lines.\nA founder blocks a launch.\nA safety feature is missing.\nNo debate.\nJust action.\nNon-negotiable boundaries.\n\n[PAUSE]\n\nFifth: Avoiding.\nSidestep the storm.\nPostpone the decision.\nUse it for trivial items.\nOr when emotions run high.\nThe team fights over snacks.\nYou say, let’s decide next week.\nLet the heat cool.\n\n[PAUSE]\n\nThe rule is simple.\nChoose by the issue.\nCollaborate for integration.\nCompete for boundaries.\nCompromise for speed.\nAvoid when delay helps.\n\n[PAUSE]\n\nSo, are you cooking?\nOr just burning the house down?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048399399,
+    "prompt_tokens": 1236,
+    "prompt_time": 0.088093689,
+    "completion_tokens": 451,
+    "completion_time": 0.884418483,
+    "total_tokens": 1687,
+    "total_time": 0.972512172
+  }
+}

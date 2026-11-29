@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou can be profitable and still die.\nHow?\nBecause paper profit is not cash.\nA startup can look rich on paper.\nBut if the bank account is empty, you fail.\nThis is the trap.\nProfit does not equal cash.\nYou must track this weekly.\n\n[PAUSE]\n\nThink of your business like a body.\nProfit is your weight.\nCash is your blood.\nYou can be heavy, but without blood, you stop.\nSo, keep the blood flowing.\n\n[PAUSE]\n\nFirst, shorten the cycle.\nCollect customer cash fast.\nPay suppliers on time.\nFast in, steady out.\nThis keeps the blood moving.\n\n[PAUSE]\n\nSecond, maintain runway.\nRunway is months of life left.\nTarget twelve to eighteen months.\nRaise funds before you hit six.\nDo not wait.\n\n[PAUSE]\n\nThird, separate accounts.\nSplit operating, tax, payroll, and reserve.\nThis prevents accidental spending.\nIt is a wall.\n\n[PAUSE]\n\nFourth, scenario planning.\nForecast base, best, and worst cases.\nUpdate this monthly.\nKnow your limits.\n\n[PAUSE]\n\nProfit is just a number.\nCash is survival.\nKeep the blood flowing.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.072963878,
+    "prompt_tokens": 1048,
+    "prompt_time": 0.104732797,
+    "completion_tokens": 278,
+    "completion_time": 0.484096167,
+    "total_tokens": 1326,
+    "total_time": 0.588828964
+  }
+}

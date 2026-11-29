@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink starting an IT company in Nepal means instant tax bills?\nThink again.\nThe system is actually built to help you.\nBut only if you play by the rules.\n\n[PAUSE]\n\nReframe this.\nYour business is a new car.\nThe tax code is the driver.\nSome drivers are strict.\nSome give you a boost.\n[EMPHASIS]\nYou need to know which one you have.\n\n[PAUSE]\n\nFirst, the boost.\nNepal offers specific incentives for IT startups.\nThis is not a rumor.\nIt is a designed advantage.\nYour goal is to use it.\nLess cash burned on taxes means more cash for code.\n\n[PAUSE]\n\nSecond, the strict driver.\nCompliance requirements.\nThese are non-negotiable.\nYou must meet them.\nMiss a deadline, and the boost vanishes.\nThe strict driver takes the wheel.\nFines happen.\nTrust breaks.\n\n[PAUSE]\n\nSo, what is the takeaway?\nYou have specific incentives.\nYou have strict compliance.\nThey work together.\nUse the incentive.\nRespect the compliance.\nYour startup survives.\nThe driver stays friendly.\nNow, go check your eligibility.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.047049767,
+    "prompt_tokens": 942,
+    "prompt_time": 0.06671906,
+    "completion_tokens": 272,
+    "completion_time": 0.544608845,
+    "total_tokens": 1214,
+    "total_time": 0.611327905
+  }
+}

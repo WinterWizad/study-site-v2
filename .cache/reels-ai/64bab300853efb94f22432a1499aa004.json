@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing how startups make money.\nLook at the engine.\n\n[PAUSE]\n\nImagine a three-legged stool.\nWobble one leg, the whole thing falls.\nNepal’s tech giants are riding these stools.\n\n[PAUSE]\n\nFirst leg: SastoDeal.\nIt is a marketplace.\nYou get product discovery and delivery.\nThe app is the channel.\nThey earn commission on every sale.\nBut trust is fragile.\nDelivery costs eat profits.\nYour plan must define the commission logic first.\nKnow the cost before you forecast volume.\n\nSecond leg: Khalti.\nIt is a digital wallet.\nSimple payments for merchants and users.\nQR codes are the bridge.\nRevenue comes from transaction fees.\nIt grows only when usage grows.\nNot downloads. Usage.\nYou need bank links and fraud controls.\nRegulation is the main risk.\nConnect revenue to active repeat transactions.\n\n[PAUSE]\n\nThird leg: Pathao.\nMobility and delivery in one app.\nRiders get rides. Drivers get income.\nCommissions are the revenue.\nEach service has its own unit economics.\nDo not expand until the core works.\nSafety and legal exposure are the risks.\nSequence your growth carefully.\n\n[PAUSE]\n\n[EMPHASIS]\nA business plan must state which customer pays, why the customer pays, what each side contributes, which partner supplies a critical capability, and which assumption must be tested first.\n\n[PAUSE]\n\nThese startups sell different promises.\nMarketplace access. Payment convenience. Mobility.\nBut they all rely on two-sided networks.\nAnd careful unit economics.\n\n[PAUSE]\n\nSo who pays for your stool?\nAnd is it standing straight?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050517258,
+    "prompt_tokens": 1349,
+    "prompt_time": 0.09551343,
+    "completion_tokens": 377,
+    "completion_time": 0.729183545,
+    "total_tokens": 1726,
+    "total_time": 0.824696975
+  }
+}

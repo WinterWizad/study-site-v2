@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop hiring for vibes.\nThat is how startups die.\n[PAUSE]\nThink of your team as a high-performance engine.\nYou need the right parts.\nAnd the right fuel.\n[PAUSE]\nFirst, hire for capability and learning.\nBalance role skills with expected behaviours.\nCheck learning potential.\nDo not just hire for culture fit.\nDefine three to four core values.\nInterview for them specifically.\n[PAUSE]\nSecond, seek diverse perspectives.\nCognitive diversity beats demographic checkboxes.\nMix domains like tech, ops, and business.\nYou need different brains in the room.\n[PAUSE]\nThird, clear roles plus shared goals.\nUse a RACI matrix.\nAlign OKRs to your vision.\nEvery single hire must know their one metric.\nNo confusion.\nNo wasted effort.\n[PAUSE]\nFourth, build psychological safety.\nPeople must speak up without fear.\nFail fast.\nLearn faster.\nHold blameless post-mortems.\nYour leader admits mistakes first.\nAlways.\n[PAUSE]\nFifth, create a feedback culture.\nKeep it frequent, specific, and two-way.\nDo weekly one-on-ones.\nRun quarterly three-sixty reviews.\nGive real-time recognition.\n[PAUSE]\nAn engine with clear parts and safe fuel runs smooth.\nWithout it, you stall.\nWho is speaking up in your team today?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.051127971,
+    "prompt_tokens": 1068,
+    "prompt_time": 0.073487397,
+    "completion_tokens": 312,
+    "completion_time": 0.593587961,
+    "total_tokens": 1380,
+    "total_time": 0.667075358
+  }
+}

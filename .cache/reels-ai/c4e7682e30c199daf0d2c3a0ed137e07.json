@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nBuilding a ride-share app in Nepal? It is not just code. It is a legal minefield.\n\n[PAUSE]\nThink of the law as a maze. You are the runner. Every wall is a rule.\n\nFirst, the registration wall. You need Pvt Ltd status under OCR. But here is the trap. There is no \"platform\" category in the Motor Vehicles Act. Section 93 only knows transport services. You must fit a square peg in a round hole.\n\n[PAUSE]\nSecond, the identity crisis. Are drivers partners or employees? The Labour Act 2074 applies to workers. If the reality is employment, you inherit social-security duties. Guess wrong, and the bill arrives. Always obtain current labour advice.\n\n[PAUSE]\nThird, the data vault. The Individual Privacy Act 2075 demands consent. Keep data minimal. But listen closely. This Act does not require controller registration. No DPO needed. No 72-hour breach notice. No cross-border transfer rules. It is a lighter cage than you expect.\n\n[PAUSE]\nFourth, the money trail. CIT is 25 percent standard. IT income drops to 20 percent. VAT kicks in if turnover exceeds 50 lakh. TDS applies to driver payouts. Advance tax hits at 40 percent in Poush, 70 in Chaitra, and 100 in Ashad. If drivers are workers, SST applies.\n\n[PAUSE]\nFinally, the safety net. There is no dedicated ride-sharing law. Liability is unclear. But insurance is mandatory. Third-party cover is 50 lakh NPR. Passenger cover varies by age. Drivers need 5 lakh NPR accident cover. Surge pricing must be transparent.\n\n[PAUSE]\nNavigate the maze. Or get stuck.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.04783074,
+    "prompt_tokens": 1285,
+    "prompt_time": 0.090856225,
+    "completion_tokens": 388,
+    "completion_time": 0.737151173,
+    "total_tokens": 1673,
+    "total_time": 0.828007398
+  }
+}

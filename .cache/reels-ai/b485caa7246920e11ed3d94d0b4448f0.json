@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop building miniatures.\nThat is how you kill good ideas.\n\n[PAUSE]\n\nThink of prototyping as a smoke test.\nYou do not build the whole house.\nYou just check if the chimney works.\n\n[PAUSE]\n\nFirst, find the riskiest assumption.\nIs it demand?\nUsability?\nOr technical feasibility?\nPick the one that scares you most.\n\n[PAUSE]\n\nSecond, define the core experience.\nWhat is the user’s job?\nMap the minimum flow to finish it.\nNo extras.\n\n[PAUSE]\n\nThird, choose your tool wisely.\nNeed to test a flow?\nUse a clickable wireframe.\nTesting behaviour?\nUse a wizard-of-oz.\nRemember: a wizard-of-oz looks automated, but people secretly do the work behind the screen.\nTesting integration?\nBuild a functional MVP.\n\n[PAUSE]\n\nFourth, build fast.\nInclude only the risky core.\nRecord your assumptions.\n\n[PAUSE]\n\nFifth, test with real users.\nWatch them struggle.\nDo not explain anything.\nSilence is data.\n\n[PAUSE]\n\nSixth, measure and revise.\nTrack completion, errors, and time.\nAlso check willingness to pay.\n\n[PAUSE]\n\nSeventh, decide.\nContinue, change, or abandon.\nDo not scale a broken assumption.\n\n[PAUSE]\n\nA useful test needs three things.\nA hypothesis.\nA task.\nAnd a success measure.\n\n[PAUSE]\n\nIf trust is the issue, test concierge booking.\nDo not build driver matching yet.\nIf navigation is messy, fix the route map.\nIgnore the payment screen.\n\n[PAUSE]\n\nDocument what you learned.\nNot just what you built.\nKeep the prototype separate from the final product.\nThis stops a polished shell from hiding a weak business idea.\n\n[PAUSE]\n\nThe prototype is an experiment, not a miniature finished product.\n\nSo, ask yourself.\nDid you test the risk?\nOr did you just decorate the mistake?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05949303,
+    "prompt_tokens": 1260,
+    "prompt_time": 0.121680847,
+    "completion_tokens": 453,
+    "completion_time": 0.738148653,
+    "total_tokens": 1713,
+    "total_time": 0.8598295
+  }
+}

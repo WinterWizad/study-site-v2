@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop calling yourself an entrepreneur just because you work for yourself.\nThat is not entrepreneurship.\nThat is just a job.\n[PAUSE]\nReal entrepreneurship is a high-stakes game.\nImagine you are building a house.\nBut you do not own the land.\nYou do not own the bricks.\nAnd you do not know if the roof will hold.\n[PAUSE]\nThe note defines this clearly.\nIt means finding an opportunity.\nGathering resources.\nAnd creating value.\nAll while accepting risk and uncertainty.\n[PAUSE]\nFirst, you identify the opportunity.\nThis is not just about starting a business.\nIt starts with a problem worth solving.\nThis separates true entrepreneurship from simple self-employment.\nIf there is no problem, there is no venture.\n[PAUSE]\nSecond, you assemble resources.\nYou need people, capital, technology, or partnerships.\nHere is the catch.\nThe founder rarely owns all of them.\nYou must orchestrate what you do not possess.\nIt is like conducting an orchestra without owning the instruments.\n[PAUSE]\nThird, you create value.\nThis is the payoff.\nIt can be economic.\nThink revenue and jobs.\nOr it can be social.\nThink inclusion and access.\nOr both.\nThe examiners care about value creation.\nNot just busy activity.\n[PAUSE]\nThe venture can be brand new.\nOr part of an existing organisation.\nThe status does not matter.\nThe risk does.\n[PAUSE]\nSo ask yourself.\nAre you solving a problem?\nAre you orchestrating resources you do not own?\nAre you creating real value?\nIf yes, you are an entrepreneur.\nIf no, you are just working.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.069636206,
+    "prompt_tokens": 1071,
+    "prompt_time": 0.102337044,
+    "completion_tokens": 384,
+    "completion_time": 0.998516917,
+    "total_tokens": 1455,
+    "total_time": 1.100853961
+  }
+}

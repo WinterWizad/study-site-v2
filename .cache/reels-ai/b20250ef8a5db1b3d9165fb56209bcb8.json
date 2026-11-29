@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nDoes making money mean you can break the world?\nNo.\nIt means you have a job to do.\n[PAUSE]\nThink of a company as a bus driver.\nYour job is to get to the destination.\nProfit is the fuel.\nBut if you run over pedestrians, you are not driving.\nYou are causing an accident.\n[PAUSE]\nThis is Corporate Social Responsibility.\nOr CSR.\nIt is the duty to operate ethically.\nYou must contribute to positive social outcomes.\nYou must protect the environment.\nAnd you must treat stakeholders well.\nAll while you chase that profit.\n[PAUSE]\nNow, here is the trap.\nMany think CSR is just a charity check.\nWrong.\nIt includes voluntary actions.\nYes.\nBut statutory duties often apply too.\nDepending on where you are.\nAnd who you are.\nYou cannot hide behind \"voluntary\" if the law says otherwise.\n[PAUSE]\nFor startups, this is not a phase.\nIt is the blueprint.\nResponsibility must shape your products.\nIt dictates your employment practices.\nIt controls your sourcing.\nIt governs your data use.\nAnd it defines your community impact.\nFrom day one.\n[PAUSE]\nYou cannot bolt ethics on later.\nIt has to be in the engine.\n[PAUSE]\nSo, is your business a bus?\nOr a wrecking ball?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050927886,
+    "prompt_tokens": 1014,
+    "prompt_time": 0.069566563,
+    "completion_tokens": 314,
+    "completion_time": 0.603964179,
+    "total_tokens": 1328,
+    "total_time": 0.673530742
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou think you know what people want.\nYou are wrong.\n\n[PAUSE]\n\n[REFRAME]\nMarket needs identification is not a survey.\nIt is a lie detector.\nIt finds the pain people hide.\nIt ignores the polite wishes.\nIt hunts for the itch that scratches itself.\n\n[PAUSE]\n\nThe definition is sharp.\nIt is a systematic process.\nYou discover what users truly need.\nNot what they say they want.\nThere is a huge gap there.\nYour job is to close it.\n\n[PAUSE]\n\nNow, how do you know if it matters?\nThree filters.\nFirst, urgency.\nIs the pain hurting now?\nOr is it a maybe later?\nIf it is later, they will not buy.\nSecond, pervasiveness.\nIs this one guy’s problem?\nOr does the whole crowd feel it?\nSmall crowds make small markets.\nThird, willingness to pay.\nDo they have a wallet ready?\nIf not, it is a hobby.\nNot a business.\n\n[PAUSE]\n\nIf you miss the urgency, you build a toy.\nIf you miss the pervasiveness, you build a niche.\nIf you miss the payment, you build a charity.\n\n[PAUSE]\n\nStop listening to their words.\nStart watching their wallets.\n[EMPHASIS]\nDo they need it, or do they just like the idea?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.055566702,
+    "prompt_tokens": 958,
+    "prompt_time": 0.094720313,
+    "completion_tokens": 313,
+    "completion_time": 0.746937858,
+    "total_tokens": 1271,
+    "total_time": 0.841658171
+  }
+}

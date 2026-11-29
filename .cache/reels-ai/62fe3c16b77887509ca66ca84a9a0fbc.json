@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you are just a freelancer?\nThink again.\n[PAUSE]\n[REFRAME]\nYou are not renting a boat.\nYou are building a ship.\nFrom scratch.\nIn a storm.\n[PAUSE]\n[BODY]\nEntrepreneurship is a specific process.\nFirst, you identify an opportunity.\nA gap in the market.\nA problem worth solving.\nSecond, you assemble resources.\nPeople.\nCapital.\nTechnology.\nYou gather the crew and the fuel.\nThird, you create value.\nThrough a new or existing venture.\n[PAUSE]\nBut here is the catch.\nYou accept risk.\nAnd uncertainty.\nYou do not know if the engine will hold.\n[PAUSE]\nThis is not self-employment.\nSelf-employment is trading time for money.\nEntrepreneurship is building value.\nEconomic.\nOr social.\n[PAUSE]\nIf you are not solving a problem,\nyou are not an entrepreneur.\nYou are a worker.\n[PAUSE]\n[EMPHASIS]\nSo, what problem are you solving?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.056797584,
+    "prompt_tokens": 987,
+    "prompt_time": 0.085467946,
+    "completion_tokens": 248,
+    "completion_time": 0.413258157,
+    "total_tokens": 1235,
+    "total_time": 0.498726103
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "transcript": "[HOOK] Ever wonder why some Nepali startups skyrocket while others flop?  \n[REFRAME] Imagine a mountain climber who not only sees the summit but also knows how to pack, how to climb, and how to keep going when the wind blows.  \n[PAUSE]  \nFirst beat: Opportunity recognition. Think of it as spotting a hidden shortcut up the mountain. You spot a problem others ignore and turn it into a path to profit. For instance, Amit Agrawal saw Nepal’s cash‑dominance as a gap, not a barrier, and built eSewa to fill it.  \n[PAUSE]  \nSecond beat: Resilience, or grit. That’s the climber who keeps moving when the rope snaps or the trail gets icy. Pathao’s founders faced a 2015 blockade, tough regulation, and funding droughts, yet they kept climbing.  \n[PAUSE]  \nThird beat: Resource orchestration. Picture the climber who uses every gear—rope, harness, local guides—to reach the peak, instead of buying a brand‑new set. Khalti leveraged existing telecom and bank networks, avoiding the cost of building its own infrastructure.  \n[PAUSE]  \n[VERBATIM BLOCK]  \n> “Resilience / grit: persists through failure, rejection, cash crunches; treats failure as data.”  \n[PAUSE]  \nCLOSE] So, if you’re building a startup, think of yourself as that climber: spot the shortcut, keep climbing, and use every tool at hand. Can you see your own mountain now?",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.155862613,
+    "prompt_tokens": 1167,
+    "prompt_time": 0.05083097,
+    "completion_tokens": 344,
+    "completion_time": 0.385452781,
+    "total_tokens": 1511,
+    "total_time": 0.436283751,
+    "prompt_tokens_details": {
+      "cached_tokens": 768
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 12
+    }
+  }
+}

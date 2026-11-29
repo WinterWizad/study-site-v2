@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nTen hours. Twenty-four marks.\nThat is the ceiling.\nBut the floor depends on your choices.\n\n[REFRAME]\nThink of this unit as a high-stakes buffet.\nYou control the plate.\nPick the heavy dishes, and you win.\nPick the light ones, and you starve.\n\n[PAUSE]\n\nFirst, the small bites.\nA7 covers funding sources.\nA8 covers digital marketing.\nTwo marks each.\nQuick. Sharp. Do not skip.\nThey are the appetizers.\n\n[PAUSE]\n\nNext, the mid-course.\nB16 is a five-marker on CRM.\nCustomer Relationship Management.\nIt is a framework, not a list.\nYou need structure.\nYou need logic.\nIf you just name tools, you fail.\nShow the system.\n\n[PAUSE]\n\nNow, the main course.\nThis is where the game is decided.\nC18 is a ten-marker.\nExplain three funding sources.\nBut do not just name them.\nGive the mechanism.\nList the pros and cons.\nAnd here is the trap.\nYou need a defensible Nepal example.\nGeneric answers get generic marks.\nLocal context gets full marks.\nThis is your differentiator.\n\n[PAUSE]\n\nFinally, the side dish.\nC20b asks for digital marketing techniques.\nAnd sales techniques for startups.\nFive marks.\nIt pairs with A8.\nMaster the digital mix.\nConnect it to sales.\nDo not treat them as separate islands.\n\n[PAUSE]\n\nAnd the case study?\nMakeMyTrip.\nIt is not a history test.\nDo not list dates.\nAnalyze the growth.\nWhy did it work?\nHow did it scale?\nUse the framework you built.\n\n[PAUSE]\n\n[EMPHASIS]\nUp to 24 marks in the model question.\nTwo 2-markers.\nOne 5-marker.\nOne 10-marker.\nAnd half of C20.\n\n[PAUSE]\n\nThe buffet is set.\nThe plate is empty.\nWhat are you serving first?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05090748,
+    "prompt_tokens": 1294,
+    "prompt_time": 0.089417965,
+    "completion_tokens": 468,
+    "completion_time": 0.890971601,
+    "total_tokens": 1762,
+    "total_time": 0.980389566
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Your idea is dead.\nUnless it passes three filters.\n\n[PAUSE]\n\nMost startups die because they skip the autopsies.\nWe call this the Quick Evaluation Framework.\nThink of it like a bouncer at a club.\nThree bouncers.\nIf you fail one, you do not enter.\n\n[PAUSE]\n\nFirst bouncer: Desirability.\nThe question is simple.\nDo users need this urgently?\nIf the answer is \"maybe,\" you fail.\nYou need a validated need.\nSpecifically, step four of B12.\nNo pain, no gain.\n\n[PAUSE]\n\nSecond bouncer: Feasibility.\nCan we actually build this?\nLook at your resources.\nCheck the tech stack.\nLook at your team.\nCount your capital.\nCheck the timeline.\nIf you cannot deliver it, it is a fantasy.\nNot a business.\n\n[PAUSE]\n\nThird bouncer: Viability.\nCan it make money sustainably?\nYou need solid unit economics.\nYour LTV must beat your CAC.\nAnd you need a clear path to scale.\nIf the math does not work, you are a charity.\nAnd charities run out of donors.\n\n[PAUSE]\n\nHere is the exam trick.\n> if asked to \"evaluate an idea,\" name the three filters and apply them in one sentence each.\n\n[PAUSE]\n\nDesirability.\nFeasibility.\nViability.\n\n[PAUSE]\n\nClose.\n\n[EMPHASIS] Which bouncer stopped you?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.052355821,
+    "prompt_tokens": 1020,
+    "prompt_time": 0.070558186,
+    "completion_tokens": 343,
+    "completion_time": 0.651562284,
+    "total_tokens": 1363,
+    "total_time": 0.72212047
+  }
+}

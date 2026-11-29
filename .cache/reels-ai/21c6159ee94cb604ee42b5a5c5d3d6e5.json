@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop thinking of leadership as a personality trait. It is a mechanical pattern.\n[PAUSE]\nThink of a ship.\n[EMPHASIS]\nLeadership style is the consistent pattern of behavior a leader uses to influence, guide, and direct a team.\nIt covers four specific levers.\nDecision-making.\nCommunication.\nDelegation.\nAnd motivation.\n[PAUSE]\nNow, look at the wheel.\nIt sits on a spectrum.\nFirst, Autocratic.\nThe captain grabs the wheel.\nThey decide everything.\nThe crew just rows.\nSecond, Democratic.\nThe crew checks the horizon.\nThey share the decision.\nThird, Laissez-faire.\nThe captain steps back.\nThe team self-directs.\n[PAUSE]\nBut the ocean changed.\nModern variants emerged.\nTransformational leadership.\nThis style inspires change.\nIt pushes the ship into new waters.\nAnd Servant leadership.\nThe leader serves the team.\nThey clear obstacles so the crew can steer.\n[PAUSE]\nSo, when you define it, remember the levers.\nInfluence.\nGuide.\nDirect.\nAnd the style?\nIt is just how you hold the wheel.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.046772909,
+    "prompt_tokens": 1009,
+    "prompt_time": 0.076456307,
+    "completion_tokens": 269,
+    "completion_time": 0.511557538,
+    "total_tokens": 1278,
+    "total_time": 0.588013845
+  }
+}

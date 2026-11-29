@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop writing twenty-five words.\nYou are losing marks.\nRight now.\n\n[PAUSE]\n\nThink of this unit as a map.\nIt is simple.\nBut you need the right compass.\nIf you miss a spot, you get lost.\n\n[PAUSE]\n\nFirst, the definition.\nGroup A is two marks each.\nNot one.\nWrite about fifty-five words.\nExplain the importance.\nDo not just name it.\nName and explain.\n\n[PAUSE]\n\nNext, the ecosystem.\nThis is the soil.\nIt is foundational.\nYou will need this vocabulary.\nFor the whole paper.\nKnow it cold.\n\n[PAUSE]\n\nThen, the trap.\nQuestion B11.\nIt asks for three characteristics.\nWith explanation.\nIf you write three words, you lose half.\nList them.\nThen explain each one.\nThat is how you keep the score.\n\n[PAUSE]\n\nAnd the tools.\nICT plays a role.\nCase studies matter.\nLook at eSewa.\nLook at Khalti.\nThese are real examples.\nThey ground the theory.\n\n[PAUSE]\n\nTotal exposure?\nUp to nine marks.\nTwo two-markers.\nOne five-marker.\nIt is lower yield.\nBut it is the base.\nBuild it right.\nOr the rest falls.\n\n[PAUSE]\n\nSo, ready to build?\nDon’t just list.\nExplain.\nAnd keep that compass sharp.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054235329,
+    "prompt_tokens": 1162,
+    "prompt_time": 0.082602117,
+    "completion_tokens": 330,
+    "completion_time": 0.62883922,
+    "total_tokens": 1492,
+    "total_time": 0.711441337
+  }
+}

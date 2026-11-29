@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStuck on a blank page?\nYour brain is a locked room.\nYou need two keys.\n\n[PAUSE]\n\n[REFRAME]\nThink of your mind as a messy garage.\nYou need to clear space before you park a new car.\n\n[PAUSE]\n\n[BODY]\nFirst key: Brainstorming.\nThrow every idea out.\nNo judgment until the pile is high.\nQuantity beats quality at the start.\nBuild on your friend’s weird thought.\nThis is for early divergence.\nFind the wild paths.\n\n[PAUSE]\n\nSecond key: SCAMPER.\nTake an existing product.\nApply seven prompts to twist it.\nSubstitute the material.\nCombine two features.\nAdapt a rival’s trick.\nModify the scale.\nPut it to another use.\nEliminate the waste.\nReverse the process.\nThis is for improving or pivoting.\nMake the old thing new.\n\n[PAUSE]\n\n[CLOSE]\nClear the garage.\nPark the new car.\nWhich key do you hold?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.058173539,
+    "prompt_tokens": 1019,
+    "prompt_time": 0.096720321,
+    "completion_tokens": 233,
+    "completion_time": 0.420286917,
+    "total_tokens": 1252,
+    "total_time": 0.517007238
+  }
+}

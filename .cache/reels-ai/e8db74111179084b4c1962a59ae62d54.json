@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou built it. Someone stole it.\n[PAUSE]\nIntellectual property is your shield.\n[EMPHASIS]\nIt is a legal right.\nIt protects creations of the mind.\nThink of it as a fence.\nYou control commercial use.\nNo unauthorised copying.\n[PAUSE]\nNepal has four tools.\nFirst, patents.\nThese cover inventions.\nSecond, trademarks.\nThese guard brand names and logos.\nThird, copyright.\nThis protects original works and software code.\nFourth, industrial designs.\nThese cover product appearance.\n[PAUSE]\nHere is the trap.\nDesigns get five years.\nRenew twice.\nFive years each.\nMaximum fifteen years.\n[PAUSE]\nStartups must act.\nRegister important assets.\nProtect confidential know-how.\nUse contracts.\n[PAUSE]\nYour mind makes it.\nThe law keeps it yours.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.06793505,
+    "prompt_tokens": 1028,
+    "prompt_time": 0.094119125,
+    "completion_tokens": 208,
+    "completion_time": 0.647530992,
+    "total_tokens": 1236,
+    "total_time": 0.741650117
+  }
+}

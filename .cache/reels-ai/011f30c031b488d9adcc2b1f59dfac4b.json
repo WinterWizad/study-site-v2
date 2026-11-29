@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour software is not a magic wand. It is a mirror.\n[PAUSE]\nIf your leadership is weak, the tech just makes you fail faster.\n[PAUSE]\nThink of your startup as a ship. ICT is the navigation system.\nBut you still need a captain who knows how to read the screen.\n[PAUSE]\nFirst, opportunity recognition.\nAnalytics expose shifting customer behaviour.\nYou see the market signals before your competitors do.\n[PAUSE]\nSecond, resilience.\nKeep the data on failed experiments.\nLearn from the crash without blaming the pilot.\n[PAUSE]\nThird, resource orchestration.\nShared dashboards and cloud tools connect your specialists.\nNo more silos. Everyone sees the same map.\n[PAUSE]\nFourth, vision and execution.\nGoals, owners, and deadlines must be visible.\nIf it is not on the dashboard, it is not real.\n[PAUSE]\nFifth, servant leadership.\nICT removes routine drudgery.\nIt allows asynchronous work and easier access to feedback.\nYou serve the team, not the other way around.\n[PAUSE]\nBut watch out.\nA founder can become a control freak.\nSurveillance replaces trust.\nTool-heavy culture kills human connection.\n[PAUSE]\n[PAUSE]\nAccess to dashboards must match responsibility, and personal data should remain limited to what the team needs.\n[PAUSE]\n[PAUSE]\nSo, be deliberate.\nChoose software that improves the behaviour you need.\nTrain leaders to interpret the outputs.\nKeep final decisions human and accountable.\n[PAUSE]\nAlgorithms support, but humans decide.\nTech cannot reveal fear or conflict.\nYou still need to talk to your people.\n[PAUSE]\nSo, is your tech empowering your leadership?\nOr is it just a fancy cage?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.095405324,
+    "prompt_tokens": 1229,
+    "prompt_time": 0.087257294,
+    "completion_tokens": 408,
+    "completion_time": 0.777888968,
+    "total_tokens": 1637,
+    "total_time": 0.865146262
+  }
+}

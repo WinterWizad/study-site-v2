@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink sustainability is just planting trees?\nYou are missing the money.\n[PAUSE]\n[REFRAME]\nPicture your startup as a ship.\nIf the hull leaks, you sink.\nSustainability is the four bolts holding it together.\nMissing one, and the whole vessel capsizes.\nLet’s tighten them.\n[PAUSE]\nFirst, Environmental.\nThis is your footprint.\nReduce carbon, waste, and energy.\nUse circular design.\nThink electric vehicle fleets.\nGo paperless.\nOptimize your servers.\nIf you ignore this, regulation will crush you.\n[PAUSE]\nNext, Social.\nThis is your people.\nEnsure fair labour and diversity.\nInvest in the community.\nProvide driver insurance.\nPrioritize women safety.\nHire locally.\nIf you treat people like numbers, they will quit.\nAnd take your brand with them.\n[PAUSE]\nThird, Governance.\nThis is your brain.\nPractice transparency and ethics.\nDiversify the board.\nHandle data ethics with care.\nPublish open salaries.\nKeep the board independent.\nBuild privacy by design.\nWithout this, trust evaporates instantly.\n[PAUSE]\nFinally, Economic.\nThis is your fuel.\nPay fair wages.\nDiversify suppliers.\nSource locally.\nPay above minimum wage.\nUse Nepali vendors.\nSign fair contracts.\nExploiting value here creates a short-term spike.\nBut a long-term crash.\n[PAUSE]\n[EMPHASIS]\nThe ship needs all four bolts.\nEnvironmental, Social, Governance, Economic.\nDrop one, and you drift.\n[PAUSE]\n[CLOSE]\nSo, which bolt is loose on your ship?\nFix it before the storm hits.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.287717509,
+    "prompt_tokens": 1014,
+    "prompt_time": 0.091149739,
+    "completion_tokens": 392,
+    "completion_time": 0.769481006,
+    "total_tokens": 1406,
+    "total_time": 0.860630745
+  }
+}

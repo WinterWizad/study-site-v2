@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou have a brilliant idea.\nBut no money.\nWelcome to the startup trap.\n[PAUSE]\nThink of funding as fuel.\nYou can walk, take a taxi, or buy a rocket ship.\nEach has a different cost.\n[PAUSE]\nFirst, bootstrapping.\nThis is walking.\nYou use personal savings.\nThen you reinvest revenue.\nCustomers pay your bills.\nNo outside investors.\nYou keep one hundred percent ownership.\nTotal freedom.\nBut it is slow.\nAnd risky.\nYour personal cash is on the line.\nIn Nepal, SastoDeal did this.\nThey proved demand before taking big money.\n[PAUSE]\nSecond, angel investment.\nThis is the taxi.\nOne or more individuals.\nThey put in personal capital.\nIn exchange, they get equity.\nA slice of your company.\nWhy is this better?\nFaster than big funds.\nAngels give advice too.\nMentorship and introductions.\nBut you lose some control.\nOne angel rarely funds a giant scale-up.\nIn Nepal, look at NIC or Antarprerana.\nNote: One Ladder is a fund, not an angel.\nDo not mix them up.\n[PAUSE]\nThird, venture capital.\nThis is the rocket ship.\nA licensed fund pools money.\nThey check your team and market.\nThen they negotiate valuation.\nThey want governance rights.\nPros? Huge capital.\nCredibility and hiring help.\nCons? Heavy dilution.\nYou may lose decision rights.\nPressure to grow fast.\nNepal examples include Dolma Impact Fund.\nThe market is small.\nCheck the actual terms.\nDo not chase famous names.\n[PAUSE]\nHere is the rule.\nMatch the source to the milestone.\nBootstrap to prove demand.\nAngels to accelerate.\nVC for repeatable economics.\n[PAUSE]\nNever accept money before stating the amount, use of funds, expected runway, and rights each investor receives.\n[PAUSE]\nSo, how far can you walk\nbefore you need a rocket?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.051046917,
+    "prompt_tokens": 1421,
+    "prompt_time": 0.103062818,
+    "completion_tokens": 467,
+    "completion_time": 0.889741117,
+    "total_tokens": 1888,
+    "total_time": 0.992803935
+  }
+}

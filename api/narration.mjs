@@ -378,7 +378,8 @@ export function createNarrationHandler({
 
         // Determine TTS input text: AI segments use the Groq transcript (not the plain note)
         let ttsText = segment.text;
-        if (segment.id.startsWith('aiseg-')) {
+        if (segment.id.startsWith('aiseg-') && !segment.groqGeneratedAt) {
+          // Only check cache if segment wasn't pre-processed by generate-groq-transcripts
           const cacheDir = path.join(rootDir, '.cache', 'reels-ai');
           const groqTranscript = findGroqTranscript(segment.text, cacheDir);
           if (groqTranscript) {

@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder how a ride‑sharing app like Pathao turns a wild idea into a daily driver?  \n[REFRAME] Think of it as baking a cake: you need the right ingredients, a clear recipe, and a taste test before serving the whole bakery.  \n\n[PAUSE] First, trend scan. Spot the rising trends—smartphone use, digital payments, city traffic, gig work. These are your flour and sugar, shaping the market.  \n\n[PAUSE] Second, problem observation. Watch commuters: unsafe microbuses, unreliable taxis, no price transparency, cash‑only. These pain points are the bitter flavors you must eliminate.  \n\n[PAUSE] Third, technique application. Run SCAMPER on “taxi service.” Substitute the phone with an app. Combine ride and payment. Adapt the driver‑partner model. That’s your recipe tweak to make the cake tastier.  \n\n[PAUSE] Fourth, MVP definition. Pinpoint the riskiest assumption: will riders trust an app? Build a concierge MVP—WhatsApp booking—so you can test trust without a full kitchen.  \n\n[PAUSE] Fifth, validation loop. Measure repeat rate, NPS, driver earnings. Iterate until the cake rises, then scale the bakery.  \n\n[PAUSE] > \"The riskiest assumption is whether riders will trust an app.\"  \n\n[PAUSE] Close: Just like a chef keeps tasting, keep testing until your ride‑sharing app is the best dish in town.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.255432829,
+    "prompt_tokens": 1081,
+    "prompt_time": 0.054947447,
+    "completion_tokens": 329,
+    "completion_time": 0.367649792,
+    "total_tokens": 1410,
+    "total_time": 0.422597239,
+    "completion_tokens_details": {
+      "reasoning_tokens": 11
+    }
+  }
+}

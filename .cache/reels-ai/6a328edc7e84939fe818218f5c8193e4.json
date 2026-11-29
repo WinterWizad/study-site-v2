@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nMost marketing lies.\nEthical marketing tells the truth.\n\n[PAUSE]\n\nThink of trust like a bank account.\nEvery honest ad deposits money.\nEvery trick withdraws it.\n[EMPHASIS]\nYou want the account to stay open.\n\n[PAUSE]\n\nFirst, Truthfulness and Transparency.\nNo hidden fees. No bait-and-switch.\nA ride-share shows the exact fare upfront.\nNo surge price surprises at the door.\nClear cancellation rules.\nYou know what you pay before you click.\n\n[PAUSE]\n\nSecond, Respect for Privacy.\nData is borrowed, not stolen.\nConsent is key. No dark patterns.\nEasy opt-out buttons.\nYour ride data matches drivers.\nIt never gets sold to third parties.\nThe privacy policy is plain English.\n\n[PAUSE]\n\nThird, Inclusivity and Non-Discrimination.\nMarketing mirrors real people.\nNo stereotypes.\nFeature women riders.\nHighlight accessibility features.\nOffer language options like Nepali and English.\nEveryone sees themselves in the ad.\n\n[PAUSE]\n\nFourth, Social Responsibility.\nSupport positive behavior.\nNever exploit vulnerability.\nPromote helmet use.\nChampion driver welfare.\nDo not run \"drink and ride\" ads.\nThat is just asking for trouble.\n\n[PAUSE]\n\nUnethical plays win the week.\nThey lose the decade.\nTrust is your durable moat.\nBank the truth.\nKeep the account open.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05505278,
+    "prompt_tokens": 1144,
+    "prompt_time": 0.115979778,
+    "completion_tokens": 321,
+    "completion_time": 0.928307367,
+    "total_tokens": 1465,
+    "total_time": 1.044287145
+  }
+}

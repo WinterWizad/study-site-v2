@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop saying \"I build apps.\"\nThat is not a business.\nA business model is the engine.\n\n[PAUSE]\n\nImagine you are a chef.\nYou need more than just a recipe.\nYou need a restaurant.\nThe recipe is your product.\nThe location is your channel.\nThe menu is the value.\nYour business model is the entire map.\nIt connects the hungry customer to your plate.\n\n[PAUSE]\n\nHere is the core definition.\nIt explains how you create, deliver, and capture value.\nCreate it with your product.\nDeliver it through channels and relationships.\nCapture it through revenue.\nBut you must watch the ledger.\nA strong model earns money.\nWhy?\nBecause customer value exceeds delivery cost.\nIf it is cheaper to make than the customer values, you win.\n\n[PAUSE]\n\nNow, look at the IT startup angle.\nIt shows how you scale.\nYou must cover four heavy costs.\nTechnology. People. Marketing. And compliance.\nIf you ignore compliance, the engine seizes.\n\n[PAUSE]\n\nSo, when the exam asks you to define it, do not just list parts.\nExplain the loop.\nHow value moves from problem to profit.\nCan your model survive the cost of scaling?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054511403,
+    "prompt_tokens": 1010,
+    "prompt_time": 0.071655467,
+    "completion_tokens": 281,
+    "completion_time": 0.534447336,
+    "total_tokens": 1291,
+    "total_time": 0.606102803
+  }
+}

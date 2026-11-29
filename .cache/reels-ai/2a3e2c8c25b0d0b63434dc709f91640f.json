@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou have money. You have goals.\nNow you need a plan.\nMost startups fail because they guess.\nYou will not guess.\n\n[PAUSE]\n\nThink of your budget as a ship.\nThe ocean is volatile.\nYour budget is the hull.\nIf it cracks, you sink.\n\n[PAUSE]\n\nFirst technique: Zero-based budgeting.\nStart from zero. Every time.\nNo past habits. No \"we always did this.\"\nJustify every single expense from scratch.\nThis is for early stage.\nIt forces cost discipline.\nIt hurts. But it saves you.\n\n[PAUSE]\n\nSecond: Rolling forecast.\nDo not look three years ahead.\nLook twelve months.\nUpdate it monthly or quarterly.\nWhy? Because your world changes.\nA startup in a volatile environment needs agility.\nIf the tide shifts, you shift.\n\n[PAUSE]\n\nThird: Top-down plus Bottom-up.\nLeadership sets the targets.\nTeams provide the detail.\nThis creates alignment.\nIt also brings realism.\nLeaders see the view from the tower.\nTeams feel the ground.\nYou need both.\n\n[PAUSE]\n\nFourth: Milestone-based budgeting.\nDo not release all cash at once.\nHold the funds.\nRelease them only when you hit milestones.\nThis is for investor-backed ventures.\nIt is phased execution.\nYou earn the next chunk.\n\n[PAUSE]\n\nFifth: Contingency buffer.\nIdentify your risks.\nSize the reserve based on uncertainty.\nIf your assumptions are volatile, this is vital.\nIt is your life raft.\nYou hope you never use it.\nYou pray you did pack it.\n\n[PAUSE]\n\n[EMPHASIS]\nEvery technique is a choice.\nZero-based cuts the fat.\nRolling adapts to the storm.\nTop-down aligns the crew.\nMilestones prove the work.\nBuffer saves the ship.\n\n[PAUSE]\n\nYour budget is not a number.\nIt is a strategy.\nPick your tools.\nBuild your hull.\nNavigate the storm.\nDo not sink.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.063409645,
+    "prompt_tokens": 1025,
+    "prompt_time": 0.090876163,
+    "completion_tokens": 466,
+    "completion_time": 1.007497335,
+    "total_tokens": 1491,
+    "total_time": 1.098373498
+  }
+}

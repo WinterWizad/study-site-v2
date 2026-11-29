@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink launching a ride-share app in Nepal is easy? Think again.\nThe law treats your platform like a ghost.\n\n[PAUSE]\n\nImagine your company is a house.\nBut the landlord is confused about who lives inside.\n\nFirst, the house itself.\nYou register a private limited company.\nThen you register the transport service under Section 93 of the Motor Vehicles Act.\nThere is no \"platform\" category.\nYou are just a transport service.\nThe label matters.\n\n[PAUSE]\n\nNow, the people inside.\nAre your drivers partners or employees?\nThe Labour Act 2074 applies to workers.\nIf the reality is employment, you owe social security fund duties.\nCall them partners, but treat them like employees, and the law catches you.\n\n[PAUSE]\n\nNext, the data.\nThe Privacy Act 2075 is your rulebook.\nYou need consent, purpose limitation, and data minimisation.\nBut here is the gap.\nThere is no controller registration.\nNo Data Protection Officer.\nNo 72-hour breach notice.\nNo cross-border rule.\nYou are flying blind on privacy compliance.\n\n[PAUSE]\n\nNow, the money.\nCorporation Income Tax is 25 percent, or 20 percent if notified.\nVAT kicks in if turnover exceeds 50 lakh or transactions exceed 30 lakh.\nTDS follows specific sections and thresholds.\nAdvance tax is cumulative.\n40 percent, then 70, then 100.\nIf you have workers, you pay Social Security Tax.\nThe math is rigid.\n\n[PAUSE]\n\nFinally, safety.\nThere is no ride-sharing regulation.\nAccident liability is unclear.\nInsurance is mandatory.\nThird-party cover is 50 lakh.\nPassenger cover is 1 lakh, 50 thousand, or 25 thousand.\nDriver cover is 5 lakh.\nSurge pricing needs transparency.\nDispute resolution must exist.\n\n[PAUSE]\n\nThe house is built, but the locks are missing.\nWho pays when the door breaks?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.049599007,
+    "prompt_tokens": 1155,
+    "prompt_time": 0.081874129,
+    "completion_tokens": 461,
+    "completion_time": 0.874611585,
+    "total_tokens": 1616,
+    "total_time": 0.956485714
+  }
+}

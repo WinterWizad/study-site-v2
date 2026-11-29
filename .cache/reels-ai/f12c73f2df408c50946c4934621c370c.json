@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nRunning an IT startup in Nepal? You are not just building code. You are navigating a maze of five specific tax heads. Miss one, and the government comes knocking.\n\n[PAUSE]\n\nThink of your startup as a house. Every room has a different cost to maintain.\n\n[PAUSE]\n\nThe first room is Corporate Income Tax. The standard rate is twenty-five percent. But listen closely. If you earn income from notified IT industries for a full year, your rate drops to twenty percent. This is your biggest lever.\n\n[PAUSE]\n\nNext is Value Added Tax. The rate is thirteen percent. You must register if your turnover in the preceding twelve months exceeds fifty lakh Nepali Rupees, or if taxable transactions cross thirty lakh. Once you cross that line, you have thirty days to register. After that, you file monthly returns.\n\n[PAUSE]\n\nThen comes Tax Deducted at Source. This varies wildly. Paying a non-resident or a non-VAT registered entity? That is fifteen percent. Paying service fees to a VAT-registered company? Just one and a half percent. Rent is ten percent. You must deposit this by the twenty-fifth of the following month.\n\n[PAUSE]\n\nAdvance Tax works like a ladder. You pay cumulative instalments. Forty percent by the end of Poush. Seventy percent by the end of Chaitra. One hundred percent by the end of Ashad.\n\n[PAUSE]\n\nSocial Security Tax is twenty percent total. Eleven percent from you as the employer. Nine percent from the employee.\n\n[PAUSE]\n\nNow, the sweeteners. You get a five-year tax holiday, but only in SEZs or IT Parks. Verify the current Finance Act. You also get accelerated depreciation. Twenty-five percent depreciable. And up to fifty percent of qualifying R&D spend is deductible from taxable income.\n\n[PAUSE]\n\n[EMPHASIS]\nSo, is your startup a house with a mortgage, or a hotel with a discount code? Know which rooms you are renting.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.047254431,
+    "prompt_tokens": 1392,
+    "prompt_time": 0.095582935,
+    "completion_tokens": 437,
+    "completion_time": 0.830625964,
+    "total_tokens": 1829,
+    "total_time": 0.926208899
+  }
+}

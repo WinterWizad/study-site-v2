@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop losing marks on tiny mistakes.\nYour exam is a minefield.\nOne wrong step, and the points vanish.\n\n[PAUSE]\n\nThink of the exam paper as a strict landlord.\nHe has specific rules for the rent.\nBreak them, and he kicks you out.\nLet’s check the lease.\n\n[PAUSE]\n\nFirst trap.\nGroup A questions are worth two marks.\nYou write one sentence.\nThe landlord rejects it.\nWhy?\nIt needs about fifty-five words.\nGive the definition.\nAdd substance.\nCite clauses.\nName pillars.\nShow examples.\nOne line is not enough.\n\n[PAUSE]\n\nSecond trap.\nQuestion B11 says \"explain.\"\nYou list words like a robot.\nBoring.\nThe landlord wants sentences.\nName the trait.\nExplain it in one line.\nGive a Nepal example.\nThat is the payment he accepts.\n\n[PAUSE]\n\nThird trap.\nYou call it a small business.\nWrong.\nEntrepreneurship is different.\nIt is opportunity plus innovation.\nIt is about growth.\nIdentify the chance.\nAssemble resources.\nCreate value.\nSmall business just survives.\nEntrepreneurship explodes.\n\n[PAUSE]\n\nFourth trap.\nYou forget Nepal.\nThe paper loves local awareness.\nFor every pillar, add one line.\nWhat is the status in Nepal?\nIgnore this, and you fail the vibe check.\n\n[PAUSE]\n\nFifth trap.\nYou list \"passion\" as a trait.\nToo vague.\nNot in the research.\nDo not use it.\nUse the five research-backed traits only.\nPassion is a feeling.\nResearch is fact.\n\n[PAUSE]\n\n[EMPHASIS]\nThe landlord is watching.\nWrite the full definition.\nUse full sentences.\nName the opportunity.\nCite Nepal.\nSkip the passion.\n\n[PAUSE]\n\nYou are not just writing.\nYou are paying the exact rent.\nDo not starve the landlord.\nKeep the marks.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.114546146,
+    "prompt_tokens": 1071,
+    "prompt_time": 0.076686568,
+    "completion_tokens": 456,
+    "completion_time": 0.923998981,
+    "total_tokens": 1527,
+    "total_time": 1.000685549
+  }
+}

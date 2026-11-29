@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop treating your business plan like a museum exhibit.\nIt is not decoration.\nIt is a weapon.\n\n[PAUSE]\n\nMost students think a Business Model Canvas is the whole game.\nIt is just the sketch.\nThe Business Plan is the blueprint.\nIt expands that sketch into an execution roadmap.\nYou need it for two reasons.\nInternal alignment.\nExternal fundraising.\n\n[PAUSE]\n\nThink of the Canvas as a napkin drawing.\nThe Plan is the architectural blueprint.\nWithout the blueprint, you build a wobbly table.\nWith it, you build a skyscraper.\n\n[PAUSE]\n\nFirst, internal alignment.\nThis keeps your team rowing in the same direction.\nIf Marketing pushes left and Sales pushes right, you sink.\nThe plan forces everyone to look at the same map.\nIt stops the chaos before it starts.\n\n[PAUSE]\n\nSecond, external fundraising.\nInvestors do not fund vibes.\nThey fund clarity.\nYour plan proves you know where the money goes.\nIt turns a dream into a documented strategy.\nNo plan, no check.\n\n[PAUSE]\n\nSo here is the truth.\nThe Canvas shows what you want to sell.\nThe Plan shows how you will survive.\nOne is a wish.\nThe other is a promise.\n\nWhich one do you have in your pocket right now?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.131068832,
+    "prompt_tokens": 949,
+    "prompt_time": 0.067704967,
+    "completion_tokens": 298,
+    "completion_time": 0.588436728,
+    "total_tokens": 1247,
+    "total_time": 0.656141695
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour startup is on fire.\nNot the good kind.\nCo-founders are screaming.\nPriorities are clashing.\nWho gets the money?\nWho gets the shares?\n[PAUSE]\nIt feels personal.\nIt is not.\nIt is just friction.\n[PAUSE]\nThink of your team as a car engine.\nConflict is the heat.\nToo much heat melts the block.\nNo heat means no power.\nYou need to manage the temperature.\n[PAUSE]\nFirst, name the beast.\nCo-founder disputes.\nPriority clashes.\nResource allocation.\nEquity splits.\nThese are the four fires.\n[PAUSE]\nSecond, speed is the cure.\nResolve it fast.\nDrag it out, and the trust evaporates.\nQuick fixes save the relationship.\nSlow fixes kill it.\n[PAUSE]\nThird, protect the bond.\nThe goal is not winning.\nThe goal is keeping the team intact.\nIf the relationship breaks, the company dies.\n[PAUSE]\nSo, how do you cool the engine?\nYou address the issue, not the person.\nYou fix the process, not the ego.\n[PAUSE]\nConflict is inevitable.\nYou cannot stop the heat.\nBut you can control the engine.\nKeep the power.\nLose the damage.\n[PAUSE]\nCan your engine handle the heat?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.061488207,
+    "prompt_tokens": 950,
+    "prompt_time": 0.090022873,
+    "completion_tokens": 309,
+    "completion_time": 1.132848065,
+    "total_tokens": 1259,
+    "total_time": 1.222870938
+  }
+}

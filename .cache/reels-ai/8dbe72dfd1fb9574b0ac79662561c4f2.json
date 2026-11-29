@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nBuilding a ride-share app is not just code. It is a machine.\nIf the machine breaks, you break.\n[PAUSE]\nThink of your startup as a high-speed train.\n[PAUSE]\nFirst, the crew.\nYou need founders and key hires.\nWho is the CTO?\nWho handles safety?\nWho does marketing?\nDraw the org chart.\nIf the crew is confused, the train stalls.\n[PAUSE]\nNext, the tracks.\nThese are your processes.\nHow do drivers onboard?\nHow do you handle a crash?\nHow are payouts sent?\nIf these steps are messy, riders get stuck.\n[PAUSE]\nNow, the engine room.\nYour tech stack.\nThe app uses React Native or Flutter.\nThe backend runs on Node or Go.\nThe database is PostgreSQL.\nThe infrastructure lives on AWS or GCP.\nPick the right tools.\nWrong tools mean slow trains.\n[PAUSE]\nThen, the fuel suppliers.\nYou need a payment gateway.\nTelecom links.\nInsurance policies.\nBackground checks.\nVehicle partners.\nCut one link, and the train stops running.\n[PAUSE]\nFinally, the destination.\nMilestones.\nLaunch the MVP.\nHit one thousand rides per day.\nReach ten thousand rides per day.\nHit break-even.\nClose Series A.\n[PAUSE]\nIf you miss the stop, you never arrive.\n[PAUSE]\nAre you building a train, or just a toy?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.066300189,
+    "prompt_tokens": 1033,
+    "prompt_time": 0.098470996,
+    "completion_tokens": 337,
+    "completion_time": 0.572728539,
+    "total_tokens": 1370,
+    "total_time": 0.671199535
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wondered how a startup can keep its dream alive without giving up the keys to its kingdom?  \n[REFRAME] Think of building a spaceship. You can either use your own fuel and chart your own course, or you can ask a wealthy explorer for a loan and share the journey.  \n[PAUSE]  \n\nFirst beat: Bootstrapping. You pour your own savings, the revenue you earn, and keep every decision. You stay the captain, no outside crew to ask for directions. The downside? Your ship sails slowly, and you’re stuck with the weight of the fuel you carry.  \n\n[PAUSE]  \n\nSecond beat: Angel Investors. These high‑net‑worth individuals hand you money in exchange for a seat on your board. They bring mentorship, a treasure chest of contacts, and a boost of speed. But they also take a slice of your ship, tightening the sails and pushing your valuation to the stars.  \n\n[PAUSE]  \n\n[VERBATIM BLOCK]  \n> Bootstrapping — founder savings and revenue reinvestment; full control, no dilution, but slow growth.  \n> Angel Investors — high‑net‑worth individuals invest own money for equity; provide mentorship and network, but cause dilution and valuation pressure.  \n\n[PAUSE]  \n\nClose: So whether you fuel your ship alone or invite a seasoned explorer aboard, remember: every choice changes how fast you reach orbit.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.30361852,
+    "prompt_tokens": 997,
+    "prompt_time": 0.056624626,
+    "completion_tokens": 335,
+    "completion_time": 0.362283338,
+    "total_tokens": 1332,
+    "total_time": 0.418907964,
+    "completion_tokens_details": {
+      "reasoning_tokens": 36
+    }
+  }
+}

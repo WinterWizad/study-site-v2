@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop collecting business cards.\nStart building a map.\n\n[PAUSE]\n\nNetworking is not a party.\nIt is strategic mapping.\nIdentify who you need.\nInvestors.\nMentors.\nPartners.\nTalent.\nKeep a top fifty list.\nReview it monthly.\nIf you do not know who you need, you are lost.\n\n[PAUSE]\n\nNext, value first.\nGive before you ask.\nShare insights.\nOffer introductions.\nGive resources.\nAsk, \"How can I help?\"\nNever start with, \"Can you invest?\"\nHelp builds the bridge.\nMoney follows the trust.\n\n[PAUSE]\n\nCold emails vanish.\nWarm introductions land.\nUse a mutual connection.\nLower the risk.\nAsk a portfolio founder\nfor an investor intro.\nOne name opens the door.\nTen strangers close it.\n\n[PAUSE]\n\nYour personal brand matters.\nKeep a consistent voice.\nOn LinkedIn.\nOn Twitter.\nShare lessons, not wins.\nSay, \"What I learned raising our seed round.\"\nHumble truth beats humblebrag.\nPeople follow the teacher.\n\n[PAUSE]\n\nFinally, follow-up discipline.\nSend a thank you.\nWithin twenty-four hours.\nCheck in monthly.\nUse a CRM.\nHubSpot or Airtable.\nTrack your top fifty.\nIf you forget their birthday,\nyou lost the contact.\n\n[PAUSE]\n\nYour network is not a room.\nIt is a garden.\nWater it.\nOr watch it die.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.046579688,
+    "prompt_tokens": 1070,
+    "prompt_time": 0.081050101,
+    "completion_tokens": 344,
+    "completion_time": 0.68647528,
+    "total_tokens": 1414,
+    "total_time": 0.767525381
+  }
+}

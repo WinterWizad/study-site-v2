@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you know Nepal’s tax game? You don’t.\nYou’re fighting with standard rules.\nIT companies fight with a cheat code.\nIt’s called the Income Tax Act, 2058.\nAnd it’s worth millions.\n\n[PAUSE]\n\n[REFRAME]\nImagine a race.\nEveryone runs on gravel.\nIT firms run on a track.\nSame car. Different road.\nThat is the incentive.\nBut the track has gates.\nYou must pass every single one.\nFail one? Back to the gravel.\n\n[PAUSE]\n\n[BODY]\nFirst gate. The rate.\nStandard corporate tax is twenty-five percent.\nIT firms pay twenty percent.\nFive points saved.\nBut only if you operate all year.\nAnd only if your work is on the government list.\nCheck Section 11, clause 2 kh.\nNo list? No discount.\nSecond gate. The holiday.\nFive years. Zero tax.\nSounds like a dream.\nBut it only exists in one place.\nA Special Economic Zone.\nOr an IT Park.\nCheck the current Finance Act.\nOutside those walls? No holiday.\nJust the normal grind.\nThird gate. The speed.\nDepreciation.\nComputers wear out fast.\nSo the law lets you write them off faster.\nTwenty-five percent annual rate.\nWatch the months.\nThree, two, one.\nThat is the fraction rule.\nSchedule 2 holds the math.\nFourth gate. The research.\nYou build new things.\nThat costs money.\nYou can deduct fifty percent.\nOf your taxable business income.\nSection 18 covers this.\nNot fifty percent of profit.\nFifty percent of taxable income.\nKnow the difference.\nOr you overpay.\n\n[PAUSE]\n\n[VERBATIM]\n> full-year operation and income from government-notified \"information-technology industry\" (Income Tax Act §11(2ख))\n[PAUSE]\n\n[PAUSE]\n\n[CLOSE]\nThe gravel is for everyone else.\nThe track is for the prepared.\nWhich road are you on?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050824347,
+    "prompt_tokens": 1069,
+    "prompt_time": 0.076018752,
+    "completion_tokens": 467,
+    "completion_time": 0.890720272,
+    "total_tokens": 1536,
+    "total_time": 0.966739024
+  }
+}

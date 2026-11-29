@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nFear the twelve marks?\nThey are hiding in plain sight.\n[PAUSE]\nThis unit is not a maze.\nIt is a checklist.\nMostly recall.\nBut one wrong guess kills your score.\n[PAUSE]\nThink of your startup as a new car.\nYou need the right keys.\nWithout them, the engine sits dead.\n[PAUSE]\nFirst key: Intellectual Property Rights.\nYou must define IPR.\nKnow the four types.\nMiss one, and the two-marker vanishes.\n[PAUSE]\nSecond key: Taxation Basics.\nFive specific tax areas.\nFor IT startups in Nepal.\nLearn the list.\nDo not guess the category.\n[PAUSE]\nThird key: Labor Laws.\nCompliance is not optional.\nCheck the worker count.\nCheck the location.\nThe rule changes based on size.\n[PAUSE]\n[EMPHASIS]\nThis unit is mostly direct recall.\n[PAUSE]\nNow the trap.\nPolicy and law complexities.\nFive categories.\nThe correct legal step shifts.\nA big startup needs a different key than a small one.\nApply the rule without checking the condition.\nYou lose the five marks.\n[PAUSE]\nNo prerequisites here.\nStandalone knowledge.\nBut the stakes are real.\nIf you know the lists, it is easy.\nIf you guess, it is weak.\n[PAUSE]\nSo, grab the keys.\nCheck the conditions.\nStart the engine.\nCan you name all four IPR types right now?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048849574,
+    "prompt_tokens": 1212,
+    "prompt_time": 0.086012896,
+    "completion_tokens": 347,
+    "completion_time": 0.696843484,
+    "total_tokens": 1559,
+    "total_time": 0.78285638
+  }
+}

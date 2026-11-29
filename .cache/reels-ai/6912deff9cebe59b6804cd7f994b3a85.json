@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nEveryone sees a wall.\nEntrepreneurs see a door.\nBut how do they find it?\n\n[PAUSE]\n\nImagine running a tight ship in a storm.\nYou need three specific instincts to survive.\n\n[PAUSE]\n\nFirst, opportunity recognition.\nThis is seeing a problem others ignore.\nYou frame it as a business chance.\nTake eSewa.\nThey looked at cash dominance.\nMost people saw a barrier.\nThe founders saw a payments opportunity.\nThey flipped the script.\n\n[PAUSE]\n\nSecond, resilience.\nAlso called grit.\nThis means persisting through failure.\nYou survive rejection and cash crunches.\nCrucially, you treat failure as data.\nPathao knows this well.\nThey survived the 2015 blockade.\nThey navigated regulatory uncertainty.\nThey weathered funding winters.\nThey kept rowing when others stopped.\n\n[PAUSE]\n\nThird, resource orchestration.\nYou get more done with less.\nYou leverage partnerships.\nYou bootstrap.\nYou do not own everything.\nKhalti is the proof.\nThey built on existing telecom infrastructure.\nThey used bank networks.\nThey did not build the pipes.\nThey just moved the water.\n\n[PAUSE]\n\nTwo more traits are examinable.\nRisk management.\nYou take calculated risks via MVP.\nAnd vision with execution.\nYou articulate the future.\nBut you deliver it daily.\n\n[PAUSE]\n\nSo, the wall is still there.\nBut now you have a door.\nAnd the grit to kick it down.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05675927,
+    "prompt_tokens": 1073,
+    "prompt_time": 0.074371936,
+    "completion_tokens": 345,
+    "completion_time": 0.703454304,
+    "total_tokens": 1418,
+    "total_time": 0.77782624
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink IP is just about logos?\nBig mistake.\nIt is a shield.\nFour specific shields.\n[PAUSE]\nImagine your startup is a castle.\nYou need four walls.\n[PAUSE]\nFirst wall: The Patent.\nProtects inventions.\nNew, inventive, industrially applicable.\nThink novel algorithms or hardware.\nDuration: twenty years from filing.\n[PAUSE]\nSecond wall: The Trademark.\nProtects brand identifiers.\nNames, logos, slogans, even sounds.\nYour app name lives here.\nDuration: ten years.\nRenewable indefinitely.\nYou keep it forever.\n[PAUSE]\nThird wall: Copyright.\nProtects original works.\nLiterary, artistic, musical.\nIncludes your source code.\nUI design too.\nMarketing content too.\nDuration: life of author plus fifty years.\n[PAUSE]\nFourth wall: Industrial Design.\nProtects aesthetic appearance.\nNot the function.\nThe look.\nUnique shape of an IoT device.\nDuration: five years initial.\nRenewable twice.\nFive years each time.\nMaximum fifteen years total.\n[PAUSE]\nPatent is twenty.\nTrademark is ten, then forever.\nCopyright is life plus fifty.\nDesign is fifteen max.\n[PAUSE]\nWhich wall are you building first?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050697797,
+    "prompt_tokens": 1076,
+    "prompt_time": 0.076023523,
+    "completion_tokens": 297,
+    "completion_time": 0.597644634,
+    "total_tokens": 1373,
+    "total_time": 0.673668157
+  }
+}

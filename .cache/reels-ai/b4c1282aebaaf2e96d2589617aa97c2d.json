@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you start a business alone?\nWrong.\nYou are a fish in a very specific pond.\n[PAUSE]\nYour survival depends on the water, the food, and the sharks.\nThat is the ecosystem.\n[PAUSE]\nThe definition is simple.\nIt is the interconnected set of actors, institutions, and conditions.\nThese three things enable or constrain new venture creation and growth.\nAll within a given geography.\n[PAUSE]\nLet’s break down the pond.\nFirst, the actors.\nThese are the people.\nFounders. Investors. Mentors.\nThey are the fish swimming around.\nSecond, the institutions.\nThese are the rules of the pond.\nLaws. Banks. Universities.\nThey structure how the water flows.\nThird, the conditions.\nThis is the water itself.\nCulture. Infrastructure. Market size.\nIs it warm? Is it toxic?\n[PAUSE]\nNotice the word \"geography\".\nYour pond is local.\nNew York is a different pond than rural Ohio.\nWhat works there might kill you here.\n[PAUSE]\nThe ecosystem does not just sit there.\nIt enables growth.\nOr it constrains it.\nIt pushes you up, or it holds you down.\nYou cannot ignore the water.\nYou can only adapt to it.\n[PAUSE]\nSo next time you launch, look around.\nWho are the other fish?\nWhat are the rules?\nIs the water clean?\nYour business is not a machine.\nIt is an organism.\nAnd it needs the right environment to live.\n[PAUSE]\nAre you swimming in the right pond?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05455511,
+    "prompt_tokens": 948,
+    "prompt_time": 0.067480669,
+    "completion_tokens": 364,
+    "completion_time": 0.752945126,
+    "total_tokens": 1312,
+    "total_time": 0.820425795
+  }
+}

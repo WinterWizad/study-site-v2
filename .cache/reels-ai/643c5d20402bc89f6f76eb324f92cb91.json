@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink of labour law as the referee in a boxing match.\nOne corner is the boss. The other is the worker.\nWithout rules, someone gets hurt.\n[PAUSE]\nThis referee governs the relationship between employers and workers.\nIt covers the whole fight.\nRecruitment, contracts, and wages.\nWorking hours, leave, and safety.\nSocial security, termination, and dispute resolution.\n[PAUSE]\nIn Nepal, the Labour Act 2074 is the main rulebook.\nSocial-security rules support it.\n[PAUSE]\nNow picture a startup.\nYou have platform workers on an app.\nYou must classify them correctly.\nDocument terms fairly.\nWhy?\nApp-based work creates legal uncertainty.\n[PAUSE]\nIf you misclassify, the referee steps in.\nAnd you lose the match.\n[PAUSE]\nDefine the relationship. List the coverage.\nName the Act.\nThat is your two-mark answer.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048365105,
+    "prompt_tokens": 1012,
+    "prompt_time": 0.069380075,
+    "completion_tokens": 213,
+    "completion_time": 0.411586565,
+    "total_tokens": 1225,
+    "total_time": 0.48096664
+  }
+}

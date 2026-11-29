@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you can just copy MakeMyTrip’s success?\nStop.\nThat is a dangerous myth.\nTheir growth was not one magic trick.\nIt was a sequence of barrier removals.\n\n[PAUSE]\n\nImagine a crowded hotel lobby.\nYour customer is stuck at the door.\nMakeMyTrip did not shout louder.\nThey just kept opening the doors.\nOne by one.\n\n[PAUSE]\n\nFirst, they changed the business model.\nIn 2000, they were B2B.\nAgency access only.\nBoring.\nIn 2005, they moved to consumer online booking.\nCustomers entered the flow directly.\nTransaction data exploded.\nBut here is the risk.\nA wider platform means heavier support demands.\nRefunds. Suppliers. Chaos.\n\n[PAUSE]\n\nSecond, they won high-intent search demand.\nThey built destination guides.\nUseful route info.\nPeople search before they buy.\nThis brought organic visitors.\nIt reduced dependence on paid ads.\nBut remember.\nRanking alone cannot convert.\nOffers and trust determine the sale.\n\n[PAUSE]\n\nThird, they moved mobile-first.\nNo more desktop detour.\nApp notifications.\nStored travel details.\nLow-friction bookings.\nBut watch out.\nApp acquisition is expensive.\nDiscounts can hide weak retention.\n\n[PAUSE]\n\nFourth, they reduced trust risk.\nPrice visibility.\nReviews.\nClear cancellation processes.\nTravelers fear hidden costs.\nClear info lowers the perceived cost of trying.\nBad experiences spread fast on social media.\nSupport must match the promise.\n\n[PAUSE]\n\nFinally, they built repeat channels.\nLoyalty offers.\nCorporate travel products.\nPartnerships for inventory.\nRepeat buyers lower acquisition costs.\nSteadier demand.\nBut partner dependence can weaken margins.\n\n[PAUSE]\n\nHere is the exam conclusion.\nMakeMyTrip grew by combining a consumer platform model, search-led discovery, mobile convenience, trust, and repeat-purchase channels.\nEach element solved a different customer barrier.\n\n[PAUSE]\n\nSo what does this mean for you?\nA Nepali startup should copy the sequence.\nRemove one barrier.\nMeasure behaviour.\nAdd the next channel only when unit economics work.\nDo not copy discounts without checking retention.\nScale alone does not prove which tactic caused growth.\nWhich door are you opening first?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.115262977,
+    "prompt_tokens": 1447,
+    "prompt_time": 0.10325511,
+    "completion_tokens": 528,
+    "completion_time": 1.005628156,
+    "total_tokens": 1975,
+    "total_time": 1.108883266
+  }
+}

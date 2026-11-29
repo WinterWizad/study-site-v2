@@ -1,0 +1,13 @@
+{
+  "transcript": "What if your customers were ghosts?\n[HOOK]\nImagine a startup with no memory.\nYou sell. They buy. They vanish.\nNo record. No reason. Just silence.\n[PAUSE]\nCRM is the brain that remembers.\nIt tracks the journey.\nBuying patterns. Preferences. Complaints.\nIt spots the signs of leaving.\n[PAUSE]\nThis turns guesswork into action.\nFirst, it triggers sequences.\nWelcome emails after signup.\nRenewal reminders before expiry.\nSupport replies after complaints.\n[PAUSE]\nSecond, it assigns ownership.\nNo issue gets lost between sales and support.\nEveryone knows who is responsible.\n[PAUSE]\nThird, it enables comparison.\nManagement checks retention by channel.\nBy segment. By product.\nThey cut what fails.\n[PAUSE]\nFor a Nepali startup, this is vital.\nIt combines WhatsApp, email, and app notifications.\nCustomers talk everywhere.\nCRM listens everywhere.\n[PAUSE]\nBut here is the trap.\nCRM does not retain customers by itself.\nPoor service still kills loyalty.\nWeak products still cause churn.\n[PAUSE]\nIt works only when data is reliable.\nWhen responses are quick.\nWhen you learn from complaints.\n[PAUSE]\nIt also predicts failure.\nRepeated complaints reveal product flaws.\nInactivity signals disinterest.\n[PAUSE]\nThe strongest justification combines three things.\nData. Timely action. Visible responsibility.\n[PAUSE]\nSo, is your startup a ghost?\nOr does it remember every name?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057660098,
+    "prompt_tokens": 1179,
+    "prompt_time": 0.120135267,
+    "completion_tokens": 346,
+    "completion_time": 1.162532594,
+    "total_tokens": 1525,
+    "total_time": 1.282667861
+  }
+}

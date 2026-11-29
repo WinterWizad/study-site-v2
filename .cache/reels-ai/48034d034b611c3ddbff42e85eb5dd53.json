@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop building the whole castle.\nStart with a single brick.\nThat is prototyping.\n\n[PAUSE]\n\nThink of it as cooking.\nYou do not buy the oven.\nYou test the recipe.\nFirst, you draw the menu.\nThat is a wireframe.\nSimple.\nJust lines.\n\n[PAUSE]\n\nNext, you check the taste.\nThat is fidelity.\nHow real does it feel?\nPaper is low.\nDigital is high.\nBut you only need enough to test.\n\n[PAUSE]\n\nThen, you serve one plate.\nThat is the MVP.\nMinimum Viable Product.\nThe smallest thing people will use.\nIf they hate it, you save money.\nIf they love it, you scale.\n\n[PAUSE]\n\nNow, look at the types.\nFirst, paper wireframes.\nLow fidelity.\nYou test the flow.\nLike sketching a ride booking on napkins.\nSecond, clickable mockups.\nMedium fidelity.\nYou test ease of use.\nLike a Figma driver app.\nThird, the concierge MVP.\nPeople do the work.\nYou test demand manually.\nLike a WhatsApp group for rides.\nFourth, the functional MVP.\nCore features work.\nYou test if it makes money.\nBasic booking and payment only.\n\n[PAUSE]\n\nHere is the rule to memorize.\n[EMPHASIS]\nStart with the lowest fidelity that answers your riskiest assumption.\n[PAUSE]\n\n[PAUSE]\n\nKey terms to know.\nUsability means how easily a user completes the task.\nFidelity is the realism level.\nWireframe is the sketch.\nMVP is the test.\n\n[PAUSE]\n\nSo, what is your riskiest assumption?\nPaper or code?\nPick the brick.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050735639,
+    "prompt_tokens": 1093,
+    "prompt_time": 0.075333857,
+    "completion_tokens": 399,
+    "completion_time": 0.759000699,
+    "total_tokens": 1492,
+    "total_time": 0.834334556
+  }
+}

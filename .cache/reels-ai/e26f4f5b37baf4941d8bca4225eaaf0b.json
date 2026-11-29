@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you can dodge labor laws by calling your drivers partners?\nThink again.\nThe law looks at reality, not labels.\n[PAUSE]\nImagine your startup is a house.\nLabor laws are the structural beams.\nMiss one, and the roof collapses on launch day.\n[PAUSE]\nFirst, the foundation.\nEvery contract must be written.\nNepali or English.\nSigned before the first day.\nDo not mix partner deals with staff terms.\n[PAUSE]\nNext, the fuel.\nMinimum wage changes every year.\nCheck the current rate.\nApply it to the right worker.\n[PAUSE]\nNow, the clock.\nEight hours a day.\nForty-eight hours a week.\nOvertime costs one and a half times the wage.\nTrack every driver shift.\nTrack every office hour.\n[PAUSE]\nRest is a right, not a favor.\nEighteen days annual leave.\nTwelve days sick leave.\nNinety-eight days maternity leave.\nRecord it as it accrues.\n[PAUSE]\nBuild the savings vault.\nGratuity is eight point three three percent of basic salary per year.\nIt grows as service completes.\nProvident Fund is ten percent from you, ten percent from them.\nDeposit monthly.\n[PAUSE]\nProtect the body.\nMandatory group health insurance.\nCover employees when the rule applies.\n[PAUSE]\nThen, the exit door.\nTermination needs thirty days notice or compensation.\nValid grounds only.\nRecord the reason.\nFollow the process for performance, redundancy, or misconduct.\n[PAUSE]\nFinally, the social safety net.\nSocial Security Fund.\nTwenty percent total.\nEleven from employer, nine from employee.\nEnroll formal employees.\nKeep the records.\n[PAUSE]\nBut here is the trap.\nThe Act applies to workers.\nCalling a driver a partner does not change the law.\nIf the relationship is employment, duties apply.\n[PAUSE]\nYour legal position can change.\nObtain current labor advice before launch.\n[PAUSE]\nDo not build your house on paper labels.\nBuild it on the structure the law demands.\n[EMPHASIS]\nIs that driver really a partner?\nOr is that just a label?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.047154986,
+    "prompt_tokens": 1237,
+    "prompt_time": 0.085324482,
+    "completion_tokens": 509,
+    "completion_time": 0.989525221,
+    "total_tokens": 1746,
+    "total_time": 1.074849703
+  }
+}

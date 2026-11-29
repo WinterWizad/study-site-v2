@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop scrolling.\nYou think entrepreneurship is just starting a shop.\nIt is not.\nIt is a transformation engine.\n\n[PAUSE]\n\nThink of it as a translator.\nIt takes raw chaos.\nAnd turns it into order.\nThat is what it really is.\n\n[PAUSE]\n\nFirst, it creates jobs and income.\nIt turns an idea into an operating venture.\nThat venture hires people.\nIt buys services.\nIn Nepal, this supports youth employment.\nIt stops reliance on migration.\nYou stay. You work. You earn.\n\n[PAUSE]\n\nSecond, it solves real problems.\nIt converts unused resources into products.\nIt finds ignored needs.\nIn Nepal, this means better access to payments.\nBetter education.\nBetter health.\nBetter public services.\nIt fixes the gaps.\n\n[PAUSE]\n\nThird, it drives innovation.\nIt tests new technology.\nNew processes.\nNew delivery models.\nThis supports the country's digital-economy transition.\nIt moves us forward.\n\n[PAUSE]\n\nFourth, it uses resources productively.\nIt organises capital, skills, land, and knowledge.\nIt does this under risk and uncertainty.\nIt helps redeploy entrepreneurship talent inside Nepal.\nNo wasted energy.\n\n[PAUSE]\n\nFifth, it builds businesses and ecosystems.\nIt creates companies, suppliers, and networks.\nIt opens new funding markets.\nThis strengthens the wider startup and innovation ecosystem.\nIt is a whole system.\n\n[PAUSE]\n\n[EMPHASIS]\nEntrepreneurship matters because it converts opportunities into value by creating jobs, solving problems, using resources productively, and building the businesses and support networks around them.\n[PAUSE]\n\nSo, are you ready to translate chaos into value?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.063620261,
+    "prompt_tokens": 1091,
+    "prompt_time": 0.108668733,
+    "completion_tokens": 388,
+    "completion_time": 0.741694839,
+    "total_tokens": 1479,
+    "total_time": 0.850363572
+  }
+}

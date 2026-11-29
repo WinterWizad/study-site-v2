@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop losing marks on tiny details.\nThe exam is a minefield.\nHere is how to survive.\n\n[PAUSE]\n\nThink of your answer sheet as a map.\nMost students just draw dots.\nYou need the roads.\nWithout roads, you get lost in the red zone.\nMarks vanish.\n\n[PAUSE]\n\nFirst trap.\nYou write \"brainstorming\" and stop.\nWrong.\nA3 asks for list.\nTwo marks need fifty-five words.\nName the tool.\nExplain how it works.\nSay when to use it.\nThree parts.\nOne sentence each.\nDo not leave it hanging.\n\n[PAUSE]\n\nSecond trap.\nTarget market.\n\"People who buy\" is useless.\nIt misses the bases.\nYou need four angles.\nDemographics.\nGeography.\nBehaviour.\nNeed.\nMiss one.\nLose the point.\nMap all four.\n\n[PAUSE]\n\nThird trap.\nB12 steps.\nYou list them dry.\nThe paper rewards local context.\nAdd one Nepal example per step.\nMake it real.\nMake it local.\nGeneric lists score low.\n\n[PAUSE]\n\nFourth trap.\nCompetitor analysis.\n\"Pathao vs Tootle\" is lazy.\nYou miss the quadrants.\nIndirect rivals.\nSubstitutes.\nNew entrants.\nDirect rivals.\nFour boxes.\nCover all four.\nOr you fail the depth check.\n\n[PAUSE]\n\nFifth trap.\nTrend analysis.\n\"AI is trending\" is noise.\nYou need the three roles.\nOpportunity spotting.\nTiming validation.\nDifferentiation.\nShow the value.\nNot just the buzz.\n\n[PAUSE]\n\n[EMPHASIS]\nCase answers without frameworks are fatal.\nD22a and b are five marks each.\nStructure is mandatory.\nFor idea generation.\nFive steps.\nFor market.\nTAM.\nSAM.\nSOM.\nPlus competitors.\nPlus insight.\nPlus regulatory.\nNo structure.\nNo marks.\n\n[PAUSE]\n\nDo not just name the trap.\nNavigate around it.\nYour map is ready.\nNow drive.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048356082,
+    "prompt_tokens": 1106,
+    "prompt_time": 0.078512557,
+    "completion_tokens": 492,
+    "completion_time": 0.940433795,
+    "total_tokens": 1598,
+    "total_time": 1.018946352
+  }
+}

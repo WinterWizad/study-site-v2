@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing what to build.\nTrend analysis is your radar.\nIt does three specific jobs.\nIgnore them, and you crash.\nLet’s fix that.\n[PAUSE]\nThink of trends as a river.\nYou don’t swim blindly.\nYou read the current.\n[PAUSE]\nFirst, spot the opening.\nA rising trend creates new needs.\nLook at AI and ML.\nNepali startups are automating documents.\nThey handle KYC and loans for banks.\nThey process government licences.\nThe trend is the water.\nThe need is the fish.\n[PAUSE]\nSecond, check the timing.\nToo early, and the bridge is missing.\nToo late, and the bridge is crowded.\nRide-sharing only worked when phones were common.\nWhen apps felt safe.\nWhen digital payments arrived.\nBefore you scale, test the ground.\nIs local payment ready?\nDo drivers trust the app?\nIs the internet strong enough?\nIf not, wait.\n[PAUSE]\nThird, find your angle.\nTrend plus contrarian view equals unique position.\nEveryone built B2C food delivery.\nOne startup built B2B cloud kitchens.\nThey sold SaaS software to restaurants.\nSame digital food trend.\nCompletely different slice.\n[PAUSE]\nThe river flows one way.\nDo you swim with it?\nOr do you build a boat?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.061332057,
+    "prompt_tokens": 1133,
+    "prompt_time": 0.116738262,
+    "completion_tokens": 313,
+    "completion_time": 0.554195431,
+    "total_tokens": 1446,
+    "total_time": 0.670933693
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nImagine a city grid.\nWho rides?\nWho pays?\nWho wins?\n[PAUSE]\nMarket analysis is just mapping that grid.\nWe use three circles.\nFirst, TAM.\nTotal Addressable Market.\nAll frequent urban ride trips.\nEveryone in the city who needs a lift.\nSecond, SAM.\nServiceable Addressable Market.\nThe riders you can actually reach.\nYour chosen geography.\nYour specific channels.\nThis is your reachable slice.\nThird, SOM.\nServiceable Obtainable Market.\nThe repeat riders you win first.\nYour pilot group.\nRealistic.\nAchievable.\nNow, look at the competitors.\nDirect threats: Pathao, Tootle, inDrive.\nIndirect threats: microbuses, taxis.\nYou are fighting for the same seats.\n[PAUSE]\nWhat is your wedge?\nSafety-first mobility.\nVerified drivers.\nSOS buttons.\nRide tracking.\nThat is your hook.\nWho are the consumers?\nTwo types.\nPrice-sensitive students.\nSafety-focused professionals.\nYou need trust signals for both.\nDriver photos.\nInsurance.\nFare transparency.\nFor payments, use a wallet.\nPlus cash.\nWhy?\nCash-to-digital transition.\nDo not ignore cash yet.\n[PAUSE]\nFinally, check the rules.\nRegulatory scan.\nCompany registration.\nTransport rules.\nDriver-worker agreements.\nData privacy.\nVAT and TDS.\nOne missed rule kills the app.\n[PAUSE]\nTAM is the ocean.\nSOM is your first fish.\nCatch it safely.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048157207,
+    "prompt_tokens": 1142,
+    "prompt_time": 0.078723909,
+    "completion_tokens": 361,
+    "completion_time": 0.73343168,
+    "total_tokens": 1503,
+    "total_time": 0.812155589
+  }
+}

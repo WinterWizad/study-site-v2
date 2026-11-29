@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy did Pathao win in Nepal?\nNot better cars.\nBetter sequencing.\n[PAUSE]\nThink of a marketplace as a bridge.\nYou need two banks.\nOne side is the driver.\nThe other is the rider.\nIf one side collapses, the bridge falls.\n[PAUSE]\nFirst, look at the entry.\nPathao started with food delivery.\nThen ride-sharing.\nWhy?\nThey targeted a dense urban need.\nThey entered one clear use case first.\nDo not scatter your energy.\nPick one dense market.\nSolve one problem.\n[PAUSE]\nNext, build the supply side.\nThey used driver-partners, not employees.\nThis allowed flexible demand.\nThe lesson is clear.\nBuild supply and trust together.\nDo not launch with riders but no drivers.\nThat is a dead bridge.\n[PAUSE]\nThen, lower the friction.\nThey used online promotion and word of mouth.\nRemember the 2017 offer?\n\"Give 100, Get 100.\"\nThis reduced the trust barrier between strangers.\nYou need visible identities.\nTransparent fares.\nReferral support.\nMake the first ride feel safe.\n[PAUSE]\nNow, the payment reality.\nNepal was cash-heavy.\nPathao did not force digital-only.\nThey matched the market.\nThey supported cash during the transition.\nMeasure wallet adoption.\nDo not assume it.\n[PAUSE]\nSafety is a core feature.\nNot an add-on.\nDriver verification is mandatory.\nRatings are visible.\nIn-app support is ready.\nRide tracking is active.\nIn a new mobility market, trust is the product.\n[PAUSE]\nFinally, expansion.\nPathao added delivery and courier later.\nWhy?\nThe core service worked.\nThe network was dependable.\nThey reused the same drivers and merchants.\nExpand only when you have strong repeat use.\n[PAUSE]\n[EMPHASIS]\nPathao's advantage came from sequence and adaptation: solve a frequent urban problem, build both sides of the network, reduce first-use risk, support local payment behaviour, and expand only after the core service worked.\n[PAUSE]\nA new entrant should copy the method, not merely the super-app idea.\n[PAUSE]\nSo, which side of your bridge is missing?\nBuild that first.\nThen cross.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048257451,
+    "prompt_tokens": 1273,
+    "prompt_time": 0.088120918,
+    "completion_tokens": 533,
+    "completion_time": 1.091743603,
+    "total_tokens": 1806,
+    "total_time": 1.179864521
+  }
+}

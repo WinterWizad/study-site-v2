@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou wrote a novel. But it lacks tension.\nA business plan is not a diary.\nIt is a weapon.\nIt needs ten sharp blades.\n\n[PAUSE]\nImagine building a house.\nYou need the blueprint, the bricks, and the plumber.\nHere is your house.\n\n[PAUSE]\nFirst, the Executive Summary.\nOne page.\nProblem, solution, market, traction, team, funding.\nThis is the front door.\nIf it creaks, they leave.\n\n[PAUSE]\nSecond, Company Overview.\nMission, vision, legal structure, location, stage.\nThis is the foundation.\nWho are you, really?\n\n[PAUSE]\nThird, Problem and Solution.\nThe pain, the product, why now.\nIf the pain is real, the sale is easy.\n\n[PAUSE]\nFourth, Market Analysis.\nTAM, SAM, SOM.\nTrends, segments, competitors.\nKnow your enemy.\nKnow your size.\n\n[PAUSE]\nFifth, Business Model.\nBMC, pricing, revenue, costs, unit economics.\nThis is the engine.\nDoes it actually make money?\n\n[PAUSE]\nSixth, Marketing and Sales Strategy.\nPositioning, channels, funnel, budget, retention.\nHow do you get them in the door?\nAnd keep them there?\n\n[PAUSE]\nSeventh, Operational Plan.\nTeam, hiring, processes, tech, suppliers, milestones.\nThe plumbing.\nIf this leaks, the house floods.\n\n[PAUSE]\nEighth, Financial Projections.\nThree-year P&L, cash flow, balance sheet.\nAssumptions, break-even.\nShow the math.\nNot the magic.\n\n[PAUSE]\nNinth, Risk Management.\nMarket, technical, regulatory, financial, team risks.\nAnd how you mitigate them.\nAdmit the cracks.\nShow the patch.\n\n[PAUSE]\nTenth, Funding Request and Appendix.\nAmount, use of funds, terms, cap table.\nThe ask.\nAnd all the supporting documents.\n\n[PAUSE]\nClose with an implementation schedule.\nProve feasibility, not just ambition.\nThese ten cover strategy, execution, money, risk.\nYour house stands.\nOr it falls.\nWhich is it?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.053138033,
+    "prompt_tokens": 1213,
+    "prompt_time": 0.090296063,
+    "completion_tokens": 509,
+    "completion_time": 0.980421037,
+    "total_tokens": 1722,
+    "total_time": 1.0707171
+  }
+}

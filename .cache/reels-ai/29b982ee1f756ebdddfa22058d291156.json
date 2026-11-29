@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you just pay one tax? Wrong.\nYou juggle five different heads.\nMiss one, and the auditors at NTA knock.\n[PAUSE]\nImagine your startup is a kitchen.\nCorporate Income Tax is the rent for the building.\nIt is twenty-five percent standard.\nBut for notified IT income, it drops to twenty percent.\nFile by the end of Ashad.\n[PAUSE]\nNext, Value Added Tax.\nThis is the tax on the ingredients you buy.\nThe rate is thirteen percent.\nRegistration kicks in if your twelve-month turnover exceeds fifty lakh.\nOr if taxable transactions hit thirty lakh.\nYou have thirty days to register after crossing that line.\nFile monthly.\nClaim valid input credit on business expenses.\n[PAUSE]\nThen comes Tax Deducted at Source.\nThis is the money you hold back before paying others.\nRates vary by payment type.\nFifteen percent on specified payments to non-residents.\nOne point five percent on service fees to VAT-registered firms.\nTen percent on rent.\nDeposit it by the twenty-fifth of the following month.\n[PAUSE]\nAdvance Tax is the down payment on your profits.\nIt works in cumulative instalments.\nForty percent by the end of Poush.\nSeventy percent by the end of Chaitra.\nOne hundred percent by the end of Ashad.\n[PAUSE]\nFinally, Social Security Tax.\nThis is the health insurance for your team.\nThe total rate is twenty percent.\nEleven percent comes from the employer.\nNine percent comes from the employee.\nContributions go to the Social Security Fund.\n[PAUSE]\nSo, before you write a single line of code,\nknow your five heads.\nRent, ingredients, withhold, down payment, and insurance.\nKeep them in order, or the bill will come.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048469673,
+    "prompt_tokens": 1287,
+    "prompt_time": 0.092888435,
+    "completion_tokens": 411,
+    "completion_time": 0.779740733,
+    "total_tokens": 1698,
+    "total_time": 0.872629168
+  }
+}

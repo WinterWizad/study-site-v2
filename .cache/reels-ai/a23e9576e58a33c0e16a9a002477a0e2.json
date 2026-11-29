@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder why some rides are the city’s secret weapon and others flop?  \n[PAUSE]  \n[REFRAME] Think of a marketing plan like a road trip playlist: every track must match the vibe and keep you moving.  \n[PAUSE]  \nFirst beat: Positioning. You choose between “safe, affordable, transparent,” “premium,” or “cheapest.” Pick the one that fits your ride’s personality.  \n[PAUSE]  \nSecond beat: Target segments. Your primary pit stop is Kathmandu professionals. Then stop at students and tourists on the way.  \n[PAUSE]  \nThird beat: Value proposition. Drop a headline: upfront fare, safety features, 24/7 support, loyalty rewards. That’s your promise to the road.  \n[PAUSE]  \nFourth beat: Channels. Hit digital highways like Facebook, Google, Instagram. Add referral side‑roads, corporate lanes, PR detours, and offline event ramps.  \n[PAUSE]  \nFifth beat: Funnel metrics. Map the journey: awareness, install, first ride, repeat, advocate. Each stop is a checkpoint.  \n[PAUSE]  \nSixth beat: Budget allocation. Spend as a % of revenue. Test new tracks, scale the winners, cut the losers.  \n[PAUSE]  \nSeventh beat: Brand building. Keep the visual and voice in sync. Spin a safety‑first narrative, and build a community chorus.  \n[PAUSE]  \n[CLOSE] Now, as you hit play on your own playlist, remember: the right track keeps riders coming back for the encore.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.369040038,
+    "prompt_tokens": 1046,
+    "prompt_time": 0.055931391,
+    "completion_tokens": 396,
+    "completion_time": 0.412080258,
+    "total_tokens": 1442,
+    "total_time": 0.468011649,
+    "completion_tokens_details": {
+      "reasoning_tokens": 56
+    }
+  }
+}

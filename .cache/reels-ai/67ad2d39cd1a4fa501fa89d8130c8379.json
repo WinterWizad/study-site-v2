@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder why some startups feel like rocket fuel while others sputter?\n\n[REFRAME] Think of motivation as a four‑wheel drive. Each wheel pushes the company forward, but only when all are aligned.\n\n[BEAT ONE] First wheel: Purpose & Vision. When people believe in the “why,” they work harder. Action? Spell out a clear mission, like “safe mobility for all.” Link every task to how it changes a customer’s life. In Nepal, that means showing how the app cuts road accidents and boosts driver earnings.\n\n[PAUSE]\n\n[BEAT TWO] Second wheel: Autonomy & Ownership. Give teams control over their path. Set the outcome with OKRs, then let them choose the tools. Skip micromanagement. In Nepal, engineers pick their stack inside defined architecture guardrails.\n\n[PAUSE]\n\n[BEAT THREE] Third wheel: Mastery & Growth. People crave skill upgrades. Offer a learning budget, mentors, stretch projects, and a visible career ladder. In Nepal, host “Learning Fridays,” sponsor AWS or Azure certs, and run internal tech talks.\n\n[PAUSE]\n\n[BEAT FOUR] Fourth wheel: Recognition & Fair Rewards. Celebrate wins publicly and give spot bonuses. Keep equity and profit‑share transparent and tied to results. In Nepal, shout out safe service wins, pay fair market wages, and obey employment law even when cash is tight.\n\n[PAUSE]\n\n[VERBATIM BLOCK] > The startup reality: cash may be limited, but purpose, autonomy, mastery, and recognition add value. They do not replace fair pay or lawful employment terms.\n\n[PAUSE]\n\n[BEAT FIVE] Finally, remember: the four wheels are powerful, but a solid axle—fair pay and legal compliance—keeps the whole machine running.\n\n[ CLOSE] So, which wheel will you tighten first to keep your startup’s engine humming?",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.305149439,
+    "prompt_tokens": 1204,
+    "prompt_time": 0.070769341,
+    "completion_tokens": 412,
+    "completion_time": 0.435028947,
+    "total_tokens": 1616,
+    "total_time": 0.505798288,
+    "completion_tokens_details": {
+      "reasoning_tokens": 15
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour startup is bleeding cash.\nBut you cannot see the wound.\n[PAUSE]\nFinancial reports are not paperwork.\nThey are your X-ray.\n[PAUSE]\nThe Cash Flow Statement checks your pulse.\nWeekly for founders.\nMonthly for the board.\nIf this stops, you stop.\n[PAUSE]\nThe P and L is your scorecard.\nMonthly.\nFounders, investors, and the taxman watch it.\nProfit is an opinion.\nCash is a fact.\n[PAUSE]\nThe Balance Sheet is your skeleton.\nQuarterly.\nBanks and investors measure your strength.\n[PAUSE]\nBurn Rate and Runway are your oxygen.\nWeekly.\nOnly founders see this.\nHow fast you die.\n[PAUSE]\nUnit Economics are your engine.\nLTV, CAC, payback.\nMonthly.\nDoes the machine make money?\n[PAUSE]\nTax filings are the law.\nVAT, TDS, Advance Tax, CIT.\nMonthly, quarterly, or annual.\nIRD demands obedience.\n[PAUSE]\nKeep the X-ray clear.\nOr the body fails.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.049676673,
+    "prompt_tokens": 1020,
+    "prompt_time": 0.072133313,
+    "completion_tokens": 257,
+    "completion_time": 0.511234023,
+    "total_tokens": 1277,
+    "total_time": 0.583367336
+  }
+}

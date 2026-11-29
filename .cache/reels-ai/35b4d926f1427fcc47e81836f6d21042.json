@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour startup is a ship.\nThe ocean is trying to sink it.\nMost founders ignore the waves.\nThen they drown.\n[PAUSE]\nRisk management is your life vest.\nIt is not paranoia.\nIt is survival.\nWe have five categories.\nKnow them all.\n[PAUSE]\nFirst, Market risk.\nThe ocean changes.\nAdoption fails.\nCompetitors start a price war.\nYour anchor?\nA differentiated wedge.\nBuild a referral loop.\nOwn your brand.\n[PAUSE]\nSecond, Technical risk.\nThe hull cracks.\nApps go down.\nData breaches happen.\nStop the leak.\nUse servers in multiple locations.\nEncrypt everything.\nTest security constantly.\nHave an incident-response plan.\n[PAUSE]\nThird, Regulatory risk.\nThe lighthouse warns you.\nPermits get denied.\nLaws change.\nLabour disputes flare up.\nHire legal counsel.\nKeep a compliance calendar.\nSign clear driver contracts.\n[PAUSE]\nFourth, Financial risk.\nFuel runs out.\nCash runway shrinks.\nFraud eats your profit.\nPayment disputes drain you.\nForecast monthly.\nUse fraud detection.\nHold money in escrow.\n[PAUSE]\nFifth, Team risk.\nThe crew mutinies.\nCo-founders conflict.\nKey hires leave.\nSecure the deck.\nUse vesting schedules.\nDefine clear roles.\nBuild culture.\nOffer retention bonuses.\n[PAUSE]\nMarket, Technical, Regulatory, Financial, Team.\nFive threats.\nFive shields.\nWhen the storm hits,\nyou will not break.\nYou will steer.\n[EMPHASIS]",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.064394719,
+    "prompt_tokens": 1025,
+    "prompt_time": 0.091178109,
+    "completion_tokens": 377,
+    "completion_time": 0.677370252,
+    "total_tokens": 1402,
+    "total_time": 0.768548361
+  }
+}

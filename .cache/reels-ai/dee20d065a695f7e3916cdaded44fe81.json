@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy do most apps bleed money?\nThey forget the math.\n[PAUSE]\nThink of your business as a taxi.\nYou have fixed costs.\nThese never change.\nPlatform code. Office rent. Core team salaries.\nLike the car itself.\nYou pay for it whether you drive or not.\n[PAUSE]\nThen variable costs.\nThese scale with every ride.\nDriver incentives. Payment fees. Support calls.\nGas and oil.\nMore rides, more spend.\n[PAUSE]\nNow, the real killers.\nCustomer acquisition cost.\nThis is CAC.\nTotal marketing cost to win one new user.\nReferral bonuses. Ads. Promotions.\nIt is the price of the ticket.\n[PAUSE]\nNext, lifetime value.\nLTV.\nTotal revenue from one customer over time.\nAverage rides times commission times retention months.\nThis is the fare you collect.\n[PAUSE]\nUnit economics is the test.\nDoes one sale earn more than it costs?\nIf not, you are driving in circles.\n[PAUSE]\nThere is a golden rule.\nLTV must be at least three times CAC.\nIf it is not, you are losing money on every trip.\n[PAUSE]\nRemember the taxi.\nIf the fare does not cover the gas, the ticket, and the car payment, you quit.\nDo the math before you drive.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05030062,
+    "prompt_tokens": 1042,
+    "prompt_time": 0.073745316,
+    "completion_tokens": 312,
+    "completion_time": 0.645217571,
+    "total_tokens": 1354,
+    "total_time": 0.718962887
+  }
+}

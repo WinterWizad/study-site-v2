@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour bank balance is lying to you.\nProfit is not cash.\nAnd that distinction kills startups.\n[PAUSE]\nThink of cash flow as a fuel gauge.\nIt does not care about your engine’s potential.\nIt only cares about the tank level right now.\nIf the tank hits zero, the car stops.\nNo matter how fast you could have gone.\n[PAUSE]\nFirst, forecasting.\nYou need three lines: best, base, and worst.\nDo not guess. Plan.\n[PAUSE]\nSecond, collection.\nInvoice instantly. Use digital rails.\nChase the overdue.\n[PAUSE]\nThird, payment control.\nSchedule payroll, tax, and loans.\nNegotiate terms that fit your cycle.\n[PAUSE]\nFourth, working capital.\nShorten the cash-conversion cycle.\nGet paid fast. Pay suppliers on time.\n[PAUSE]\nFifth, reserves.\nKeep a runway.\nKnow exactly how many months you have left.\n[PAUSE]\nSixth, risk control.\nStress-test delays and currency shifts.\n[PAUSE]\nIT tools are your cockpit instruments.\nAccounting software records the data.\nDashboards show the forecast.\nAlerts flag the danger.\n[PAUSE]\nBut the dashboard does not drive the car.\nYou do.\n[PAUSE]\nA startup can be profitable on paper.\nBut a large unpaid invoice can drain the bank.\nProfit is an accounting view.\nCash is survival.\n[PAUSE]\nSo, build your rolling forecast on expected receipts.\nNot on accounting revenue.\nCompare forecast to actuals every week.\nIf the gap repeats, investigate immediately.\n[PAUSE]\nWatch customer concentration.\nOne late enterprise payer can end your runway.\nEven if total sales look healthy.\n[PAUSE]\nSet collection targets.\nInvoice milestones in advance.\nStop work you cannot finance.\n[PAUSE]\nMatch supplier terms to your cycle.\nDo not let them distort it.\n[PAUSE]\nRing-fence tax payments.\nThey are not leftover cash.\nThey are fixed debts.\n[PAUSE]\nFinally, set a weekly minimum-cash rule.\nIf projected cash falls below that line, act.\nCut spending.\nSpeed collections.\nArrange a short facility.\nOr raise funds.\nBefore the crisis hits.\n[PAUSE]\nIT provides visibility.\nDiscipline provides the response.\nKeep your tank full.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.046902524,
+    "prompt_tokens": 1408,
+    "prompt_time": 0.097293336,
+    "completion_tokens": 548,
+    "completion_time": 1.091071677,
+    "total_tokens": 1956,
+    "total_time": 1.188365013
+  }
+}

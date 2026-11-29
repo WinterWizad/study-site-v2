@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nBuilding a startup without permits is like driving without a license.\nYou will crash.\nAnd the fines hurt.\n\n[PAUSE]\n\nThink of your business as a new car.\nBefore you drive, you need paperwork.\nNot just one. A whole stack.\n\n[PAUSE]\n\nFirst, the identity.\nThe Office of Company Registrar, or OCR.\nThey issue your Pvt Ltd registration.\nThis happens before operations start.\nNo OCR, no business.\n\nNext, the money trail.\nThe Inland Revenue Department, or IRD.\nThey handle PAN and VAT.\nPAN identifies you as a taxpayer.\nVAT applies to your taxable sales.\nKeep these separate.\n\n[PAUSE]\n\nNow, what do you actually do?\nIf you make hardware or manufacture goods,\ngo to the Department of Industry.\nThey give you industry registration.\n\nBut if you export software or IT services?\nThat is a different lane.\nYou need a Software and IT service export licence.\nThe DoI or Ministry of Communication handles this.\nAlways confirm the current route.\n\n[PAUSE]\n\nWatch out for the traps.\nDo you use a wallet or payment gateway?\nYou need a Payment Service Provider licence.\nOnly Nepal Rastra Bank, or NRB, gives that.\n\nOffering VoIP, messaging, or connectivity?\nThat is telecom territory.\nThe Nepal Telecommunications Authority, or NTA, controls it.\n\n[PAUSE]\n\nAnd if you touch personal data?\nYou have duties.\nCheck with the Office of the Privacy Commissioner.\nConfirm your registration duty.\n\nFinally, where are you sitting?\nIf you have a physical office,\nyou need a local ward or municipality permit.\nLocal government issues it.\n\n[EMPHASIS]\n\nMemory trick:\nOCR for the name.\nIRD for the tax.\nDoI for the product.\nNRB for the payment.\nNTA for the signal.\nLocal for the desk.\n\n[PAUSE]\n\nIf you skip one, the car stops.\nWhich permit is missing from your plan?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.046980976,
+    "prompt_tokens": 1106,
+    "prompt_time": 0.076514464,
+    "completion_tokens": 451,
+    "completion_time": 0.964983935,
+    "total_tokens": 1557,
+    "total_time": 1.041498399
+  }
+}

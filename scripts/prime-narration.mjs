@@ -5,6 +5,7 @@ import { reserveNarrationQuota } from '../api/narration.mjs';
 import { synthesizeGoogleSpeech } from '../reels/google-tts.mjs';
 import { isValidNarrationAsset, writeNarrationAsset } from './narration-assets.mjs';
 import { narrationAssetName, aiTranscriptAssetName } from '../reels/speech.mjs';
+import { cleanForTTS } from './reel-adapter.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
@@ -76,7 +77,7 @@ async function primeSegment(segment) {
   });
 
   const audio = await synthesizeGoogleSpeech({
-    text: segment.text,
+    text: cleanForTTS(segment.text),
     profile: manifest.profile,
     env: process.env
   });
@@ -139,7 +140,7 @@ async function primeAiTranscript(payload, subjectId) {
       });
 
       const audio = await synthesizeGoogleSpeech({
-        text: segment.text,
+        text: cleanForTTS(segment.text),
         profile: aiTranscript.profile,
         env: process.env
       });

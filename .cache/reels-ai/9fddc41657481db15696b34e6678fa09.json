@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Why do you trust a red apple on your phone more than a generic logo?\n\n[PAUSE]\n\nThink of brand building as a handshake. It is the process of creating a clear identity, promise, and reputation that customers recognise and trust.\n\n[PAUSE]\n\nThis handshake needs two hands. First, a distinctive name and visual design. Second, consistent communication, service quality, and customer experience. Miss one hand, and the grip fails.\n\n[PAUSE]\n\nHow do you shake it? A startup defines its audience and positioning. Then it delivers a reliable promise. It listens to feedback. And it uses suitable channels.\n\n[PAUSE]\n\nWhy does this matter? Strong brands lower acquisition cost and improve retention. You stop paying strangers to trust you.\n\n[PAUSE]\n\nSo, when you next see a logo, ask yourself. Is that a handshake, or just a wave?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.06271577,
+    "prompt_tokens": 1005,
+    "prompt_time": 0.100412509,
+    "completion_tokens": 190,
+    "completion_time": 0.351574055,
+    "total_tokens": 1195,
+    "total_time": 0.451986564
+  }
+}

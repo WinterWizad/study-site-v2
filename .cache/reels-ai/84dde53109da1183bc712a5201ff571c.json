@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing. This table is a trap.\n[PAUSE]\nThink of the exam paper as a minefield.\n[PAUSE]\nFirst, the Business Model Canvas.\nA5 asks for the structure.\nYou need all nine blocks.\nMissing one? You lose marks.\nMemorise them in order.\nOne line each.\n[PAUSE]\nNext, the Business Plan.\nC21b wants essential elements.\nYou need ten specific names.\nListing ideas without names is useless.\nRecite the ten elements in sequence.\n[PAUSE]\nNow, case part C.\nDo not say \"good service\".\nGeneric words cost you.\nLink your answer to specific blocks.\nUse value proposition for B2.\nUse verified drivers for B7.\nInsurance and SOS go to B4.\nRatings and fare transparency also B4.\n[PAUSE]\nHere is a common confusion.\nRevenue streams versus pricing.\nStreams are how money enters.\nPricing is how much you charge.\nCommission, surge, subscription, ads.\nThose are streams.\n[PAUSE]\nFinally, unit economics.\nIf you miss LTV or CAC, you fail.\nViability is the test.\nThe key metric is simple.\nLTV must be greater than three times CAC.\n[PAUSE]\nDo not walk into the minefield blind.\nKnow the nine blocks.\nKnow the ten names.\nKnow the ratio.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05356337,
+    "prompt_tokens": 1112,
+    "prompt_time": 0.081160036,
+    "completion_tokens": 323,
+    "completion_time": 0.64304178,
+    "total_tokens": 1435,
+    "total_time": 0.724201816
+  }
+}

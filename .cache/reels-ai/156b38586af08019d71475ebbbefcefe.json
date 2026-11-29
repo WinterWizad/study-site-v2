@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop trying to sell to everyone.\nIt means selling to no one.\n\n[PAUSE]\n\n[REFRAME]\nThink of your startup as a sniper.\nA shotgun sprays lead everywhere.\nWasteful. Messy.\nA sniper picks one target.\nOne specific segment.\nYou design for them.\nYou message them.\nYou sell to them first.\n\n[PAUSE]\n\n[BODY]\nSo, who is that target?\nYou define them using four lenses.\nFirst, demographics.\nAge. Gender. Income. The basics.\nSecond, geography.\nWhere do they live?\nCity, country, or online zone?\nThird, behaviour.\nHow do they buy?\nDo they impulse click?\nDo they research for weeks?\nFourth, and most critical, need.\nWhat problem are they desperate to solve?\nIf you miss the need, you miss the sale.\n\n[PAUSE]\n\n[VERBATIM BLOCK]\n[PAUSE]\nA target market is the specific segment of users you design for, message to, and sell to first — defined by demographics, geography, behaviour, and need.\n[PAUSE]\n\n[CLOSE]\nNail the segment.\nOr watch your budget evaporate.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.061434826,
+    "prompt_tokens": 952,
+    "prompt_time": 0.090030974,
+    "completion_tokens": 273,
+    "completion_time": 0.664206018,
+    "total_tokens": 1225,
+    "total_time": 0.754236992
+  }
+}

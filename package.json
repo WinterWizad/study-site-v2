@@ -6,6 +6,7 @@
   "scripts": {
     "build": "node build.js",
     "build:narrated": "npm run build && node scripts/prime-narration.mjs --require",
+    "build:groq": "npm run build && node scripts/generate-groq-transcripts.mjs",
     "narrate:prime": "npm run build && node scripts/prime-narration.mjs",
     "narrate:prime:all": "npm run build && node scripts/prime-narration.mjs --all",
     "serve": "npx serve dist -l 8080",

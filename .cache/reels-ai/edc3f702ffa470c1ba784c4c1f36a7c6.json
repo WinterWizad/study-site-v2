@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop drawing nine separate boxes.\nYou are building a machine.\nNot a list.\nA machine.\n\n[PAUSE]\n\nImagine your business is a high-speed train.\nEvery part must lock into the next.\nIf one wheel slips, the whole thing crashes.\nLet’s check the engine.\n\n[PAUSE]\n\nFirst, who is riding?\nCustomer Segments.\nCommuters. Tourists. Drivers.\nThese are the passengers you serve.\n\nSecond, why board this train?\nValue Propositions.\nAre you safer? Faster? Cheaper?\nThis is the promise that pulls them in.\n\nThird, how do they get on?\nChannels.\nAn app. A website. A referral.\nThis is the ticket booth.\n\nFourth, how do you keep them happy?\nCustomer Relationships.\nAcquisition. Support. Trust. Loyalty.\nThis is the concierge service.\n\nFifth, how does money flow?\nRevenue Streams.\nCommissions. Subscriptions. Ads. Transaction fees.\nThis is the fare box.\n\n[PAUSE]\n\n[EMPHASIS]\nA canvas is finished only when each block connects to the others and the team can state the assumption that needs testing next.\n[PAUSE]\n\nBut wait.\nThe train needs fuel.\nKey Resources.\nKey Activities.\nPartnerships.\nCost Structure.\n\nIf your value proposition is strong,\nbut your channel cannot reach them affordably,\nthe model fails.\nThe canvas exposes weak assumptions.\nIf revenue is unclear, do not invest.\n\n[PAUSE]\n\nDraw them in standard order.\nTest against evidence.\nDo not treat them as independent lists.\nConnect the dots.\nOr watch your train derail.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.056741742,
+    "prompt_tokens": 1189,
+    "prompt_time": 0.132050843,
+    "completion_tokens": 378,
+    "completion_time": 0.753073495,
+    "total_tokens": 1567,
+    "total_time": 0.885124338
+  }
+}

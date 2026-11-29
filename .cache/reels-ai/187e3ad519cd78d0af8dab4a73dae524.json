@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop thinking money is the only fuel.\nIn a startup, cash is often the first thing to disappear.\nBut motivation? That is built, not bought.\n[PAUSE]\nThink of your team as a high-performance engine.\nYou can pour in money, but if the pistons lack purpose,\nthe engine stalls.\n[PAUSE]\nFirst, Purpose and Vision.\nPeople work harder when they believe in the why.\nArticulate a compelling mission, like safe mobility for all.\nConnect their daily grind to real customer impact.\nIn Nepal, explain how your venture improves transport safety\nor boosts driver earnings.\n[PAUSE]\nSecond, Autonomy and Ownership.\nGive people control over how they achieve outcomes.\nSet clear goals using OKRs, but let teams choose their methods.\nAvoid micromanagement.\nLet your engineering team pick their tech stack\nwithin strict architecture guardrails.\n[PAUSE]\nThird, Mastery and Growth.\nPeople want to get better.\nOffer learning budgets, mentorship, and stretch projects.\nCreate a visible career path.\nHost quarterly Learning Fridays.\nSponsor AWS or Azure certifications.\n[PAUSE]\nFinally, Recognition and Fair Rewards.\nBe specific and timely.\nUse public shoutouts and spot bonuses.\nAlign equity with contribution.\nBut here is the hard truth.\n[PAUSE]\nRecognition never replaces fair pay.\nPay a fair market salary.\nFollow employment law even when cash is tight.\n[EMPHASIS]\nThey do not replace fair pay or lawful employment terms.\n[PAUSE]\nPurpose, autonomy, mastery, and recognition add value.\nThey keep the engine running when the fuel tank is low.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050016013,
+    "prompt_tokens": 1219,
+    "prompt_time": 0.086757716,
+    "completion_tokens": 370,
+    "completion_time": 0.711414651,
+    "total_tokens": 1589,
+    "total_time": 0.798172367
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing who buys.\nMost startups bleed cash on weak channels.\nCRM fixes that.\n\n[PAUSE]\nThink of CRM as your startup's memory.\nIt never forgets a name.\nOr a promise.\n\n[PAUSE]\nFirst, it helps you understand prospects.\nIt records leads.\nActivities.\nAnd conversion data.\nThis lets you stop spending on channels that fail.\nYou cut the noise.\n\n[PAUSE]\nSecond, it supports retention.\nIt tracks usage.\nComplaints.\nSatisfaction.\nAnd renewal signals.\nYour team contacts inactive customers before they leave.\nThis improves lifetime value.\nAnd revenue predictability.\n\n[PAUSE]\n[EMPHASIS]\nIt records leads, activities, and conversion data, so founders can stop spending on weak channels.\n\n[PAUSE]\nYour memory is now a map.\nWho stays?\nWho leaves?\nYou know.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.056432085,
+    "prompt_tokens": 1001,
+    "prompt_time": 0.096355913,
+    "completion_tokens": 206,
+    "completion_time": 0.374831141,
+    "total_tokens": 1207,
+    "total_time": 0.471187054
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWant to build a brand that people trust?\nStop chasing profit.\n[PAUSE]\nThink of your brand as a lighthouse.\nIt doesn't care about the storm.\nIt cares about the ships.\n[PAUSE]\nFirst, define your brand purpose.\nThis is why you exist beyond profit.\nLike \"safe mobility for all.\"\n[PAUSE]\nNext, pick your brand positioning.\nAre you the \"safety-first ride-sharing\" option?\nOr the \"most affordable\" one?\nPick a lane.\n[PAUSE]\nNow, build the visual identity.\nYou need a logo.\nChoose a color, like safety blue.\nPick typography and iconography.\nThese are your uniform.\n[PAUSE]\nThen, set your voice and tone.\nBe caring, clear, and confident.\nDo not sound corporate.\n[PAUSE]\nConsistency is non-negotiable.\nUse the same voice and visuals everywhere.\nApp, web, social, support, driver kit.\nOne face, or no face.\n[PAUSE]\nFinally, foster community.\nCreate a rider community for safety tips.\nBuild a driver community for earnings tips.\n[PAUSE]\nA lighthouse only works if it stays lit.\nKeep your light steady.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.049325656,
+    "prompt_tokens": 1025,
+    "prompt_time": 0.070724613,
+    "completion_tokens": 284,
+    "completion_time": 0.570842176,
+    "total_tokens": 1309,
+    "total_time": 0.641566789
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Twenty-nine marks. That is nearly a third of your exam.\nMost students ignore this unit. They call it common sense.\nThat is how they lose.\n\n[PAUSE]\n\nThink of this unit as your business radar.\nIt maps the terrain before you build.\nWithout it, you are flying blind.\n\n[PAUSE]\n\nFirst, your radar scans for what people actually need.\nThis is Market Needs Identification.\nDo not guess. Look at the gap.\n\nNext, you generate ideas.\nUse Creative Thinking Techniques.\nBrainstorming is the start, not the finish line.\n\n[PAUSE]\n\nNow, test those ideas.\nEvaluating Business Ideas keeps the weak ones out.\nYou are not a charity. You are a business.\n\nThen, look at the tech.\nCurrent Technology Trend Analysis.\nIs your idea built for 2024 or 2024?\n\n[PAUSE]\n\nBuild it.\nPrototyping Development.\nA cheap model beats a perfect plan.\n\nWho buys it?\nDefining Target Markets.\nYou cannot sell to everyone. Pick your lane.\n\n[PAUSE]\n\nWho else is there?\nCompetitor Analysis Tools.\nKnow the enemy. Know the market.\n\nFinally, understand the buyer.\nConsumer Behavior Insight.\nWhy do they click? Why do they buy?\n\n[PAUSE]\n\nSee the case study? Pathao Nepal.\nIt uses these exact frameworks.\nSub-parts A and B are pure Unit 2.\n\n[PAUSE]\n\nThe stakes are clear.\nA3 and A4 are two-markers.\nFifty-five words each. Be precise.\n\nB12, B13, and B14 are five-markers.\nTwo hundred words each.\nUse a framework. Give a Nepal example.\n\n[PAUSE]\n\nD22 uses these tools directly.\nThe structure wins the marks.\nNot the buzzwords.\n\n[PAUSE]\n\nYour radar is on.\nDo you see the gap, or just the noise?\n\n[EMPHASIS]",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.05937882,
+    "prompt_tokens": 1241,
+    "prompt_time": 0.125741478,
+    "completion_tokens": 449,
+    "completion_time": 1.161384193,
+    "total_tokens": 1690,
+    "total_time": 1.287125671
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing who your customers are.\nIf you don't track them, you don't own them.\n\n[REFRAME]\nThink of Customer Relationship Management as a digital memory.\nIt remembers every handshake, every chat, and every purchase.\nWithout it, you are walking on ice with no map.\n\n[PAUSE]\n\nFirst, Acquisition Tracking.\nYou need to know where leads come from.\nTrack the source, the funnel stage, and conversion rate.\nCalculate Customer Acquisition Cost by channel.\nIn Nepal, a startup tracks if a rider came from a Facebook ad or a referral.\nThey double down on the cheapest, best-performing channel.\n\n[PAUSE]\n\nSecond, Retention and Engagement.\nThis is about keeping them around.\nMonitor ride frequency, churn risk, and satisfaction scores.\nLaunch reactivation campaigns for those who go quiet.\nAn inactive rider gets a specific message.\nIt includes an offer that actually makes sense.\n\n[PAUSE]\n\nThird, Expansion and Feedback.\nGrow the value of each user.\nUse upsells, cross-sells, and satisfaction surveys.\nCollect feature requests directly from the source.\nA frequent rider gets a monthly pass offer.\nBut only if the data proves they will use it.\n\n[PAUSE]\n\n[EMPHASIS]\nCRM tools for Nepali startups include HubSpot free tier, Zoho, Freshsales, or custom builds.\nStart with Google Sheets. Move to Airtable. Then scale to HubSpot.\n\n[PAUSE]\n\nYour customers are not a mystery.\nThey are data waiting to be read.\nAre you reading it, or guessing?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057199747,
+    "prompt_tokens": 1146,
+    "prompt_time": 0.120118543,
+    "completion_tokens": 353,
+    "completion_time": 0.904466426,
+    "total_tokens": 1499,
+    "total_time": 1.024584969
+  }
+}

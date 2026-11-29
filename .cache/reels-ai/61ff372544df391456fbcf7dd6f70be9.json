@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYou have the app. Now what?\nMost founders guess. Winners build.\nThis is marketing strategy.\n\n[PAUSE]\n\nThink of it as a fishing trip.\nYou pick the lake.\nYou choose the lure.\nThen you wait for the bite.\nBut you must know where the fish are.\n\n[PAUSE]\n\nFirst, Positioning.\nAre you safe and transparent?\nOr are you premium?\nOr just the cheapest option?\nPick your lane.\nDo not be a chameleon.\nBe the clear choice.\n\n[PAUSE]\n\nNext, Target Segments.\nWho is your primary fish?\nKathmandu professionals.\nThey have money.\nThey need speed.\nSecondary targets?\nStudents and tourists.\nCatch the big fish first.\nThen sweep the rest.\n\n[PAUSE]\n\nNow, Channels.\nWhere do you cast the net?\nDigital is king.\nFacebook, Google, Instagram.\nAdd referrals.\nCorporate partnerships.\nPR for the splash.\nDo not spam every pond.\nFocus on the ones that bite.\n\n[PAUSE]\n\nThe Funnel is the journey.\nAwareness.\nApp install.\nFirst ride.\nRepeat usage.\nBecome an advocate.\nIf they stop at install,\nyou lost.\nGuide them to the next step.\n\n[PAUSE]\n\nMetrics prove the catch.\nKnow your CAC.\nCheck install-to-ride rate.\nTrack 30-day retention.\nMeasure NPS.\nIf numbers drop,\nchange the lure.\n\n[PAUSE]\n\nFinally, Budget.\nTie it to revenue.\nPhase it by channel.\nSpend where it works.\nKill what does not.\n\n[PAUSE]\n\n[EMPHASIS]\n\"safe, affordable, transparent\"\n\n[PAUSE]\n\nYour strategy is not a guess.\nIt is a map.\nDraw the path.\nThen follow it.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.048530726,
+    "prompt_tokens": 1029,
+    "prompt_time": 0.07062434,
+    "completion_tokens": 424,
+    "completion_time": 0.805512905,
+    "total_tokens": 1453,
+    "total_time": 0.876137245
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] You have ten minutes to convince an investor to wire you money.\nMost founders fail because their pitch deck is a mess.\nStop guessing. Remember the ten elements of a perfect C21b plan.\n[PAUSE]\n\nThink of your business plan as a house.\nYou are building it brick by brick.\nMiss one wall, and the roof collapses.\n[PAUSE]\n\nFirst, the Executive Summary.\nThis is the front door.\nOne page. Problem, solution, market, team, and your ask.\nIf they do not walk in here, they do not see the rest.\n[PAUSE]\n\nNext, the Company Overview.\nThe foundation.\nMission, vision, legal structure, location, and history.\nWho are you, legally?\n[PAUSE]\n\nThird, Problem and Solution.\nThe pain point.\nYour product. And why now.\nNo pain, no gain.\n[PAUSE]\n\nFourth, Market Analysis.\nThe plot of land.\nYou need TAM, SAM, and SOM.\nKnow your trends, segments, and competitors.\n[PAUSE]\n\nFifth, Business Model.\nHow you make money.\nRevenue streams, pricing, and unit economics.\nIf you cannot explain the profit, you have no business.\n[PAUSE]\n\nSixth, Marketing and Sales.\nThe plumbing.\nPositioning, channels, and the funnel.\nKnow your CAC and retention rates.\n[PAUSE]\n\nSeventh, Operational Plan.\nThe workers.\nTeam, hiring, processes, tech stack, and suppliers.\nWho does the heavy lifting?\n[PAUSE]\n\nEighth, Financial Projections.\nThe bank balance.\nThree-year P&L, cash flow, balance sheet.\nState your assumptions and break-even point.\n[PAUSE]\n\nNinth, Risk Management.\nThe insurance policy.\nMarket, tech, regulatory, and team risks.\nHow do you mitigate them?\n[PAUSE]\n\nFinally, the Funding Request.\nThe deal.\nAmount, use of funds, equity offered, and the cap table.\nAppendix goes here too.\n[PAUSE]\n\nTen bricks. One solid house.\nCan you build yours?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054045443,
+    "prompt_tokens": 1131,
+    "prompt_time": 0.077938055,
+    "completion_tokens": 481,
+    "completion_time": 0.970268229,
+    "total_tokens": 1612,
+    "total_time": 1.048206284
+  }
+}

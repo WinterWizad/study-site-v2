@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop thinking of corporate social responsibility as charity. It is governance.\n[PAUSE]\nImagine a hospital.\nCSR is not just handing out free band-aids.\nIt is the whole medical system.\n[PAUSE]\nLook at the Tata Group.\nFirst, ownership.\nTata Trusts hold a controlling share of Tata Sons.\nThis creates a stable, long-term base.\nIt protects funds from short-term panic.\n[PAUSE]\nSecond, the law.\nIndia’s Companies Act, 2013, sets a rule.\nQualifying companies must spend a minimum of average net profit.\nThis makes CSR an operating finance input.\nIt is not optional year-end kindness.\n[PAUSE]\nThird, capability.\nTata Steel and Tata Power use their actual business knowledge.\nThey build schools, clinics, and water systems.\nThey solve problems public agencies alone cannot fix.\n[PAUSE]\n> The ownership structure, legal minimum, board oversight, business capability, and impact measurement make the model durable.\n[PAUSE]\nNow, watch the impact chain.\nInput is money and expertise.\nOutput is a school or a clinic.\nOutcome is better health or skills.\nLong-term impact is local inclusion.\n[PAUSE]\nBut beware the trap.\nSpending is just an input.\nIt is not the outcome.\nAsk what actually changed for the people.\n[PAUSE]\nCSR cannot replace public services.\nIt is not a substitute for good business.\n[PAUSE]\nSo, what should you do?\nDo not copy the spending.\nCopy the process.\nPick a material issue.\nSet measurable outcomes.\nAssign budget and ownership.\nEvaluate the results.\nPublish the learning, even the failures.\n[PAUSE]\nIs your impact a band-aid?\nOr is it a hospital?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050652488,
+    "prompt_tokens": 1524,
+    "prompt_time": 0.108477099,
+    "completion_tokens": 406,
+    "completion_time": 0.802826877,
+    "total_tokens": 1930,
+    "total_time": 0.911303976
+  }
+}

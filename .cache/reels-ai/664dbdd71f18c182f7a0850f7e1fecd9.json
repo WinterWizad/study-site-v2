@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop selling to everyone.\nThat is how you fail.\n\n[PAUSE]\n\n[REFRAME]\nThink of your target market as a sniper scope.\nNot a shotgun blast.\nYou aim at one person.\nThen you shoot.\n\n[PAUSE]\n\n[BODY]\nSo who is that person?\nIt is a specific segment.\nYou design for them.\nYou message them.\nYou sell to them first.\n\n[EMPHASIS]\nYou need four lenses to see them clearly.\n\nFirst, demographics.\nAge. Income. Occupation.\nThese are the hard facts.\n\nSecond, geography.\nWhere do they live?\nKathmandu Valley.\nOr Tier-2 cities.\nPlace matters.\n\nThird, behaviour.\nHow often do they buy?\nWhich channel do they use?\nHabits reveal intent.\n\nFourth, need.\nWhat problem do they have?\nWhat pain do you stop?\nThis is the core.\n\n[PAUSE]\n\nLet’s look at a ride-sharing app.\nYour target is not \"everyone\".\nIt is this:\n\n\"Kathmandu professionals aged 25–40 who commute daily, value safety over price, and pay digitally.\"\n\n[PAUSE]\n\nSee the difference?\nOne is a crowd.\nThe other is a customer.\n\n[PAUSE]\n\n[CLOsE]\nWho are you aiming at?\nIf you cannot name them,\nyou are shooting blind.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.064781811,
+    "prompt_tokens": 1025,
+    "prompt_time": 0.101240549,
+    "completion_tokens": 322,
+    "completion_time": 0.553131665,
+    "total_tokens": 1347,
+    "total_time": 0.654372214
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "Think of your business as a leaky bucket.\n[HOOK]\nWater is money.\nIf the bucket leaks, you’re broke.\nCRM stops the leak.\nIt’s not just a software tool.\nIt’s the total system for managing every interaction.\nCurrent clients.\nPotential leads.\nThat’s the whole game.\nThe goal is simple.\nMaximize lifetime value.\nWe track three big numbers.\nFirst is CAC.\nCustomer Acquisition Cost.\nHow much does it cost to catch one fish?\nSecond is LTV.\nCustomer Lifetime Value.\nHow much does that fish pay you over time?\nIf CAC is higher than LTV, you’re bleeding out.\nThird is NPS.\nNet Promoter Score.\nThis measures satisfaction.\nAre they happy?\nOr are they about to leave?\nThen there is churn.\nChurn means customers who stop using the service.\nThey walk away.\nThey are gone.\n[PAUSE]\n> CRM is the system and process for managing all interactions with current and potential customers — across acquisition, retention, and expansion — to maximise lifetime value.\n[PAUSE]\nSo you manage the whole journey.\nAcquisition is the catch.\nRetention is keeping them fed.\nExpansion is growing the herd.\nOne bad interaction leaks value.\nOne good one builds a moat.\nStop thinking of CRM as a database.\nThink of it as the relationship engine.\nIf you cannot manage the interaction,\nyou cannot manage the value.\nKeep the bucket tight.\nKeep the fish happy.\nWhat is your leakiest seam?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.04956833,
+    "prompt_tokens": 993,
+    "prompt_time": 0.068280339,
+    "completion_tokens": 346,
+    "completion_time": 0.666715839,
+    "total_tokens": 1339,
+    "total_time": 0.734996178
+  }
+}

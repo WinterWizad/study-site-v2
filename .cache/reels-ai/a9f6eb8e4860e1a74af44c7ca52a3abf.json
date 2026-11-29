@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nEver wonder why you trust a stranger with your life?\nIt is not luck.\nIt is architecture.\nThink of it as a digital fortress.\n[PAUSE]\nFirst, the gate.\nThe value proposition.\nSafe, affordable, transparent rides.\nUpfront fare.\nNo surge surprise.\nAccurate ETA.\nYou know the price before you tap.\n[PAUSE]\nNext, the guards.\nVerified drivers.\nBackground checks.\nLicence verification.\nVehicle inspections.\nPhoto ID right in the app.\nNo one gets in uninvited.\n[PAUSE]\nThen, the safety net.\nInsurance and SOS.\nTrip insurance with partners.\nAn in-app SOS button.\nIt shares live location with contacts and police.\nHelp is one tap away.\n[PAUSE]\nQuality control.\nRating and accountability.\nTwo-way ratings.\nDrivers deactivated for scores under 4.0.\nRiders get refunds for safety incidents.\nBad behavior gets cut out.\n[PAUSE]\nFinally, the receipt.\nFare transparency and support.\nUpfront pricing.\nReceipt with a route map.\n24/7 in-app chat.\nDisputes resolved in thirty minutes.\n[PAUSE]\nTrust is not a feeling.\nIt is a system.\nDo you see the blueprint?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.051318608,
+    "prompt_tokens": 1138,
+    "prompt_time": 0.081312532,
+    "completion_tokens": 295,
+    "completion_time": 0.579647066,
+    "total_tokens": 1433,
+    "total_time": 0.660959598
+  }
+}

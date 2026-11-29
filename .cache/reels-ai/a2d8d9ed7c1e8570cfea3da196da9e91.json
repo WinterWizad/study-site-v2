@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing who is stealing your lunch.\nCompetitor analysis is not just a list of names.\nIt is a weapon.\n[PAUSE]\n\nImagine a crowded market.\nYou sell coffee.\nEveryone else sells coffee.\nYou need to find the gap.\n[PAUSE]\n\nFirst, map the players.\nWho else solves the same problem?\nIdentify their strengths.\nSee their weaknesses.\nThis is the systematic mapping.\nYou are not guessing.\nYou are hunting.\n[PAUSE]\n\nSecond, analyze their positioning.\nWhere do they stand?\nPremium? Cheap? Fast?\nKnow their angle.\nKnow their story.\nIf you do not know it, they own it.\n[PAUSE]\n\nThird, find your defensible wedge.\nThis is the critical part.\nA wedge is a narrow slice of value.\nIt must be something they cannot easily copy.\nIt is your unique edge.\n[PAUSE]\n\nWithout a wedge, you are just another option.\nWith a wedge, you are the only choice.\n[PAUSE]\n\nSo who is your biggest threat?\nAnd what is your wedge?\n[EMPHASIS]\nFind it before they do.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.056688904,
+    "prompt_tokens": 949,
+    "prompt_time": 0.103739515,
+    "completion_tokens": 266,
+    "completion_time": 0.656995599,
+    "total_tokens": 1215,
+    "total_time": 0.760735114
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] You have the answer.\nYou just stopped looking.\n[PAUSE]\nCreative thinking is not magic.\nIt is a muscle.\n[PAUSE]\nDefinition first.\nIt is the deliberate use of original, varied, and useful ideas.\nYou use them to solve a problem.\nOr to create value.\nThat is the whole job.\n[PAUSE]\nThink of it as a kitchen.\nMost people grab the first spoon they see.\nThey cook the same dinner every night.\nBoring.\nPredictable.\nDead end.\nCreative founders do not grab the first spoon.\nThey open the whole drawer.\nThey mix the tools.\nThey frame the problem differently.\nThey generate more options.\nThey test possible solutions.\n[PAUSE]\nHow do they open the drawer?\nFour main tools.\nFirst, brainstorming.\nThrow everything on the table.\nJudge nothing.\nSecond, mind mapping.\nDraw the connections.\nSee the web.\nThird, SCAMPER.\nSubstitute.\nCombine.\nAdapt.\nModify.\nPut to other uses.\nEliminate.\nReverse.\nFourth, design thinking.\nEmpathize.\nDefine.\nIdeate.\nPrototype.\nTest.\n[PAUSE]\nWhy does this matter in entrepreneurship?\nBecause it prevents you from accepting the first obvious solution.\nThe obvious solution is usually a trap.\nIt feels safe.\nIt is rarely right.\n[PAUSE]\nSo next time you are stuck.\nDo not grab the first spoon.\nOpen the drawer.\nMix the tools.\nCreate value.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.0525509,
+    "prompt_tokens": 1006,
+    "prompt_time": 0.071519078,
+    "completion_tokens": 354,
+    "completion_time": 0.723132224,
+    "total_tokens": 1360,
+    "total_time": 0.794651302
+  }
+}

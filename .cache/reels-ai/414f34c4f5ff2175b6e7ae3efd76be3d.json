@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop staring at your own code.\nLook at who else solves the problem.\nCompetitor analysis maps the field.\nYou need a defensible wedge.\nThat is a small advantage.\nCompetitors cannot copy it quickly.\nUse a four-quadrant framework.\nFirst, direct competitors.\nSame problem, same solution.\nThink Pathao versus Tootle.\nSecond, indirect competitors.\nSame problem, different solution.\nMicrobuses or your own bike.\nThird, substitutes.\nDifferent problem, same budget.\nWalking or a company shuttle.\nFourth, potential entrants.\nAdjacent players who might pivot.\nFood delivery apps adding rides.\nTrack six things for each.\nPricing and unique selling points.\nUser reviews on app stores.\nFunding and partnerships.\nFinally, the technology stack.\nThe tools used to build it.\n[PAUSE]\nLook at Nepal.\nPathao moved early.\nIt became a super-app.\nTootle started with a Facebook group.\nIt focused on motorcycles.\ninDrive uses price negotiation.\nIt has global backing.\n[PAUSE]\nA candidate wedge is safety-first mobility.\nVerified drivers, SOS, and tracking.\nBut do not just claim it.\nValidate the gap with riders.\nAsk them if it is underserved.\n[PAUSE]\nYour wedge is only real.\nIf the market agrees it is missing.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050753533,
+    "prompt_tokens": 1192,
+    "prompt_time": 0.084591957,
+    "completion_tokens": 307,
+    "completion_time": 0.622918642,
+    "total_tokens": 1499,
+    "total_time": 0.707510599
+  }
+}

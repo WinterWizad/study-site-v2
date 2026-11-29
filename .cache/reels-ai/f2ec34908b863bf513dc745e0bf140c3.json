@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop waiting for lightning to strike.\nYou need a generator.\nCreative thinking is not magic.\nIt is a machine.\nIt turns blank pages into options.\nYou stop hoping.\nYou start producing.\n\n[PAUSE]\n\nThink of your brain as a garage.\nWaiting for inspiration is just standing in the lot.\nYou are staring at the sky.\nNothing happens.\nCreative techniques are the wrenches.\nThey force the engine to turn over.\nYou demand ideas.\nThe machine delivers.\nNo mood required.\n\n[PAUSE]\n\nThese methods are structured.\nThat is the key word.\nStructure kills the blank page.\nIt gives you a path.\nYou follow the steps.\nIdeas pile up.\nYou move from passive to active.\nYou generate novel ideas on demand.\nThe machine hums.\nThe sparks fly.\n\n[PAUSE]\n\nSo, what is the real shift?\nIt is not about talent.\nIt is about method.\nYou are no longer a victim of mood.\nYou are the operator.\nThe generator is plugged in.\nYou pull the lever.\nIdeas flow.\nSimple as that.\nYou are in control.\n\n[PAUSE]\n\n[EMPHASIS]\nCreative thinking techniques are structured methods to generate novel ideas — they move you from \"waiting for inspiration\" to \"producing options on demand.\"\n\n[PAUSE]\n\nNext time you are stuck,\ndo not stare at the sky.\nPick up the wrench.\nTurn the key.\nStart the engine.\nYour ideas are waiting.\nJust turn it on.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057063151,
+    "prompt_tokens": 949,
+    "prompt_time": 0.091592718,
+    "completion_tokens": 350,
+    "completion_time": 0.628210772,
+    "total_tokens": 1299,
+    "total_time": 0.71980349
+  }
+}

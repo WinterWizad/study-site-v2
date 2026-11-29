@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Why do students panic at prices while suits ignore them?\n[PAUSE]\nThink of this market as a crowded bus in Kathmandu.\nSome passengers only care about the fare.\nOthers just want a seat that feels safe.\n[PAUSE]\nFirst, price sensitivity.\nStudents are nervous about cost.\nProfessionals are not.\nSo you need tiered pricing.\nEconomy seats for the budget crowd.\nBusiness class for the high earners.\n[PAUSE]\nSecond, trust signals.\nWho do you trust in a dark alley?\nRatings. Verification. Brand reputation.\nIn Nepal, that means driver photos.\nAn SOS button.\nAnd a visible insurance badge.\nSafety is not a feature.\nIt is the ride itself.\n[PAUSE]\nThird, convenience beats features.\nA complex app is like a taxi with no doors.\nWho wants that?\nOne-tap booking wins.\nOpen. Book. Ride.\nKeep it stupidly simple.\n[PAUSE]\nFourth, network effects.\nMore riders bring more drivers.\nDrivers bring shorter waits.\nLaunch with high density.\nUse referral bonuses to fuel the fire.\n[PAUSE]\nFifth, payment preference.\nThis is the surprise.\nCash is still king.\nNRB 2023 recorded cash at about 78 percent of transaction value.\nDigital is growing.\nBut it is not dominant yet.\nYou must offer a wallet.\nBut cash must remain mandatory.\n[PAUSE]\nIf you force digital, you lose the street.\nIf you ignore cash, you lose the future.\n[PAUSE]\nWhich passenger are you on that bus?\n[EMPHASIS] The one who wants to stay home?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054236979,
+    "prompt_tokens": 1042,
+    "prompt_time": 0.074287221,
+    "completion_tokens": 384,
+    "completion_time": 0.746105958,
+    "total_tokens": 1426,
+    "total_time": 0.820393179
+  }
+}

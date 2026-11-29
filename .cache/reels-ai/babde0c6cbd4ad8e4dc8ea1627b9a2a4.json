@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nEver wonder why a laptop is your best business partner?\nMost people think tech is just a job.\nThey are wrong.\nIt is a key.\nIt unlocks doors that used to be brick walls.\n\n[PAUSE]\n\nThink of starting a business like building a house.\nOld rules said you needed a gold mine for bricks.\nICT hands you a 3D printer.\nYou build the house instantly.\nCheaply.\nAnytime.\n\n[PAUSE]\n\nFirst, startup costs crash.\nYou skip buying expensive servers.\nUse cloud hosting like AWS or GCP.\nYou rent space in the sky.\nSaaS replaces custom tools.\nYou stop building from scratch.\nJust rent the hammer.\n\n[PAUSE]\n\nSecond, your market explodes.\nDigital marketing and e-commerce work now.\nRemote sales reach the globe.\nDay one.\nYou are not local.\nYou are everywhere.\n\n[PAUSE]\n\nThird, new models emerge.\nPlatforms.\nMarketplaces.\nFintech.\nThese exist only because of ICT.\nWithout it, they are ghosts.\nYou cannot touch them.\n\n[PAUSE]\n\nFourth, learning speeds up.\nAnalytics and A/B testing guide you.\nUser feedback loops tighten the fit.\nYou find product-market fit faster.\nFail less.\nLearn more.\n\n[PAUSE]\n\nFifth, funding gets easier.\nCrowdfunding opens wallets.\nDigital pitch decks impress investors.\nVirtual data rooms speed up due diligence.\nMoney flows digitally.\n\n[PAUSE]\n\nLook at Nepal.\neSewa and Khalti.\nThey are ICT ventures.\nAnd they are enablers.\nTheir networks let thousands of businesses accept digital payments.\nNo separate system needed.\nJust plug in.\n\n[PAUSE]\n\n[EMPHASIS]\nIt is not just a sector — it lowers the barriers to entry for many types of venture.\n\n[PAUSE]\n\nSo, do you have the key?\nOr are you still digging for bricks?\nCheck your pocket.\nThe door is open.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054566495,
+    "prompt_tokens": 1122,
+    "prompt_time": 0.079627294,
+    "completion_tokens": 452,
+    "completion_time": 0.961301801,
+    "total_tokens": 1574,
+    "total_time": 1.040929095
+  }
+}

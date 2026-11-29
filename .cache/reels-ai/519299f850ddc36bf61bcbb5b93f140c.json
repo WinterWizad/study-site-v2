@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nThink you need a lightbulb moment to be an entrepreneur?\nWrong.\nYou just need a different fuel.\n[PAUSE]\n[EMPHASIS]\nImagine entrepreneurship as a menu.\nSix distinct dishes.\nPick your flavor.\n[PAUSE]\nFirst, the Innovative.\nThey build the plane.\nNew product.\nNew process.\nNew market.\nThink eSewa.\nThey brought digital payments to Nepal.\nNo map existed.\nThey drew it.\n[PAUSE]\nSecond, the Imitative.\nThey copy the recipe.\nProven model.\nNew context.\nLike a local ride-share cloning Pathao.\nWhy reinvent the wheel?\nJust sell it in the next town.\nStakes are lower.\nSuccess is faster.\n[PAUSE]\nThird, the Fabian.\nThey watch.\nThey wait.\nCautious by nature.\nThey see others fail or succeed.\nThen they move.\nA traditional retailer going online only after competitors do.\nSafe.\nSlow.\nBut steady.\n[PAUSE]\nFourth, the Drone.\nThey refuse the menu.\nResist change.\nFollow tradition.\nA family business ignoring digital tools.\nThey stay put.\nWhile the world shifts.\n[PAUSE]\nFifth, the Social.\nProfit is secondary.\nPurpose is primary.\nThey solve social problems.\nPossible Health offers rural telemedicine.\nHealth first.\nMoney follows.\n[PAUSE]\nFinally, the Technopreneur.\nTech is the core.\nNot a tool.\nThe engine.\nCloudFactory builds an AI workforce platform.\nCode is their currency.\n[PAUSE]\n[EMPHASIS]\nSo which are you?\nThe builder.\nThe copier.\nThe watcher.\nThe resister.\nThe helper.\nThe coder.\n[PAUSE]\nKnow your fuel.\nOr you will stall.\n[PAUSE]\nPick your dish.\nEat.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.068844275,
+    "prompt_tokens": 1032,
+    "prompt_time": 0.104792123,
+    "completion_tokens": 443,
+    "completion_time": 1.071790626,
+    "total_tokens": 1475,
+    "total_time": 1.176582749
+  }
+}

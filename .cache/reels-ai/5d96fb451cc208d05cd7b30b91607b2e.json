@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour brain is a factory.\nBut who owns the product?\n\n[PAUSE]\n\nIntellectual Property Rights are legal fences.\nThey give you exclusive control.\nOver your inventions.\nYour brands.\nYour code.\nYour designs.\n\n[PAUSE]\n\nThink of IPR as four different locks.\nEach guards a specific asset.\n\nFirst, the Patent.\nThis locks down novel inventions.\nAlgorithms.\nHardware.\nIt stays locked for twenty years.\n\nSecond, the Trademark.\nThis protects your identity.\nThe name.\nThe logo.\nThe slogan.\nIt lasts ten years.\nBut you can renew it.\n\nThird, Copyright.\nThis covers original works.\nSource code.\nUser interfaces.\nContent.\nIt runs for your life.\nPlus fifty years.\n\nFourth, Industrial Design.\nThis guards the look.\nThe aesthetic appearance.\nStarts at five years.\nRenew twice.\nFive more each time.\nMaximum fifteen years.\n\n[PAUSE]\n\n[EMPHASIS]\nIPR are legal rights protecting creations of the mind, giving creators exclusive control over their inventions, brands, code, and designs.\n\n[PAUSE]\n\nSo, which lock fits your idea?\nPatent, Trademark, Copyright, or Design?\nPick the right one.\nOr lose the key.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054019548,
+    "prompt_tokens": 1061,
+    "prompt_time": 0.077493561,
+    "completion_tokens": 295,
+    "completion_time": 0.562091375,
+    "total_tokens": 1356,
+    "total_time": 0.639584936
+  }
+}

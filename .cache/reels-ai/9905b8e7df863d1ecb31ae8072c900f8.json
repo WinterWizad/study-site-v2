@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nYour marketing strategy is a black box.\nOpen it.\n\n[PAUSE]\n\nThink of ICT as a high-speed switchboard.\nIt turns guesswork into data.\n\nFirst, precision.\nDigital channels target narrow segments.\nStop buying broad, untargeted media.\nReach only the people who matter.\n\n[PAUSE]\n\nSecond, speed.\nAnalytics platforms build live dashboards.\nA/B testing compares messages before full rollout.\nYou test. You learn. You launch.\nNo more expensive failures.\n\n[PAUSE]\n\nThird, connection.\nA customer relationship management system links campaigns to retention.\nE-commerce allows rapid pricing and inventory changes.\nLocalisation is key.\nUse Nepali and English.\nDesign mobile-first.\nIntegrate local payment options.\nRemove the practical barriers.\n\n[PAUSE]\n\nBut here is the trap.\nValue is not collecting data.\nIt is acting on it.\n\nYou must connect objectives to metrics.\nTrack cost per acquired customer.\nWatch conversion rate.\nMonitor retention.\nCalculate lifetime value.\n\n[EMPHASIS]\n\nIf you ignore this, you just buy expensive reports.\n\n[PAUSE]\n\nWatch the lifetime value.\nCheap installs that cancel destroy value.\nUse cohort data to see who renews.\nWho purchases again.\nWho refers others.\n\n[PAUSE]\n\nThe founder must set one objective.\nOne responsible team.\nOne review cycle.\nFor every channel.\n\n[PAUSE]\n\nYour strategy is only as good as your discipline.\nAre you measuring, or just watching?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.180700118,
+    "prompt_tokens": 1206,
+    "prompt_time": 0.127933838,
+    "completion_tokens": 343,
+    "completion_time": 0.688746405,
+    "total_tokens": 1549,
+    "total_time": 0.816680243
+  }
+}

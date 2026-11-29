@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy do startups fail in Nepal? It is not the code. It is the system.\n[PAUSE]\nThink of a startup as a car.\nSix pillars keep it on the road.\nMissing one? You crash.\n[PAUSE]\nFirst, policy and regulation.\nThis is your license to drive.\nCompany Act 2063 helps.\nBut enforcement gaps are potholes.\n[PAUSE]\nSecond, finance.\nFuel for the engine.\nFormal VCs are rare.\nThink One Ladder or Business Oxygen.\nMostly, you run on grants and bootstrapping.\n[PAUSE]\nThird, human capital.\nThe driver.\nWe have engineering grads.\nBut brain drain steals the best hands.\nMentors at Next Launchpad help steer.\n[PAUSE]\nFourth, markets.\nThe destination.\nDomestic roads are narrow.\nYou must export.\nSell digital services on Upwork or Fiverr.\n[PAUSE]\nFifth, culture.\nThe attitude.\nFailure is still stigmatized.\nBut eSewa and SastoDeal prove it works.\n[PAUSE]\nSixth, support infrastructure.\nThe pits.\nIncubators and co-working spaces.\nKathmandu leads.\nNow expanding to Pokhara and Biratnagar.\n[PAUSE]\nMemorise these six.\nPolicy. Finance. Talent. Markets. Culture. Support.\n[PAUSE]\nYour car is ready.\nAre you?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.0564982,
+    "prompt_tokens": 1166,
+    "prompt_time": 0.102499215,
+    "completion_tokens": 338,
+    "completion_time": 0.634544284,
+    "total_tokens": 1504,
+    "total_time": 0.737043499
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop writing \"talk it out.\"\nYou are losing marks.\n[PAUSE]\nThink of your exam paper as a minefield.\nEvery vague phrase is a landmine.\nStep on it, and you are done.\n[PAUSE]\nFirst, the A9 and C19 traps.\nDo not just list leadership styles.\n\"Explain\" demands context.\nFor each style, give the definition.\nSay when it works.\nAdd a startup example.\nIf you miss the word \"situational,\" you fail.\nFounders need Hersey and Blanchard.\nInclude it as the fifth style.\n[PAUSE]\nNext, B17.\nStop saying \"talk it out.\"\nList the five techniques.\nCollaborating. Compromising. Accommodating.\nCompeting. Avoiding.\nThat is the full answer.\n[PAUSE]\nC20a is not just about raises.\nStartups cannot afford cash-only motivation.\nOffer purpose. Autonomy. Mastery.\nAdd recognition.\n[PAUSE]\nC21a is not just \"don't lie.\"\nState the four principles.\nTruthfulness. Privacy. Inclusivity.\nSocial responsibility.\n[PAUSE]\nA10 misses integration.\nCSR is not bolt-on charity.\nIt is built into the business model.\nFrom day one.\n[PAUSE]\nFinally, the Tata case.\nThe syllabus names it.\nTrace governance to resources.\nThen programmes to outcomes.\nEnd with limits.\nUse governance and financial mechanisms.\nNever use percentage figures.\n[PAUSE]\nYour notes are safe.\nThe mines are gone.\nNow, walk through the field.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.054867043,
+    "prompt_tokens": 1143,
+    "prompt_time": 0.113842222,
+    "completion_tokens": 374,
+    "completion_time": 0.788596173,
+    "total_tokens": 1517,
+    "total_time": 0.902438395
+  }
+}

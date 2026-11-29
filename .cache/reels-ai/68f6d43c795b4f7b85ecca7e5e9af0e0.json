@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Stop losing marks on traps.\nMost students fail A6 and B15.\nWhy?\nThey guess.\nAnd guessing costs you.\n[PAUSE]\nThink of tax law as a map.\nIf you ignore the symbols, you get lost.\nLet’s fix your map.\n[PAUSE]\nFirst, Intellectual Property.\nA6 asks for four types.\nPatent, Trademark, Copyright, Industrial Design.\nName, definition, duration.\nIndustrial Design is tricky.\nFive years initial.\nRenewable twice for five years.\nMax fifteen.\nNot ten.\nNot fifteen flat.\nFifteen max.\n[PAUSE]\nNext, Income Tax.\nIT startups in Nepal.\nB15 asks for the 20% rate.\nIt is not automatic.\nStandard is 25%.\n20% applies only to full-year, notified IT income.\nSection 11(2)kh.\n[PAUSE]\nForget SST and you bleed marks.\nIt is 20% total.\n11% plus 9%.\nGoes to SSF.\nMandatory for formal employees.\n[PAUSE]\nList taxes with rates.\nName, rate, rule, section.\nB15 demands the section number.\nNo section, no mark.\n[PAUSE]\nAdvance tax is not quarterly 25%.\nSection 94 says cumulative.\n40% in Poush.\n70% in Chaitra.\n100% in Ashad.\n[PAUSE]\nTDS is not flat 1.5%.\nIt varies by section.\nCheck 88 and 89.\nLook at VAT status.\n[PAUSE]\nVAT registration.\nTurnover over 50L is one door.\nTaxable transactions over 30L is the other.\nSection 7(1).\nFile within 30 days.\n[PAUSE]\nIndustrial Design again.\nAgain.\nFive initial, two renewals.\nSection 14ka.\n[PAUSE]\nDepreciation.\nNot 50% first year.\nSchedule 2 says 25%.\nFirst year fraction: 3/2/1 months.\n[PAUSE]\nR&D deduction.\nNot 150%.\nSection 18 says up to 50% of taxable income.\n[PAUSE]\nCase part (d).\nDo not say \"government rules\".\nName the acts.\nCompanies Act 2063.\nLabour Act 2074.\nPrivacy Act 2075.\nIncome Tax Act 2058.\nMotor Vehicles Act 2049.\n[PAUSE]\nRide-sharing debate.\nTop legal issue in Nepal.\nPartners vs employees.\nLabour Act applies to workers.\nSSF if actual employment exists.\n[PAUSE]\nNow the big trap.\nPrivacy Act 2075.\nDoes it require a DPO?\nNo.\n72-hour breach notice?\nNo.\nCross-border transfer rules?\nNo.\nController registration?\nNo.\nThe Act and Regulation do not contain these.\n[PAUSE]\n[EMPHASIS]\nPrivacy Act 2075 does not require controller registration, DPO, 72-hour breach notice, or cross-border transfer rules\n[PAUSE]\nYour map is updated.\nNow, where are you getting lost?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.062579185,
+    "prompt_tokens": 1619,
+    "prompt_time": 0.121610715,
+    "completion_tokens": 767,
+    "completion_time": 1.469423231,
+    "total_tokens": 2386,
+    "total_time": 1.591033946
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nWhy did Nepal’s cash king ignore the digital wave?\n[PAUSE]\nBecause eSewa and Khalti changed the game.\n[PAUSE]\nThink of Nepal’s economy as a crowded bazaar.\neSewa, launched in 2009, was the first shop to open.\nIt was Nepal's first licensed digital wallet.\nIt started simple. Just utility bills.\nThen it expanded to merchants and banks.\nIt even reached government use through connectIPS.\nThe lesson? Solve a daily pain first.\nThen expand your territory.\n[PAUSE]\nKhalti arrived in January 2017.\nThe market was crowded.\nSo Khalti fought with feel.\nUser experience made the app pleasant.\nMerchant distribution helped small shops use QR codes.\nTheir e-KYC checks sped up sign-up.\nThe lesson? Improve experience and reach.\nBeing first is not enough.\n[PAUSE]\nThese wallets normalized digital payments.\nThey built reusable infrastructure.\nDelivery, education, travel, and e-commerce now rely on it.\nTransaction records support accounting and credit.\nThey even help fight fraud.\n[PAUSE]\nBut the shift is incomplete.\nNRB’s Payment Systems Report 2023 shows the gap.\nMobile-money accounts hit 1.2 million.\nYet cash still held 78% of transaction value.\n[PAUSE]\neSewa and Khalti changed behavior.\nThey reshaped the market.\nBut Nepal still needs wider acceptance.\nIt needs financial inclusion.\nAnd reliable digital infrastructure.\nIs your wallet ready for the next wave?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.052913596,
+    "prompt_tokens": 1196,
+    "prompt_time": 0.085218809,
+    "completion_tokens": 353,
+    "completion_time": 0.671954243,
+    "total_tokens": 1549,
+    "total_time": 0.757173052
+  }
+}

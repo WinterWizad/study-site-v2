@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStartups are burning cash.\nYour team is tired.\nYou are bleeding money.\nHow do you motivate employees?\nAnd how do you sell?\nThis is the C20 split question.\n\n[PAUSE]\n\nThink of your startup as a engine room.\nHalf the crew keeps the engine running.\nThe other half sells the tickets.\nYou need both.\nOr you crash.\n\n[PAUSE]\n\nFirst, motivation.\nCash is scarce.\nYou need to offer equity.\nGive them a slice of the pie.\nIf the ship sinks, they lose.\nIf it sails, they feast.\nThis aligns their goals with yours.\nNext, culture.\nSmall teams need purpose.\nNot just a job.\nA mission.\nPeople stay for meaning.\nThey leave for money.\nBut in a startup, money is rare.\nSo sell the dream.\nThis is the human fuel.\n\n[PAUSE]\n\nNow, the second half.\nDigital marketing.\nYou have no budget.\nYou need data.\nUse social media for reach.\nIt is cheap.\nIt is fast.\nBut you need content.\nValue first.\nSelling second.\nIf you shout, people cover their ears.\nIf you help, they open their wallets.\n\n[PAUSE]\n\nSales techniques.\nThis is not about pressure.\nIt is about fit.\nIdentify the pain.\nMatch the product.\nClose the deal.\nSimple.\nBut hard to execute.\nYou must listen more than you talk.\n\n[PAUSE]\n\nHere is the core truth.\nMotivation drives the engine.\nSales fill the tank.\nIf one fails, the car stops.\nAnswer C20 in two halves.\nKeep them distinct.\nKeep them clear.\n\n[PAUSE]\n\nSo, are you fueling the engine?\nOr are you just shouting into the void?\nChoose your half.\nMaster it.\nGo write that answer.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.057759451,
+    "prompt_tokens": 955,
+    "prompt_time": 0.091062594,
+    "completion_tokens": 430,
+    "completion_time": 0.847361601,
+    "total_tokens": 1385,
+    "total_time": 0.938424195
+  }
+}

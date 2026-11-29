@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nTwo questions. One exam.\nC21 splits your brain in half.\nMost students fail because they mix them up.\nKeep them separate.\n[PAUSE]\nFirst half: Ethical marketing.\nThink of trust as your currency.\nIf you cheat, you go bankrupt.\nEthics mean honesty.\nNo false claims.\nRespect privacy.\nSustainable sourcing.\nIt builds long-term loyalty.\nCustomers remember who kept their word.\n[PAUSE]\nSecond half: Business plan elements.\nThis is your blueprint.\nYou need specific sections.\nFirst, the Executive Summary.\nThe snapshot of your whole idea.\nSecond, Market Analysis.\nWho buys? Who competes?\nThird, Marketing Strategy.\nHow you reach them.\nFourth, Financial Projections.\nThe money in and money out.\n[PAUSE]\nHere is the trap.\nYou must use two headed halves.\nOne heading for ethics.\nOne heading for the plan.\nMixing them loses marks instantly.\nStructure is safety.\n[PAUSE]\nEthics keep your reputation clean.\nThe plan keeps your business alive.\nMaster both.\nPass the split.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.046972715,
+    "prompt_tokens": 954,
+    "prompt_time": 0.065432012,
+    "completion_tokens": 258,
+    "completion_time": 0.513809271,
+    "total_tokens": 1212,
+    "total_time": 0.579241283
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop guessing your startup’s future.\nBuild the model.\n\n[PAUSE]\n\nThink of your business as a ship.\nYou need a chart.\nNot a hope.\nA chart.\n\n[PAUSE]\n\nFirst, the Revenue Model.\nMonthly, for Year one to three.\nYou must state rides per day.\nAverage fare.\nCommission percent.\nAnd the take rate.\nThis is your fuel.\n\n[PAUSE]\n\nNext, the Cost Model.\nAlso monthly, Year one to three.\nList fixed costs.\nLike development and salaries.\nList variable costs.\nIncentives and gateway fees.\nCalculate Customer Acquisition Cost, or CAC.\nThis is the drag on your hull.\n\n[PAUSE]\n\nNow, the Profit and Loss statement.\nMonthly for Year one.\nQuarterly for Years two and three.\nTrack gross margin.\nEBITDA.\nThat is earnings before interest, tax, depreciation, and amortisation.\nAnd net profit.\nThis tells you if the ship is sinking or sailing.\n\n[PAUSE]\n\nCash flow is next.\nMonthly Year one, quarterly Years two and three.\nBreak it into operating, investing, and financing cash.\nCrucially, track runway.\nThat is months of cash left.\nWithout this, you hit the rocks.\n\n[PAUSE]\n\nThe Balance Sheet covers Year one to three.\nAssets, liabilities, and equity.\nThis is your weight in the water.\n\n[PAUSE]\n\nFind your Break-even month.\nWhere total revenue equals total costs.\nYou stop bleeding money here.\n\n[PAUSE]\n\nFinally, Unit Economics.\nPer ride.\nLook at Lifetime Value, or LTV.\nCAC again.\nPayback period.\nAnd contribution margin.\nRevenue minus direct costs.\nIf this number is negative, you are paying to lose.\n\n[PAUSE]\n\nDoes your chart show a port?\nOr just open sea?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.198293311,
+    "prompt_tokens": 1109,
+    "prompt_time": 0.125421567,
+    "completion_tokens": 425,
+    "completion_time": 0.736600599,
+    "total_tokens": 1534,
+    "total_time": 0.862022166
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nEver feel like you are gambling with your life every time you tap a screen?\nStop.\nThis is how the system actually protects you.\n[PAUSE]\nThink of the ride as a sealed, armored vault moving through the city.\n[EMPHASIS]\nFirst, the price is etched on the glass before you even board.\nNo surge surprises.\nNo hidden fees.\nJust an upfront fare and an accurate ETA.\n[PAUSE]\nSecond, who drives the vault?\nNot just anyone.\nVerified drivers only.\nThey pass a background check.\nThey validate their license.\nTheir vehicle gets inspected.\nAnd their photo ID sits right in the app.\n[PAUSE]\nThird, the safety net.\nIf the glass cracks, insurance kicks in.\nIf things get ugly, you hit SOS.\nLive location shares instantly with contacts and police.\n[PAUSE]\nFourth, accountability.\nIt is a two-way street.\nRate the driver.\nGet rated back.\nDrop below 4.0 points?\nYou are deactivated.\nSafety incidents mean a refund for you.\n[PAUSE]\nFinally, transparency.\nYou get a receipt with the exact route map.\nNeed help?\n24/7 chat support.\nDisputes resolved in thirty minutes.\n[PAUSE]\nSafe.\nAffordable.\nTransparent.\nThe vault stays locked.\n[EMPHASIS]\nDo you trust the glass?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050623441,
+    "prompt_tokens": 1048,
+    "prompt_time": 0.074748578,
+    "completion_tokens": 321,
+    "completion_time": 0.639436705,
+    "total_tokens": 1369,
+    "total_time": 0.714185283
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "transcript": "[HOOK] Ever wonder how a startup can turn trash into treasure, or a bike into a bank?  \n[PAUSE]  \n[REFRAME] Think of a giant kitchen where every pot, pan, and leftover is a new recipe. The chef? You.  \n[PAUSE]  \n\nFirst beat: Circular. In this kitchen, waste is the secret ingredient. An e‑waste recycling startup in Nepal chops discarded gadgets into gold. The core logic? Waste becomes another resource.  \n[PAUSE]  \n\nSecond beat: Sharing economy. Here, the chef doesn’t keep every utensil. Instead, a ride‑share or a tool library lets people borrow what they need, proving that access beats ownership.  \n[PAUSE]  \n\nThird beat: Platform or ecosystem. Picture a pantry that lets other chefs bring their own ingredients. Khalti, a payments platform in Nepal, opens the door for developers to create and trade value.  \n[PAUSE]  \n\nFourth beat: Freemium. The kitchen offers a free basic menu, but charges for premium sauces. SaaS for Nepali SMEs follows the same play: free core service, paid extras.  \n[PAUSE]  \n\nFifth beat: Social enterprise. Imagine a kitchen that feeds the community while keeping the lights on. Possible Health in rural Nepal runs telemedicine with a social mission first, profit sustaining the mission.  \n[PAUSE]  \n\n[CLOSE] So whether you’re chopping waste, sharing tools, building a pantry, offering free dishes, or cooking with care, remember: every model turns the kitchen into a thriving, sustainable feast.",
+  "model": "openai/gpt-oss-20b",
+  "usage": {
+    "queue_time": 0.367644135,
+    "prompt_tokens": 1022,
+    "prompt_time": 0.053821242,
+    "completion_tokens": 388,
+    "completion_time": 0.396198066,
+    "total_tokens": 1410,
+    "total_time": 0.450019308,
+    "completion_tokens_details": {
+      "reasoning_tokens": 53
+    }
+  }
+}

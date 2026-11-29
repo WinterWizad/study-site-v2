@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK] Stop guessing. Start managing.\n\n[PAUSE]\n\nThink of your startup as a ship. Risk management is the captain’s radar. It spots storms before they hit the hull.\n\n[PAUSE]\n\nThe definition is simple. You identify threats. You judge their likelihood and impact. Then you take proportionate action. All before losses occur.\n\n[PAUSE]\n\nYour ship faces six specific threats. Market risks. Technical risks. Financial risks. Legal risks. Operational risks. And team risks. Know them all.\n\n[PAUSE]\n\nHow do you handle them? Four moves. Prevention. Stop it from starting. Reduction. Make it smaller. Transfer. Insure it. Or acceptance. Live with it.\n\n[PAUSE]\n\n[EMPHASIS] Every move needs a plan. Assign owners. Set deadlines. Allocate budgets. Build contingency plans. No vague promises. Just concrete steps.\n\n[PAUSE]\n\nBut the job is never done. You monitor warning signs. You learn after every incident. The aim is clear. Prevent avoidable surprises.\n\n[PAUSE]\n\nBe the captain, not the passenger.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.051940659,
+    "prompt_tokens": 1016,
+    "prompt_time": 0.069737051,
+    "completion_tokens": 239,
+    "completion_time": 0.454141469,
+    "total_tokens": 1255,
+    "total_time": 0.52387852
+  }
+}

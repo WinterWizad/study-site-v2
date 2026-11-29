@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nImagine mapping a billion-dollar ride-share app on a single sheet of paper.\nNo spreadsheets. Just one page.\nThat is the Business Model Canvas.\n\n[PAUSE]\n\nThink of it as an architectural blueprint.\nBefore you build the house, you sketch the rooms.\nEach room solves a specific problem.\nIf one wall is missing, the roof collapses.\nThere are nine blocks.\nYou need all of them.\n\n[PAUSE]\n\nFirst, Customer Segments.\nWho are you serving?\nRiders, drivers, advertisers.\nSecond, Value Propositions.\nWhat problems do you solve?\nSafe, affordable rides for riders.\nFlexible income for drivers.\nThird, Channels.\nHow do you reach them?\nApps, web, referrals.\nFourth, Customer Relationships.\nAutomated apps, twenty-four-seven support, loyalty programs.\nFifth, Revenue Streams.\nHow does money flow in?\nCommission per ride.\nSurge pricing.\nSubscriptions.\nAds.\n\n[PAUSE]\n\nSixth, Key Resources.\nYour assets.\nThe platform.\nThe driver network.\nBrand.\nData.\nSeventh, Key Activities.\nWhat must you do daily?\nDevelopment.\nOnboarding.\nSafety.\nMarketing.\nEighth, Key Partnerships.\nWho helps you?\nTelecoms.\nPayment processors.\nInsurance companies.\nNinth, Cost Structure.\nWhat drains your wallet?\nDevelopment costs.\nMarketing spend.\nIncentives.\nOperations.\n\n[PAUSE]\n\nThe Business Model Canvas is a one-page framework describing how a venture creates, delivers, and captures value through nine blocks.\n\n[PAUSE]\n\nYour blueprint is only as strong as your weakest wall.\nWhich room is missing?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.056490677,
+    "prompt_tokens": 1114,
+    "prompt_time": 0.087792952,
+    "completion_tokens": 384,
+    "completion_time": 0.770558254,
+    "total_tokens": 1498,
+    "total_time": 0.858351206
+  }
+}

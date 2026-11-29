@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nSix hours of study.\nTwenty-nine marks on the line.\nIs it worth the grind?\nYes, but only if you pick the right battles.\n\n[PAUSE]\nThink of this unit as a high-stakes poker table.\nYou have limited chips.\nYou must bet on the hands that pay out.\nThe odds are high, but the rules are strict.\n\n[PAUSE]\nFirst, look at the small wins.\nQuestions A9 and A10 are two-markers.\nOne asks for A9 leadership style.\nThe other covers A10 CSR.\nQuick points.\nEasy chips.\nDo not skip these.\n\n[PAUSE]\nNext, the mid-range bet.\nB17 is a five-marker.\nIt tests conflict resolution.\nThis is a standard framework.\nKnow the steps.\nKeep the table calm.\n\n[PAUSE]\nNow, the big play.\nC19 is a ten-marker.\nIt demands leadership styles.\nThis is the main event.\nMaster the styles.\nWin the pot.\n\n[PAUSE]\nBut wait.\nThere are split questions.\nC20a asks how to motivate employees.\nC21a asks for ethical marketing.\nFive marks each.\nThese need Nepal context.\nGeneric answers lose.\nLocal examples win.\n\n[PAUSE]\nHere is the trap.\nCSR is not charity.\nIt is not a gift.\nIt is social impact.\n[PAUSE]\nThe Tata Group case proves it.\nAnalyse the impact.\nDo not just list donations.\nShow the change.\n\n[PAUSE]\nPrerequisite?\nUnit 5.\nTeams and culture.\nIf you missed that, you are lost.\nReview it first.\n\n[PAUSE]\nSo, what is the strategy?\nHigh yield.\nHigh risk.\nOnly if you select the optional questions.\nThe marks are there.\nBut they are not guaranteed.\nChoose wisely.\n\n[PAUSE]\nSix hours in.\nTwenty-nine marks out.\nAre you betting on the hand?",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.050596806,
+    "prompt_tokens": 1270,
+    "prompt_time": 0.088430414,
+    "completion_tokens": 456,
+    "completion_time": 0.869795842,
+    "total_tokens": 1726,
+    "total_time": 0.958226256
+  }
+}

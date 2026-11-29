@@ -1,0 +1,13 @@
+{
+  "transcript": "[HOOK]\nStop scrolling.\nYou’ve seen the ads.\nNow let’s decode the machine.\n\n[PAUSE]\n\nDigital marketing is a net.\nYou cast it wide.\nYou catch specific fish.\nIt promotes products through digital channels.\nSearch engines.\nSocial media.\nEmail.\nContent.\nMobile apps.\nOnline advertising.\nThat is your toolkit.\n\n[PAUSE]\n\nKnow your acronyms.\nSEO is search engine optimisation.\nYou improve organic results.\nNo money spent.\nJust better visibility.\nSEM is search engine marketing.\nHere, you pay for visibility.\nAds buy the top spot.\nROI means return on investment.\nDid the fish pay you back?\nFB is simply Facebook.\nKeep that one easy.\n\n[PAUSE]\n\nThis is not a spray-and-pray strategy.\nIt targets a defined audience.\nIt engages users directly.\nIt drives measurable actions.\nLeads.\nPurchases.\nApp installs.\nYou want proof, not guesses.\n\n[PAUSE]\n\nAnalytics track channel performance.\nThey guide your budget decisions.\nPut money where the results are.\nBut listen closely.\nNot every conversion can be attributed with certainty.\nSometimes the fish forgets who caught it.\n\n[PAUSE]\n\nSo what is it really?\nIt is a data-driven hunt.\nYou measure the catch.\nYou adjust the bait.\nYou keep the ROI green.\nNow go check your inbox.",
+  "model": "qwen/qwen3.8-27b",
+  "usage": {
+    "queue_time": 0.070002317,
+    "prompt_tokens": 1040,
+    "prompt_time": 0.088024622,
+    "completion_tokens": 320,
+    "completion_time": 0.662116697,
+    "total_tokens": 1360,
+    "total_time": 0.750141319
+  }
+}
