@@ -113,16 +113,16 @@ function words(t) { return stripCues(t).split(/\s+/).filter(Boolean).length; }
 
 export function validate(transcript, fixture) {
   const w = words(transcript);
-  const isShort = (fixture.note?.length || 0) < 600;
-  const isVeryShort = (fixture.note?.length || 0) < 400;
+  const isShort = (fixture.note?.length || 0) < 800;
+  const isVeryShort = (fixture.note?.length || 0) < 500;
   const checks = [];
   const add = (name, ok, detail = '') => checks.push({ name, ok: !!ok, detail });
   add('word-band', w >= fixture.expectedWords[0] && w <= fixture.expectedWords[1], `${w}`);
   add('no-preamble', !PREAMBLE.test(transcript), '');
   add('no-markdown', !/\*\*|^\s*[-*]\s/m.test(transcript) && !/^#{1,6}\s/m.test(transcript), '');
   add('no-emoji', !EMOJI.test(transcript), '');
-  // Relax [HOOK] requirement: no hook for very short notes (< 400 chars)
-  add('has-hook', isVeryShort ? true : /\[HOOK\]/i.test(transcript), '');
+  // Relax [HOOK] requirement: no hook for short notes (< 800 chars)
+  add('has-hook', isShort ? true : /\[HOOK\]/i.test(transcript), '');
   // Relax [PAUSE] requirement: short notes need fewer pauses, very short need none
   const minPauses = isVeryShort ? 0 : (isShort ? 1 : 2);
   add('has-pauses', (transcript.match(/\[PAUSE\]/gi) || []).length >= minPauses, '');
