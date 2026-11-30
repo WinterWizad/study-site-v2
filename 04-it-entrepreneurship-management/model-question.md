@@ -113,9 +113,9 @@ Candidates are required to give their answers in their own words as far as pract
 | C21 | ethical marketing **+** business plan elements (split answer) | 6 **+** 3 |
 | D22 | Pathao-style ride-sharing case | 2 / 3 / 4 |
 
-### Marks by unit if every question is attempted
+### Maximum mapped exposure by unit
 
-| Unit | Topic | Hours | Questions | Marks |
+| Unit | Topic | Hours | Questions | Maximum mapped exposure |
 |---|---|---|---|---|
 | 1 | Foundations of Entrepreneurship | 6 | A1, A2, B11 | 9 |
 | 2 | Idea Generation and Market Research | 10 | A3, A4, B12, B13, B14, D22a-b | **29** |
@@ -125,9 +125,9 @@ Candidates are required to give their answers in their own words as far as pract
 | 6 | Leadership and CSR | 6 | A9, A10, B17, C19, C20a, C21a | **29** |
 | | | 48 | | **115 attempted → 100 counted** |
 
-**Read the Unit 2 row.** Idea generation and market research carries the case plus four other questions — it is the single most examined unit in the paper, and it is also the unit students treat as "common sense". The case (D22) is answered almost entirely from Units 2 and 4: idea → market → trust → law.
+**Read the Unit 2 row carefully.** Idea generation and market research has the largest mapped ceiling and owns the first two case sub-parts. The ceiling is not guaranteed marks because Group B and Group C contain optional questions.
 
-**Unit 3 and Unit 4 are the cheap marks.** 12 marks each, 10 and 6 lecture hours, and every question in them is a list or a definition (BMC, business plan elements, IPR, taxation). They are also the units where a Nepali student has an unfair advantage, because the answers are about Nepal's actual law and tax regime.
+**Units 3 and 4 are recall-heavy.** BMC, business-plan elements, IPR, and tax frameworks reward precise preparation. Legal and tax answers still need current verification; the syllabus alone does not freeze a rate or filing date.
 
 ## Group D shape
 
@@ -137,7 +137,7 @@ The skeleton for this case:
 
 1. **Restate the venture in one line** — "a ride-sharing platform in Kathmandu, competing with Pathao and inDrive".
 2. **Answer a-d under their own headings**, in the paper's order.
-3. **Name course concepts explicitly** — idea generation technique (brainstorming, SCAMPER, trend analysis), market analysis (TAM/SAM/SOM, competitor analysis, consumer behaviour), trust (escrow, verified drivers, insurance, rating, fare transparency), policy (company registration, labour law, transport regulation, data privacy, taxation).
+3. **Name course concepts explicitly** — idea generation technique (brainstorming, SCAMPER, trend analysis), market analysis (TAM/SAM/SOM, competitor analysis, consumer behaviour), trust (verified drivers, insurance, ratings, fare transparency, support), policy (company registration, labour law, transport regulation, data privacy, taxation).
 4. **Close with a judgement**, not a summary: what would make this venture fail in Nepal, and what the promoting manager does about it first.
 
 ## How to use this file — the acceptance test

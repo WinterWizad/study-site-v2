@@ -105,7 +105,13 @@ const STUDY_DATA = {
     ],
     whyMatters: 'Every other answer in the paper borrows its vocabulary. You cannot answer the 20-mark case ("how does Amazon use BI?") without being able to say what BI *is*. Get the definitions exact here and you get free marks in Groups A and D simultaneously.',
 
-    sections: [
+    sections: [      {
+        id: 'learn-in-motion',
+        title: 'Learn in Motion',
+        type: 'concept',
+        content: 'This section will contain animated explanations and motion graphics for Unit 1 concepts. Content coming soon.'
+      },
+
       {
         id: 'definition',
         title: 'The Definition — Write This Version',
@@ -445,3 +451,5 @@ const STUDY_DATA = {
 if (typeof module !== 'undefined' && module.exports) {
   module.exports = STUDY_DATA;
 }
+
+

@@ -106,7 +106,7 @@ Fundamentals of entrepreneurship: idea generation, market research, business mod
 | 5 | Financial Management and Marketing | 10 | 24 | 🔴 high — funding, digital marketing, CRM |
 | 6 | Leadership and CSR | 6 | **29** | 🔴 **highest** — leadership, motivation, ethics, CSR |
 
-**Two units carry 58/100 marks (Units 2 and 6).** They are also the most "conceptual" — students often treat them as common sense and lose marks. The cheap marks are in Units 3 and 4 (definitions, lists, Nepal law).
+**Units 2 and 6 each have a 29-mark maximum mapped exposure.** Together, that is 58 marks of mapped exposure from 16 of 48 lecture hours, so they deserve high priority. It is **not** a guarantee of 58 marks: Group B and Group C contain optional questions, and only the questions selected by the candidate count.
 
 **Paper structure reminder (100 marks):**
 - Group A: 10 × 2 = 20 (all compulsory)
@@ -114,4 +114,4 @@ Fundamentals of entrepreneurship: idea generation, market research, business mod
 - Group C: any 3 of 4 × 10 = 30
 - Group D: 1 × 20 = 20 (four sub-parts, 5 marks each)
 
-**Writing speed:** 2-marker ≈ 55 words, 5-marker ≈ 200 words, 10-marker ≈ 400 words, case ≈ 750 words total.
+**Writing speed:** 2-marker = 45–60 words · 5-marker = 180–250 · 10-marker = 330–420 · case = 600–800 words total. Count from the saved answer file.
