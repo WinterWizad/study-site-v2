@@ -1,4 +1,4 @@
-// Audited IT Entrepreneurship question manifest.
+﻿// Audited IT Entrepreneurship question manifest.
 //
 // The official TU/FOM model question 2026 is the authoritative source for this paper.
 // Unlike BI (which has both board and model papers with overlapping codes), this subject
@@ -102,7 +102,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'What is intellectual property right (IPR)?',
     displayQuestion: 'What is intellectual property right (IPR)?',
     sourceKind: 'question-heading',
-    sourceHeading: 'A6 · "What is intellectual property right (IPR)?" [2] 🎯 2-mark',
+    sourceHeading: 'A6 — "What is intellectual property right (IPR)?" [2]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -114,7 +114,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'List any two funding sources for startups.',
     displayQuestion: 'List any two funding sources for startups.',
     sourceKind: 'question-heading',
-    sourceHeading: 'A7 · "List any two funding sources for startups." [2] 🎯 2-mark',
+    sourceHeading: 'A7 — "List any two funding sources for startups." [2]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -126,7 +126,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'What is digital marketing?',
     displayQuestion: 'What is digital marketing?',
     sourceKind: 'question-heading',
-    sourceHeading: 'A8 · "What is digital marketing?" [2] 🎯 2-mark',
+    sourceHeading: 'A8 — "What is digital marketing?" [2]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -214,7 +214,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'Explain taxation basics for IT startups in Nepal.',
     displayQuestion: 'Explain taxation basics for IT startups in Nepal.',
     sourceKind: 'question-heading',
-    sourceHeading: 'B15 · "Explain taxation basics for IT startups in Nepal." [5] 🎯 5-mark',
+    sourceHeading: 'B15 — "Explain taxation basics for IT startups in Nepal." [5]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -226,7 +226,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'What is the role of CRM in startups?',
     displayQuestion: 'What is the role of CRM in startups?',
     sourceKind: 'question-heading',
-    sourceHeading: 'B16 · "What is the role of CRM in startups?" [5] 🎯 5-mark',
+    sourceHeading: 'B16 — "What is the role of CRM in startups?" [5]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -254,7 +254,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'What are the different sources of funding for startups? Explain any three.',
     displayQuestion: 'What are the different sources of funding for startups? Explain any three.',
     sourceKind: 'question-heading',
-    sourceHeading: 'C18 · "What are the different sources of funding for startups? Explain any three." [10] 🎯 10-mark',
+    sourceHeading: 'C18 — "What are the different sources of funding for startups? Explain any three." [10]',
     sourceHeadingOccurrence: 1
   },
   {
@@ -291,7 +291,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'How do you motivate employees in startups? Explain the digital marketing and sales techniques.',
     displayQuestion: 'Explain the digital marketing and sales techniques.',
     sourceKind: 'question-heading',
-    sourceHeading: 'C20b (half) · "Explain the digital marketing and sales techniques." [5] 🎯 5-mark',
+    sourceHeading: 'C20b — "Explain the digital marketing and sales techniques." [5]',
     sourceHeadingOccurrence: 1,
     note: 'Split from C20 — digital marketing & sales half (Unit 5). C20 is two questions welded into one sentence; answer as two headed halves.'
   },
@@ -334,7 +334,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'Analyze the following case carefully and answer the questions that follow: Suppose you are appointed as a promoting manager of a new ride-sharing app idea like Pathao in Nepal. Now express your idea to answer the following questions. a. Explain the steps you will follow for idea generation.',
     displayQuestion: 'Explain the steps you will follow for idea generation.',
     sourceKind: 'question-heading',
-    sourceHeading: 'D22(a) · "Explain the steps you will follow for idea generation." [5] 🎯 5-mark',
+    sourceHeading: 'D22a · "Explain the steps you will follow for idea generation." [5] 🎯 5-mark',
     sourceHeadingOccurrence: 1
   },
   {
@@ -346,7 +346,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'Analyze the following case carefully and answer the questions that follow: Suppose you are appointed as a promoting manager of a new ride-sharing app idea like Pathao in Nepal. Now express your idea to answer the following questions. b. How do you analyze the market?',
     displayQuestion: 'How do you analyze the market?',
     sourceKind: 'question-heading',
-    sourceHeading: 'D22(b) · "How do you analyze the market?" [5] 🎯 5-mark',
+    sourceHeading: 'D22b · "How do you analyze the market?" [5] 🎯 5-mark',
     sourceHeadingOccurrence: 1
   },
   {
@@ -370,7 +370,7 @@ export const ENTREPRENEURSHIP_QUESTION_MANIFEST = [
     officialQuestion: 'Analyze the following case carefully and answer the questions that follow: Suppose you are appointed as a promoting manager of a new ride-sharing app idea like Pathao in Nepal. Now express your idea to answer the following questions. d. What might be the complexities due to policy and law of our country?',
     displayQuestion: 'What might be the complexities due to policy and law of our country?',
     sourceKind: 'question-heading',
-    sourceHeading: 'D22(d) · "What might be the complexities due to policy and law of our country?" [5] 🎯 5-mark',
+    sourceHeading: 'D22(d) — "What might be the complexities due to policy and law of our country?" [5]',
     sourceHeadingOccurrence: 1
   }
 ];

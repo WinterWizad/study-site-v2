@@ -1717,7 +1717,7 @@ function carouselGoToSlide(card, slideIndex, { speak = false } = {}) {
   // Update slide transform
   const track = card.element?.querySelector('.reel-carousel__track');
   if (track) {
-    track.style.transform = `translateX(-${slideIndex * 100}%)`;
+    track.style.setProperty('--carousel-shift', `-${slideIndex * 100}%`);
     const slides = track.querySelectorAll('.reel-carousel__slide');
     slides.forEach((slide, i) => {
       const isActive = i === slideIndex;
@@ -3036,7 +3036,7 @@ function onSwipeMove(event) {
       offset = -swipe.carouselCurrentSlide * slideWidth + dx * CAROUSEL_RUBBER_BAND;
     }
     
-    track.style.transform = `translateX(${offset}px)`;
+    track.style.setProperty('--carousel-shift', `${offset.toFixed(2)}px`);
     if (event.cancelable) event.preventDefault();
     return;
   }
@@ -3161,13 +3161,10 @@ function onSwipeEnd(event) {
     
     if (atEdge || target === swipe.carouselCurrentSlide || (!farEnough && !fastEnough)) {
       // Snap back to current slide
-      track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
-      track.style.transform = `translateX(-${swipe.carouselCurrentSlide * slideWidth}px)`;
+      track.style.setProperty('--carousel-shift', `-${swipe.carouselCurrentSlide * 100}%`);
       return;
     }
     // Commit to target slide
-    track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
-    track.style.transform = `translateX(-${target * slideWidth}px)`;
     carouselGoToSlide(cards[currentIndex], target, { speak: hasUserGesture });
     return;
   }
@@ -3207,9 +3204,7 @@ function onSwipeCancel(event) {
     const track = swipe.carouselTrack;
     if (track) {
       track.classList.remove('is-dragging');
-      track.style.transition = 'transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94)';
-      const slideWidth = track.getBoundingClientRect().width;
-      track.style.transform = `translateX(-${swipe.carouselCurrentSlide * slideWidth}px)`;
+      track.style.setProperty('--carousel-shift', `-${swipe.carouselCurrentSlide * 100}%`);
     }
   }
 }

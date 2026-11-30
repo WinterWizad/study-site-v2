@@ -1142,16 +1142,12 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 
 .reel-carousel__track {
   flex: 1;
+  /* This clip stays put and gives slides a definite height. Moving the track
+     itself would move the clip and blank every slide after the first. */
   overflow: hidden;
   position: relative;
   display: flex;
   width: 100%;
-  will-change: transform;
-  transition: transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
-}
-
-.reel-carousel__track.is-dragging {
-  transition: none;
 }
 
 .reel-carousel__slide {
@@ -1161,6 +1157,13 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
   overflow-y: auto;
   overflow-x: hidden;
   padding-bottom: 8px; /* Space for carousel nav */
+  /* Move slides inside the fixed clip, not the track. */
+  transform: translateX(var(--carousel-shift, 0px));
+  transition: transform 220ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reel-carousel__track.is-dragging .reel-carousel__slide {
+  transition: none;
 }
 
 /* Carousel navigation — dots with larger touch targets.

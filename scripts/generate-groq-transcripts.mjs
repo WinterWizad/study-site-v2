@@ -26,6 +26,28 @@ async function main() {
   const allEntries = [];
   const payloads = new Map();
   
+  // Load persisted Groq transcripts and apply to manifest (redundant safety if build missed any)
+  const groqTranscriptsPath = path.join(ROOT, 'reels', 'groq-transcripts.json');
+  let persistedGroq = {};
+  if (fs.existsSync(groqTranscriptsPath)) {
+    persistedGroq = JSON.parse(fs.readFileSync(groqTranscriptsPath, 'utf8'));
+    let applied = 0;
+    for (const [segId, segment] of Object.entries(manifest.aiTranscript.segments)) {
+      if (segment.id?.startsWith('aiseg-') && segment.text && persistedGroq[segId]) {
+        const gt = persistedGroq[segId];
+        segment.originalText = segment.text;
+        segment.groqTranscriptRaw = gt.transcript;
+        segment.text = cleanForTTS(gt.transcript);
+        segment.chars = segment.text.length;
+        segment.groqModel = gt.model;
+        segment.groqCached = gt.cached;
+        segment.groqGeneratedAt = gt.generatedAt;
+        applied++;
+      }
+    }
+    if (applied > 0) console.log(`  ↳ Applied ${applied} persisted Groq transcripts to manifest`);
+  }
+  
   for (const subject of contentIndex.subjects) {
     const payloadPath = path.join(DIST_DIR, subject.payloadUrl);
     if (!fs.existsSync(payloadPath)) continue;
@@ -78,8 +100,20 @@ async function main() {
       continue;
     }
     
-    const results = await generateReels([{ note: entryData.note, entryId: entryData.entry.id }]);
-    const result = results[0];
+    // Per-entry timeout: if Groq hangs on an entry, skip it rather than stalling forever
+    let result;
+    try {
+      const results = await withEntryTimeout(
+        generateReels([{ note: entryData.note, entryId: entryData.entry.id }]),
+        45000,
+        `entry ${entryData.entry.id}`
+      );
+      result = results[0];
+    } catch (err) {
+      console.log(`  ⏱ ${entryData.entry.id}: entry timed out, skipping`);
+      failed++;
+      continue;
+    }
 
     if (result.skipped) {
       console.log(`  ⊘ ${result.entryId}: ${result.reason}`);
@@ -101,8 +135,11 @@ async function main() {
       }
     }
 
-    // Save progress every 10 entries
-    if ((i + 1) % 10 === 0 || i === entriesToProcess.length - 1) {
+    // Save progress every 5 entries (manifest/payloads), persisted file every entry
+    const shouldSaveFull = (i + 1) % 5 === 0 || i === entriesToProcess.length - 1;
+    const shouldSavePersisted = true; // every entry for durability
+    
+    if (shouldSaveFull) {
       // Update subject payloads
       const modifiedSubjects = new Set(entriesToProcess.slice(0, i + 1).map(e => e.subjectId));
       for (const subjectId of modifiedSubjects) {
@@ -129,15 +166,39 @@ async function main() {
       );
       manifest.aiTranscript = mergedAiTranscript;
       fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2));
+      
       console.log(`  💾 Progress saved at ${i + 1}/${entriesToProcess.length}`);
     }
+    
+    if (shouldSavePersisted) {
+      // Also save to committed source file (survives rebuilds) - every entry
+      const groqTranscripts = {};
+      for (const [segId, seg] of Object.entries(manifest.aiTranscript.segments)) {
+        if (seg.groqGeneratedAt) {
+          groqTranscripts[segId] = {
+            transcript: seg.groqTranscriptRaw || seg.text,
+            model: seg.groqModel,
+            cached: seg.groqCached,
+            generatedAt: seg.groqGeneratedAt
+          };
+        }
+      }
+      fs.writeFileSync(groqTranscriptsPath, JSON.stringify(groqTranscripts, null, 2));
+    }
 
-    // Polite pacing
-    await new Promise(res => setTimeout(res, 500));
+    // Minimal pacing (Groq cached responses are instant)
+    await new Promise(res => setTimeout(res, 50));
   }
 
   console.log(`\nSummary: ${updated} updated, ${skipped} skipped, ${failed} failed.`);
   console.log('\n✅ Done.');
+}
+
+function withEntryTimeout(promise, ms, msg) {
+  const timeout = new Promise((_, reject) =>
+    setTimeout(() => reject(new Error(`timeout: ${msg}`)), ms)
+  );
+  return Promise.race([promise, timeout]);
 }
 
 function mergeAiTranscripts(manifests) {

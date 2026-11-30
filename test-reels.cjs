@@ -934,6 +934,20 @@ function startServer() {
       slideBefore !== undefined && slideAfter !== undefined && Number(slideAfter) === Number(slideBefore) + 1,
       JSON.stringify({ slideBefore, slideAfter }));
 
+    // Regression: the track's own overflow clip used to translate away with it,
+    // leaving every slide after the first blank even though its DOM had text.
+    const paintedSlide = await page.evaluate(() => {
+      const active = document.querySelector('.reel-card[aria-hidden="false"]');
+      const expected = active?.querySelector('.reel-carousel__dot--active')?.dataset.slide;
+      const hit = document.elementsFromPoint(Math.round(innerWidth / 2), Math.round(innerHeight / 2))
+        .find(el => el.closest('.reel-carousel__slide'))
+        ?.closest('.reel-carousel__slide')?.dataset.slideIndex ?? null;
+      return { expected, hit };
+    });
+    check('The selected carousel slide is the one painted at the card center',
+      paintedSlide.expected !== undefined && paintedSlide.hit === paintedSlide.expected,
+      JSON.stringify(paintedSlide));
+
     // Regression: selecting AI narration used to spin forever.
     // The endpoint answered 503, the AI fallback was unreachable dead code
     // (isCurrentNarrationSession only recognised cloud sessions), and the
