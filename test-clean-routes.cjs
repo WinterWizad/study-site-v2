@@ -150,7 +150,7 @@ async function startServer(options) {
 
     check(`${route.subject}/${route.route} canonical page exists`, fs.existsSync(canonicalPath));
     check(`${route.subject}/${route.route} route alias exists`, aliasExists);
-    check(`${route.subject}/${route.route} alias contains the generated page`, aliasBody.includes('class="markdown-body"'));
+    check(`${route.subject}/${route.route} alias contains the generated page`, aliasBody.includes('markdown-body'));
     check(`${route.subject}/${route.route} alias uses root-relative links`, !containsUnresolvedUrl);
   }
 
@@ -233,14 +233,14 @@ async function startServer(options) {
 
   activeRoute = 'serve:bi/unit-1-query-and-fragment';
   try {
-    await page.goto(`${serveServer.baseUrl}/bi/unit-1?source=route-test#coverage-map`, {
+    await page.goto(`${serveServer.baseUrl}/bi/unit-1?source=route-test#part-a-very-short-answer-questions`, {
       waitUntil: 'commit',
       timeout: 15000
     });
     await page.waitForURL(url => (
       url.pathname === '/bi/unit-1' &&
       url.searchParams.get('source') === 'route-test' &&
-      url.hash === '#coverage-map'
+      url.hash === '#part-a-very-short-answer-questions'
     ), { waitUntil: 'commit', timeout: 10000 });
     await page.waitForLoadState('domcontentloaded', { timeout: 10000 });
     await page.evaluate(async () => {
@@ -253,9 +253,11 @@ async function startServer(options) {
       const stylesheet = document.querySelector('link[rel="stylesheet"][href="/styles.css"]');
       const sidebarLink = document.querySelector('.unit-list a[href="/bi/unit-2.html"]');
       return {
-        hasLearnInMotion: content.includes('Learn in Motion'),
-        hasMotionDemo: Boolean(document.querySelector('.learn-motion-demo')),
-        hasMotionSvg: Boolean(document.querySelector('#ctpd-svg')),
+        isReadingPage: document.body.classList.contains('reading-page'),
+        hasPartA: content.includes('Part A: Very Short Answer Questions'),
+        hasQuestion: content.includes('Q1. Define Business Intelligence (BI).'),
+        hasBuffMarkers: ['Learn in Motion', 'Memory hook', 'Coverage Map'].some(marker => content.includes(marker)),
+        hasOutline: Boolean(document.querySelector('.unit-outline')),
         hasMojibake: mojibakeMarkers.some(marker => content.includes(marker)),
         hasRootStylesheet: Boolean(stylesheet),
         hasRootSidebarLink: Boolean(sidebarLink)
@@ -263,11 +265,27 @@ async function startServer(options) {
     });
 
     check('BI Unit 1 clean route preserves query and fragment', true);
-    check('BI Unit 1 clean route renders Learn in Motion', unitState.hasLearnInMotion);
-    check('BI Unit 1 clean route renders CTPD demo', unitState.hasMotionDemo && unitState.hasMotionSvg);
+    check('BI Unit 1 clean route renders the document version', unitState.isReadingPage && unitState.hasPartA && unitState.hasQuestion);
+    check('BI Unit 1 clean route has no buff markers', !unitState.hasBuffMarkers);
+    check('BI Unit 1 clean route renders the In this unit outline', unitState.hasOutline);
     check('BI Unit 1 clean route has no mojibake', !unitState.hasMojibake);
     check('BI Unit 1 clean route loads the shared stylesheet', unitState.hasRootStylesheet);
     check('BI Unit 1 clean route keeps sibling-unit links valid', unitState.hasRootSidebarLink);
+
+    const notesState = await page.evaluate(async () => {
+      const response = await fetch('/bi/unit-1-notes.html');
+      const html = await response.text();
+      return {
+        status: response.status,
+        hasLearnInMotion: html.includes('Learn in Motion'),
+        hasMotionDemo: html.includes('learn-motion-demo'),
+        linksBack: html.includes('Read the document version')
+      };
+    });
+
+    check('BI Unit 1 notes route is still published', notesState.status === 200);
+    check('BI Unit 1 notes route keeps the detailed teaching notes', notesState.hasLearnInMotion && notesState.hasMotionDemo);
+    check('BI Unit 1 notes route links back to the document version', notesState.linksBack);
   } catch (error) {
     check('BI Unit 1 clean route preserves query and fragment', false);
     browserErrors.push(`${activeRoute}: ${error.message}`);

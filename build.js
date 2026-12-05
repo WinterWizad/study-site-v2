@@ -66,12 +66,12 @@ const SUBJECTS = {
     passMarks: 30,
     color: '#2563eb',
     units: [
-      { num: 1, title: 'Introduction to Business Intelligence', file: 'unit-1-introduction-to-bi.md' },
-      { num: 2, title: 'Data Warehousing', file: 'unit-2-data-warehousing.md' },
-      { num: 3, title: 'Data Mining', file: 'unit-3-data-mining.md' },
-      { num: 4, title: 'Data Visualization', file: 'unit-4-data-visualization.md' },
-      { num: 5, title: 'BI Tools and Technologies', file: 'unit-5-bi-tools-and-technologies.md' },
-      { num: 6, title: 'BI Implementation', file: 'unit-6-bi-implementation.md' }
+      { num: 1, title: 'Introduction to Business Intelligence', file: 'unit-1-introduction-to-bi.md', hours: 5 },
+      { num: 2, title: 'Data Warehousing', file: 'unit-2-data-warehousing.md', hours: 8 },
+      { num: 3, title: 'Data Mining', file: 'unit-3-data-mining.md', hours: 8 },
+      { num: 4, title: 'Data Visualization', file: 'unit-4-data-visualization.md', hours: 7 },
+      { num: 5, title: 'BI Tools and Technologies', file: 'unit-5-bi-tools-and-technologies.md', hours: 12 },
+      { num: 6, title: 'BI Implementation', file: 'unit-6-bi-implementation.md', hours: 8 }
     ]
   },
   de: {
@@ -500,7 +500,73 @@ function renderMarkdown(md) {
   return marked.parse(md);
 }
 
-function generateUnitHtml(subject, unit, htmlContent) {
+function escapeHtml(text) {
+  const amp = String.fromCharCode(38);
+  return String(text)
+    .replace(/&/g, `${amp}amp;`)
+    .replace(/</g, `${amp}lt;`)
+    .replace(/>/g, `${amp}gt;`)
+    .replace(/"/g, `${amp}quot;`);
+}
+
+// The reading pages are plain documents converted from the study .docx files.
+// The outline is the "In this unit" map: every H2 of the document with the
+// number of questions under it.
+function buildOutlineFromHtml(html) {
+  const sections = [];
+  const tokenRe = /<h([23]) id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/g;
+  let match;
+  let current = null;
+
+  while ((match = tokenRe.exec(html))) {
+    const level = Number(match[1]);
+    const id = match[2];
+    const title = match[3]
+      .replace(/<a[^>]*class="heading-anchor"[^>]*>[\s\S]*?<\/a>/g, '')
+      .replace(/<[^>]+>/g, '')
+      .trim();
+    if (level === 2) {
+      current = { id, title, count: 0 };
+      sections.push(current);
+    } else if (current) {
+      current.count += 1;
+    }
+  }
+
+  return sections;
+}
+
+function renderUnitOutline(sections) {
+  if (!sections.length) return '';
+  const items = sections.map(section => `
+        <li>
+          <a href="#${section.id}">${escapeHtml(section.title)}</a>
+          ${section.count ? `<span class="unit-outline-count">${section.count} question${section.count === 1 ? '' : 's'}</span>` : ''}
+        </li>`).join('');
+
+  return `
+      <nav class="unit-outline" aria-label="In this unit">
+        <h2 class="unit-outline-title">In this unit</h2>
+        <ol class="unit-outline-list">${items}
+        </ol>
+      </nav>`;
+}
+
+function generateUnitHtml(subject, unit, htmlContent, options = {}) {
+  const reading = options.mode === 'reading';
+  const notesPage = options.mode === 'notes';
+  const bodyClass = reading ? ' reading-page' : (notesPage ? ' notes-page' : '');
+  const heading = options.heading || unit.title;
+
+  const subtitleParts = [];
+  if (options.hours) subtitleParts.push(`${options.hours} Lecture Hours`);
+  if (options.summary) subtitleParts.push(options.summary);
+
+  const outlineHtml = reading ? renderUnitOutline(options.outline || []) : '';
+  const relatedLink = options.relatedHref
+    ? `<p class="unit-related"><a href="${options.relatedHref}">${escapeHtml(options.relatedLabel || 'Related version')}</a></p>`
+    : '';
+
   const unitId = `${subject.id}-unit-${unit.num}`;
   const prevUnit = unit.num > 1 ? subject.units[unit.num - 2] : null;
   const nextUnit = unit.num < subject.units.length ? subject.units[unit.num] : null;
@@ -521,8 +587,8 @@ function generateUnitHtml(subject, unit, htmlContent) {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unit ${unit.num}: ${unit.title} | ${subject.name} | Worst Generation</title>
-  <meta name="description" content="${subject.code} - Unit ${unit.num}: ${unit.title} — Worst Generation">
+  <title>Unit ${unit.num}: ${heading} | ${subject.name} | Worst Generation</title>
+  <meta name="description" content="${subject.code} - Unit ${unit.num}: ${heading} — Worst Generation">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="apple-touch-icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="/site.webmanifest">
@@ -535,7 +601,7 @@ function generateUnitHtml(subject, unit, htmlContent) {
   <script src="https://cdn.jsdelivr.net/npm/@highlightjs/cdn-assets@11.9.0/highlight.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
 </head>
-<body class="unit-page" data-subject="${subject.id}">
+<body class="unit-page${bodyClass}" data-subject="${subject.id}">
   <header class="site-header">
     <div class="header-content">
       <a href="../index.html" class="site-title">Worst Generation</a>
@@ -577,11 +643,15 @@ function generateUnitHtml(subject, unit, htmlContent) {
             <span class="unit-badge">Unit ${unit.num} of ${subject.units.length}</span>
             <span class="subject-name">${subject.name}</span>
           </div>
-          <h1 class="unit-title">${unit.title}</h1>
+          <h1 class="unit-title">${escapeHtml(heading)}</h1>
+          ${subtitleParts.length ? `<p class="unit-subtitle">${subtitleParts.map(escapeHtml).join(' · ')}</p>` : ''}
+          ${relatedLink}
           ${(() => { const ex = getSubjectExam(subject.id); if (ex) { const days = daysUntil(ex.iso); return `<p class="exam-date">Exam: ${formatExamDate(ex.iso)} · <strong>${days}</strong> day${days !== 1 ? 's' : ''}</p>`; } return ''; })()}
         </header>
 
-        <div class="markdown-body">
+        ${outlineHtml}
+
+        <div class="markdown-body${reading ? ' doc-body' : ''}">
           ${htmlContent}
         </div>
       </article>
@@ -2193,8 +2263,51 @@ async function build() {
     // Process each unit
     for (const unit of subject.units) {
       const mdPath = path.join(SRC_DIR, subject.folder, unit.file);
-      if (!fs.existsSync(mdPath)) {
+      const docPath = path.join(SRC_DIR, 'docs', subjectId, `unit-${unit.num}.md`);
+      const hasDoc = fs.existsSync(docPath);
+
+      if (!hasDoc && !fs.existsSync(mdPath)) {
         console.warn(`⚠️  Missing: ${mdPath}`);
+        continue;
+      }
+
+      // Use a simple filename
+      const unitFilename = `unit-${unit.num}.html`;
+
+      // A unit with a converted .docx renders the document itself. The older
+      // teaching notes stay available on their own route.
+      if (hasDoc) {
+        const { content } = readMarkdownFile(docPath);
+        const htmlContent = renderMarkdown(content);
+        const outline = buildOutlineFromHtml(htmlContent);
+        const questionCount = outline.reduce((sum, section) => sum + section.count, 0);
+
+        const unitHtml = generateUnitHtml(subject, unit, htmlContent, {
+          mode: 'reading',
+          hours: unit.hours,
+          summary: questionCount ? 'Exam questions with answers' : 'Study notes',
+          outline,
+          relatedHref: `unit-${unit.num}-notes.html`,
+          relatedLabel: 'Detailed notes version'
+        });
+        fs.writeFileSync(path.join(subjectDistDir, unitFilename), unitHtml);
+        writeCleanRouteAlias(subjectDistDir, subjectId, unitFilename, unitHtml);
+        console.log(`  ✅ ${subjectId}/${unitFilename} (document version, ${outline.length} sections)`);
+
+        if (fs.existsSync(mdPath)) {
+          const { content: notesContent } = readMarkdownFile(mdPath);
+          const displayContent = subjectId === 'bi' && unit.num === 1 ? repairMojibake(notesContent) : notesContent;
+          const notesHtml = generateUnitHtml(subject, unit, renderMarkdown(displayContent), {
+            mode: 'notes',
+            heading: `${unit.title} — Detailed notes`,
+            relatedHref: unitFilename,
+            relatedLabel: 'Read the document version'
+          });
+          const notesFilename = `unit-${unit.num}-notes.html`;
+          fs.writeFileSync(path.join(subjectDistDir, notesFilename), notesHtml);
+          writeCleanRouteAlias(subjectDistDir, subjectId, notesFilename, notesHtml);
+          console.log(`  ✅ ${subjectId}/${notesFilename} (detailed notes)`);
+        }
         continue;
       }
 
@@ -2202,12 +2315,21 @@ async function build() {
       const displayContent = subjectId === 'bi' && unit.num === 1 ? repairMojibake(content) : content;
       const htmlContent = renderMarkdown(displayContent);
       const unitHtml = generateUnitHtml(subject, unit, htmlContent);
-      
-      // Use a simple filename
-      const unitFilename = `unit-${unit.num}.html`;
+
       fs.writeFileSync(path.join(subjectDistDir, unitFilename), unitHtml);
       writeCleanRouteAlias(subjectDistDir, subjectId, unitFilename, unitHtml);
-      console.log(`  ✅ ${subjectId}/unit-${unit.num}.html`);
+      console.log(`  ✅ ${subjectId}/${unitFilename}`);
+    }
+
+    // Diagrams and images pulled out of the converted documents
+    const docAssetsDir = path.join(SRC_DIR, 'docs', subjectId, 'assets');
+    if (fs.existsSync(docAssetsDir)) {
+      const destAssetsDir = path.join(subjectDistDir, 'assets');
+      fs.mkdirSync(destAssetsDir, { recursive: true });
+      for (const file of fs.readdirSync(docAssetsDir)) {
+        fs.copyFileSync(path.join(docAssetsDir, file), path.join(destAssetsDir, file));
+      }
+      console.log(`  ✅ ${subjectId}/assets/`);
     }
 
     // Render resource markdown files to HTML
@@ -2378,7 +2500,13 @@ async function build() {
     }
 
     for (const entry of payload.entries) {
-      const unitHtmlPath = path.join(DIST_DIR, subject.id, `unit-${entry.unit}.html`);
+      // Reels are extracted from the teaching notes. When a unit also has a
+      // converted document, the notes live on their own route — check the
+      // anchors against the page that actually renders that markdown.
+      const notesPagePath = path.join(DIST_DIR, subject.id, `unit-${entry.unit}-notes.html`);
+      const unitHtmlPath = fs.existsSync(notesPagePath)
+        ? notesPagePath
+        : path.join(DIST_DIR, subject.id, `unit-${entry.unit}.html`);
       const unitHtml = fs.readFileSync(unitHtmlPath, 'utf8');
       if (!unitHtml.includes(`id="${entry.sourceAnchor}"`)) {
         throw new Error(`Quick Reels source anchor is missing from the built unit page: ${entry.sourceUrl}`);

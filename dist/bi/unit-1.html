@@ -17,7 +17,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@highlightjs/cdn-assets@11.9.0/highlight.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
 </head>
-<body class="unit-page" data-subject="bi">
+<body class="unit-page reading-page" data-subject="bi">
   <header class="site-header">
     <div class="header-content">
       <a href="../index.html" class="site-title">Worst Generation</a>
@@ -101,376 +101,476 @@
             <span class="subject-name">Business Intelligence</span>
           </div>
           <h1 class="unit-title">Introduction to Business Intelligence</h1>
-          <p class="exam-date">Exam: Sun, Dec 6, 2026 · <strong>6</strong> days</p>
+          <p class="unit-subtitle">5 Lecture Hours · Exam questions with answers</p>
+          <p class="unit-related"><a href="unit-1-notes.html">Detailed notes version</a></p>
+          <p class="exam-date">Exam: Sun, Dec 6, 2026 · <strong>1</strong> day</p>
         </header>
 
-        <div class="markdown-body">
-          <h1 id="unit-1-introduction-to-business-intelligence"><a href="#unit-1-introduction-to-business-intelligence" class="heading-anchor">#</a>Unit 1 — Introduction to Business Intelligence</h1><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th></th>
-<th></th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Lecture hours</strong></td>
-<td>5</td>
-</tr>
-<tr>
-<td><strong>Marks in 2026 paper</strong></td>
-<td>6 (three 1-markers + one 3-marker)</td>
-</tr>
-<tr>
-<td><strong>Difficulty</strong></td>
-<td>★★☆☆☆ — easy to understand, easy to lose marks on wording</td>
-</tr>
-<tr>
-<td><strong>Exam yield</strong></td>
-<td>🟡 medium — always present, never large. Cheap marks.</td>
-</tr>
-<tr>
-<td><strong>Prerequisite</strong></td>
-<td>none. This is the vocabulary the rest of the paper assumes.</td>
-</tr>
-<tr>
-<td><strong>Syllabus</strong></td>
-<td>Definition and scope of BI · Importance of BI in decision-making · Overview of BI tools and technologies</td>
-</tr>
-</tbody></table></div><blockquote class="custom-blockquote"><p><strong>Read this first:</strong> This unit is the vocabulary for the whole paper. You can&#39;t answer the 20-mark case (&quot;how does Amazon use BI?&quot;) without defining BI exactly. Get definitions right here and you get free marks in Groups A and D simultaneously.</p>
-</blockquote><h2 id="learn-in-motion"><a href="#learn-in-motion" class="heading-anchor">#</a>Learn in Motion</h2><div class="learn-motion-demo" style="font-family: system-ui, sans-serif; margin: 1rem 0;">
-  <h3 style="margin-top: 0;">C-T-P-D: The BI Pipeline in Motion</h3>
-  
-  <svg id="ctpd-svg" width="640" height="180" viewBox="0 0 640 180" style="max-width: 100%; height: auto; display: block; margin: 0 auto 1rem auto;">
-    <rect id="box1" x="40" y="60" width="120" height="60" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
-    <rect id="box2" x="200" y="60" width="120" height="60" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
-    <rect id="box3" x="360" y="60" width="120" height="60" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
-    <rect id="box4" x="520" y="60" width="120" height="60" rx="8" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
-    
-<div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text"><text x="100" y="85" text-anchor="middle" font-weight="600" fill="#334155" font-family="system-ui, sans-serif" font-size="14">1 · COLLECT</text>
-<text x="100" y="105" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui, sans-serif">sources</text>
+        
+      <nav class="unit-outline" aria-label="In this unit">
+        <h2 class="unit-outline-title">In this unit</h2>
+        <ol class="unit-outline-list">
+        <li>
+          <a href="#part-a-very-short-answer-questions">Part A: Very Short Answer Questions</a>
+          <span class="unit-outline-count">12 questions</span>
+        </li>
+        <li>
+          <a href="#part-b-short-answer-questions">Part B: Short Answer Questions</a>
+          <span class="unit-outline-count">8 questions</span>
+        </li>
+        <li>
+          <a href="#part-c-medium-answer-questions">Part C: Medium Answer Questions</a>
+          <span class="unit-outline-count">4 questions</span>
+        </li>
+        <li>
+          <a href="#part-d-long-answer-questions">Part D: Long Answer Questions</a>
+          <span class="unit-outline-count">4 questions</span>
+        </li>
+        <li>
+          <a href="#unit-1-supplementary-questions-and-answers">Unit 1 – Supplementary Questions and Answers</a>
+          <span class="unit-outline-count">5 questions</span>
+        </li>
+        <li>
+          <a href="#unit-1-supplementary-question-coverage">Unit 1 – Supplementary question coverage</a>
+          
+        </li>
+        </ol>
+      </nav>
 
-<text x="260" y="85" text-anchor="middle" font-weight="600" fill="#334155" font-family="system-ui, sans-serif" font-size="14">2 · TRANSFORM</text>
-<text x="260" y="105" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui, sans-serif">ETL / clean</text>
-
-<text x="420" y="85" text-anchor="middle" font-weight="600" fill="#334155" font-family="system-ui, sans-serif" font-size="14">3 · PRESENT</text>
-<text x="420" y="105" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui, sans-serif">dashboards</text>
-
-<text x="580" y="85" text-anchor="middle" font-weight="600" fill="#334155" font-family="system-ui, sans-serif" font-size="14">4 · DECIDE</text>
-<text x="580" y="105" text-anchor="middle" font-size="12" fill="#64748b" font-family="system-ui, sans-serif">action</text>
-
-<line id="arrow1" x1="160" y1="90" x2="200" y2="90" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowhead)"/>
-<line id="arrow2" x1="320" y1="90" x2="360" y2="90" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowhead)"/>
-<line id="arrow3" x1="480" y1="90" x2="520" y2="90" stroke="#94a3b8" stroke-width="3" marker-end="url(#arrowhead)"/>
-
-<defs>
-  <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="0" refY="3.5" orient="auto">
-    <polygon points="0 0, 10 3.5, 0 7" fill="#94a3b8"/>
-  </marker>
-</defs></code></pre></div>  </svg>
-  
-  <div id="ctpd-caption" style="margin-top: 1rem; padding: 1rem; background: #f8fafc; border-left: 4px solid #2563eb; border-radius: 0 6px 6px 0; font-size: 0.95rem; color: #334155; min-height: 3em;">
-    Click a stage to see what happens at each step.
-  </div>
-  
-  <div style="margin-top: 0.75rem; display: flex; gap: 0.5rem; align-items: center;">
-    <button onclick="ctpdPlay('auto')" style="padding: 0.4rem 0.8rem; cursor: pointer;">▶ Auto Play</button>
-    <button onclick="ctpdPlay('loop')" style="padding: 0.4rem 0.8rem; cursor: pointer;">🔁 Loop</button>
-    <button onclick="ctpdReset()" style="padding: 0.4rem 0.8rem; cursor: pointer;">↺ Reset</button>
-  </div>
-</div>
-
-<script>
-(function(){
-  const boxes = ['box1','box2','box3','box4'];
-  const arrows = ['arrow1','arrow2','arrow3'];
-  const captions = [
-    'Collect: Data flows in from ERP, CRM, Excel, web APIs, and sensors — raw and multi-source.',
-    'Transform: ETL cleans, deduplicates, and loads data into a query-ready warehouse.',
-    'Present: Dashboards, reports, and alerts put information in front of managers.',
-    'Decide: The output is a decision — not just a chart. That is the point of BI.'
-  ];
-  let loopTimer = null;
-
-  function highlight(i){
-    boxes.forEach((b, idx) => {
-      const el = document.getElementById(b);
-      el.setAttribute('fill', idx === i ? '#dbeafe' : '#e2e8f0');
-      el.setAttribute('stroke', idx === i ? '#2563eb' : '#64748b');
-    });
-    arrows.forEach((a, idx) => {
-      document.getElementById(a).setAttribute('stroke', idx === i ? '#2563eb' : '#94a3b8');
-    });
-    const cap = document.getElementById('ctpd-caption');
-    if (i >= 0 && i < captions.length) cap.textContent = captions[i];
-  }
-
-  function autoPlay(){
-    clearTimeout(loopTimer);
-    let step = 0;
-    function next(){
-      if (step > 3){ ctpdReset(); return; }
-      highlight(step - 1);
-      loopTimer = setTimeout(next, 2200);
-      step++;
-    }
-    next();
-  }
-
-  window.ctpdPlay = function(mode){
-    if (mode === 'loop'){ autoPlay(); }
-    else if (mode === 'auto'){ clearTimeout(loopTimer); autoPlay(); }
-  };
-
-  window.ctpdReset = function(){
-    clearTimeout(loopTimer);
-    highlight(-1);
-    document.getElementById('ctpd-caption').textContent = 'Click a stage to see what happens at each step.';
-  };
-
-  boxes.forEach((b, i) => {
-    document.getElementById(b).style.cursor = 'pointer';
-    document.getElementById(b).onclick = () => { clearTimeout(loopTimer); highlight(i); };
-  });
-})();
-</script>
-
-<style>
-.learn-motion-demo rect{transition: fill 0.3s, stroke 0.3s;}
-.learn-motion-demo line{transition: stroke 0.3s;}
-</style>
-
-<hr class="custom-hr"><h2 id="coverage-map"><a href="#coverage-map" class="heading-anchor">#</a>Coverage Map</h2><div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text">1.1 BI Definition
-├── 4-part definition (Processes, Technologies, Transformation, Decision)
-├── Memory hook: C-T-P-D
-└── Common trap: BI ≠ tool
-
-1.2 BI Scope
-├── Analytical ladder (Descriptive → Diagnostic → Predictive → Prescriptive)
-├── Organisational scope (Functional → Enterprise)
-├── Data, Time, User scope
-└── Nepal bank example
-
-1.3 BI Importance in Decision-Making
-├── Why data matters (opinion → evidence)
-├── 5 importance points (F-B-S-T-C)
-├── What BI does NOT fix
-└── Nepal reality check
-
-1.4 BI Tools & Technologies
-├── BI Stack (5 stages, draw it)
-├── 6 tool categories + examples
-├── A9: name two BI tools
-└── Nepal reality check
-
-1.5 Answer Skeletons (inline)</code></pre></div><hr class="custom-hr"><h2 id="1-1-the-bi-definition-write-this-version"><a href="#1-1-the-bi-definition-write-this-version" class="heading-anchor">#</a>1.1 The BI Definition — Write This Version</h2><blockquote class="custom-blockquote"><p><strong>Business Intelligence (BI) is the set of processes, technologies and tools that collect data from multiple sources, transform it into a reliable, query-ready form, and present it as information managers use to make faster and better decisions.</strong></p>
-</blockquote><p>Break it into the four parts an examiner looks for:</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Part</th>
-<th>What it means</th>
-<th>Why it&#39;s in the definition</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Processes</strong></td>
-<td>ETL, reporting cycles, governance</td>
-<td>BI is a discipline, not a product</td>
-</tr>
-<tr>
-<td><strong>Technologies &amp; tools</strong></td>
-<td>Data warehouse, OLAP, dashboards, Tableau/Power BI</td>
-<td>Syllabus Units 2 and 5</td>
-</tr>
-<tr>
-<td><strong>Transformation</strong></td>
-<td>Raw, messy, multi-source → clean, consistent</td>
-<td>The work nobody sees</td>
-</tr>
-<tr>
-<td><strong>Decision</strong></td>
-<td>Output is a <em>decision</em>, not a chart</td>
-<td>The point of the whole course</td>
-</tr>
-</tbody></table></div><p>🧠 <strong>Memory hook: C-T-P-D</strong> — Collect → Transform → Present → Decide.</p>
-<p>⚠ <strong>Trap:</strong> Writing &quot;BI is software like Power BI&quot; loses the mark. That&#39;s a <em>tool used by</em> BI. A tool-only answer ruins the definition and weakens the case later.</p>
-<h3 id="where-bi-sits-among-its-neighbours"><a href="#where-bi-sits-among-its-neighbours" class="heading-anchor">#</a>Where BI Sits Among Its Neighbours</h3><p>This table does more work than any paragraph — several 1-markers come from the edges between these terms:</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Term</th>
-<th>What it does</th>
-<th>Output</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Data</strong></td>
-<td>Raw facts, unorganised</td>
-<td><code>3400, 12/03, KTM</code></td>
-</tr>
-<tr>
-<td><strong>Information</strong></td>
-<td>Data in context</td>
-<td>&quot;3400 units sold in Kathmandu in March&quot;</td>
-</tr>
-<tr>
-<td><strong>Data analysis</strong></td>
-<td>Inspecting/cleaning/modelling data to find useful info</td>
-<td>An insight or finding</td>
-</tr>
-<tr>
-<td><strong>Data mining</strong></td>
-<td>Algorithmic search for <em>hidden patterns</em> in large data</td>
-<td>A rule, cluster, or model</td>
-</tr>
-<tr>
-<td><strong>Reporting</strong></td>
-<td>Presenting predefined metrics on a schedule</td>
-<td>A static report</td>
-</tr>
-<tr>
-<td><strong>BI</strong></td>
-<td>The whole pipeline that makes the above repeatable and decision-ready</td>
-<td>Decisions</td>
-</tr>
-</tbody></table></div><p>⚪ <strong>DIKW note:</strong> Data → Information → Knowledge → Wisdom is a common 1-mark question elsewhere; keep it in your head, one line each. Not asked in 2026 for BI, but it&#39;s the standard framing.</p>
-<hr class="custom-hr"><h3 id="a1-quot-list-any-two-scope-of-business-intelligence-quot-1"><a href="#a1-quot-list-any-two-scope-of-business-intelligence-quot-1" class="heading-anchor">#</a>A1 · &quot;List any two scope of business intelligence.&quot; [1]</h3><blockquote class="custom-blockquote"><p>BI&#39;s scope ranges from <strong>descriptive reporting</strong> (what happened) through <strong>diagnostic drill-down</strong> (why) to <strong>predictive forecasting</strong> and <strong>prescriptive recommendation</strong>; organisationally it extends from a single department&#39;s reports to enterprise-wide, governed analytics.</p>
-</blockquote><hr class="custom-hr"><h3 id="a4-quot-what-is-data-analysis-quot-1"><a href="#a4-quot-what-is-data-analysis-quot-1" class="heading-anchor">#</a>A4 · &quot;What is data analysis?&quot; [1]</h3><blockquote class="custom-blockquote"><p>Data analysis is the process of inspecting, cleaning and modelling data to discover useful information, draw conclusions and support decision-making.</p>
-</blockquote><p>⚠ Do <strong>not</strong> swap in a definition of data mining. Mining is a <em>technique within</em> analysis: algorithmic pattern discovery in large datasets. If the question says &quot;analysis&quot;, keep it general.</p>
-<hr class="custom-hr"><h2 id="1-2-scope-of-bi-how-to-answer-quot-list-any-two-quot"><a href="#1-2-scope-of-bi-how-to-answer-quot-list-any-two-quot" class="heading-anchor">#</a>1.2 Scope of BI — How to Answer &quot;List Any Two&quot;</h2><p>&quot;Scope&quot; means <strong>how far BI reaches</strong> — across the organisation and across levels of analysis. Students lose this mark because &quot;scope&quot; sounds like &quot;features&quot; and they list tool names.</p>
-<h3 id="scope-across-the-analytical-ladder-answer-this-if-asked-for-scope"><a href="#scope-across-the-analytical-ladder-answer-this-if-asked-for-scope" class="heading-anchor">#</a>Scope Across the Analytical Ladder (answer this if asked for scope)</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Level</th>
-<th>Question answered</th>
-<th>BI capability</th>
-<th>Example</th>
-</tr>
-</thead><tbody><tr>
-<td>1. <strong>Descriptive</strong></td>
-<td>What happened?</td>
-<td>Dashboards, reports</td>
-<td>Last month&#39;s sales by branch</td>
-</tr>
-<tr>
-<td>2. <strong>Diagnostic</strong></td>
-<td>Why did it happen?</td>
-<td>Drill-down, OLAP, root-cause</td>
-<td>Which product drove the drop</td>
-</tr>
-<tr>
-<td>3. <strong>Predictive</strong></td>
-<td>What will happen?</td>
-<td>Forecasting, data mining models</td>
-<td>Next quarter&#39;s demand</td>
-</tr>
-<tr>
-<td>4. <strong>Prescriptive</strong></td>
-<td>What should we do?</td>
-<td>Optimisation, recommendation</td>
-<td>Reorder quantities per store</td>
-</tr>
-</tbody></table></div><h3 id="scope-across-the-organisation"><a href="#scope-across-the-organisation" class="heading-anchor">#</a>Scope Across the Organisation</h3><ul>
-<li><strong>Functional scope</strong> — one department (sales, HR, finance) → <strong>Enterprise scope</strong> — one governed warehouse feeding every function.</li><li><strong>Data scope</strong> — internal transactional data → external data (market, competitor, social, web).</li><li><strong>Time scope</strong> — historical reporting → real-time/near-real-time monitoring.</li><li><strong>User scope</strong> — analyst-authored reports → self-service BI for managers on mobile.</li></ul>
-<p>🇳🇵 <strong>Nepal anchor (use in a 3- or 5-marker, and in a case):</strong> A Nepali commercial bank&#39;s BI scope runs from <em>branch-level daily deposit and loan reports</em> (descriptive, functional) to <em>NPL early-warning dashboards and customer churn scoring</em> (predictive, enterprise). Same discipline, different rung of the ladder.</p>
-<p><strong>A2-safe answer (1 mark):</strong> &quot;BI&#39;s scope spans descriptive reporting, diagnostic drill-down, predictive forecasting and prescriptive recommendation, across functions from a single department to the whole enterprise.&quot;</p>
-<hr class="custom-hr"><h2 id="1-3-why-bi-matters-in-decision-making"><a href="#1-3-why-bi-matters-in-decision-making" class="heading-anchor">#</a>1.3 Why BI Matters in Decision-Making</h2><h3 id="first-why-data-matters-this-was-a-1-marker"><a href="#first-why-data-matters-this-was-a-1-marker" class="heading-anchor">#</a>First, Why Data Matters (this was a 1-marker)</h3><p>Because decisions made on intuition are <strong>unverifiable and unrepeatable</strong>; data makes a decision traceable to evidence, comparable across periods, and correctable when wrong. In one line: <em>data converts opinion into evidence.</em></p>
-<h3 id="the-five-importance-points-the-3-marker-quot-discuss-any-three-importance-quot"><a href="#the-five-importance-points-the-3-marker-quot-discuss-any-three-importance-quot" class="heading-anchor">#</a>The Five Importance Points (the 3-marker &quot;discuss any three importance&quot;)</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>#</th>
-<th>Importance</th>
-<th>One-line justification</th>
-<th>Example</th>
-</tr>
-</thead><tbody><tr>
-<td>1</td>
-<td><strong>Faster decisions</strong></td>
-<td>Pre-aggregated, query-ready data removes the wait for a report</td>
-<td>Branch manager sees yesterday&#39;s position today</td>
-</tr>
-<tr>
-<td>2</td>
-<td><strong>Better-quality decisions</strong></td>
-<td>One governed version of truth removes conflicting spreadsheets</td>
-<td>Finance and sales quote the same revenue figure</td>
-</tr>
-<tr>
-<td>3</td>
-<td><strong>Single source of truth</strong></td>
-<td>Central warehouse + definitions (Unit 2)</td>
-<td>&quot;Active customer&quot; defined once</td>
-</tr>
-<tr>
-<td>4</td>
-<td><strong>Trend and pattern discovery</strong></td>
-<td>Historical data reveals seasonality and anomalies</td>
-<td>Dashain–Tihar demand spikes, visible in advance</td>
-</tr>
-<tr>
-<td>5</td>
-<td><strong>Competitive advantage / cost control</strong></td>
-<td>Spot loss-making products and idle inventory early</td>
-<td>Discontinue a product line before the year-end loss</td>
-</tr>
-</tbody></table></div><p>🧠 Memory hook for the five: <strong>F-B-S-T-C</strong> — <em>Faster, Better, Single truth, Trends, Competitive edge.</em> In the exam write any three with a justification line each — never three bare words.</p>
-<p>⚠ <strong>Trap:</strong> &quot;Importance&quot; questions want <strong>consequence</strong>, not definition. &quot;BI means business intelligence&quot; earns zero of three. Each point must say <em>what improves as a result</em>.</p>
-<h3 id="what-bi-does-not-fix-worth-one-line-in-any-evaluation-answer"><a href="#what-bi-does-not-fix-worth-one-line-in-any-evaluation-answer" class="heading-anchor">#</a>What BI Does NOT Fix (worth one line in any evaluation answer)</h3><p>BI improves the <em>evidence</em>; it does not improve the <em>decision-maker</em>. Poor data quality, unclear ownership and unexploded recommendations (dashboards nobody acts on — the &quot;BI shelfware&quot; problem) all survive a perfect warehouse. Examiners like this sentence in 5-markers and in the case&#39;s ethics part.</p>
-<hr class="custom-hr"><h2 id="1-4-overview-of-bi-tools-and-technologies"><a href="#1-4-overview-of-bi-tools-and-technologies" class="heading-anchor">#</a>1.4 Overview of BI Tools and Technologies</h2><p>You need two things here: the <strong>stack</strong> (in order) and <strong>two tool names</strong> (that is literally a 1-marker: &quot;list any two BI tools&quot;).</p>
-<h3 id="the-bi-stack-draw-this-it-earns-marks-everywhere"><a href="#the-bi-stack-draw-this-it-earns-marks-everywhere" class="heading-anchor">#</a>The BI Stack — Draw This, It Earns Marks Everywhere</h3><div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text">   SOURCES            INTEGRATION          STORAGE            ANALYSIS           PRESENTATION
-  ┌──────────┐      ┌────────────┐      ┌────────────┐     ┌────────────┐     ┌──────────────┐
-  │ ERP/POS  │      │            │      │   Data     │     │   OLAP     │     │  Dashboards  │
-  │ CRM      │ ───► │    ETL     │ ───► │ Warehouse  │ ──► │  Mining    │ ──► │  Reports     │
-  │ Excel    │      │ (extract,  │      │  / Data    │     │  Statistics│     │  Alerts      │
-  │ Web/API  │      │ transform, │      │   Marts    │     │  Queries   │     │  Mobile      │
-  │ Sensors  │      │  load)     │      │            │     │            │     │              │
-  └──────────┘      └────────────┘      └────────────┘     └────────────┘     └──────────────┘
-                                                                                    │
-                                                                                    ▼
-                                                                             DECISION / ACTION</code></pre></div><p>That diagram is the skeleton of the whole course: Unit 2 is columns 2–3, Unit 3 is column 4, Unit 4 is column 5, Unit 5 is the tooling across columns, Unit 6 is making it survive in a real organisation.</p>
-<h3 id="tool-categories-and-named-examples-name-two-know-the-category"><a href="#tool-categories-and-named-examples-name-two-know-the-category" class="heading-anchor">#</a>Tool Categories and Named Examples (Name Two, Know the Category)</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Category</th>
-<th>What it is</th>
-<th>Named tools</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Visualisation / dashboard BI</strong></td>
-<td>Drag-and-drop analysis and dashboards</td>
-<td><strong>Tableau, Microsoft Power BI</strong>, Qlik Sense, Google Looker Studio</td>
-</tr>
-<tr>
-<td><strong>Reporting layer</strong></td>
-<td>Paginated, scheduled operational reports</td>
-<td>SQL Server Reporting Services (SSRS), Crystal Reports</td>
-</tr>
-<tr>
-<td><strong>Spreadsheet BI</strong></td>
-<td>The tool everyone actually uses</td>
-<td>Excel (Power Pivot, PivotTables)</td>
-</tr>
-<tr>
-<td><strong>Database / OLAP engine</strong></td>
-<td>Stores and pre-aggregates</td>
-<td>SQL Server Analysis Services (SSAS), Oracle OLAP, ClickHouse</td>
-</tr>
-<tr>
-<td><strong>ETL / integration</strong></td>
-<td>Moves and cleans data</td>
-<td>Informatica, Talend, Apache NiFi, SSIS</td>
-</tr>
-<tr>
-<td><strong>Programming / advanced analytics</strong></td>
-<td>Custom models</td>
-<td>Python (pandas, scikit-learn), R</td>
-</tr>
-</tbody></table></div><p><strong>A9-safe answer (1 mark):</strong> &quot;Tableau and Microsoft Power BI.&quot; Two words, full mark. Do not write a paragraph.</p>
-<p>🇳🇵 <strong>Nepal reality check (use in a 3/5-marker):</strong> Most Nepali mid-size organisations run BI on <strong>Excel + Power BI</strong> against a SQL database, with Tableau in larger banks and telecoms. Say that instead of pretending everyone has a full warehouse — it reads like someone who has seen the inside of a Nepali office, which examiners reward in evaluation and case parts.</p>
-<hr class="custom-hr"><h2 id="1-5-answer-skeletons-for-2026-questions"><a href="#1-5-answer-skeletons-for-2026-questions" class="heading-anchor">#</a>1.5 Answer Skeletons for 2026 Questions</h2><h3 id="a1-quot-list-any-two-scope-of-business-intelligence-quot-1-1"><a href="#a1-quot-list-any-two-scope-of-business-intelligence-quot-1-1" class="heading-anchor">#</a>A1 · &quot;List any two scope of business intelligence.&quot; [1]</h3><blockquote class="custom-blockquote"><p>BI&#39;s scope ranges from <strong>descriptive reporting</strong> (what happened) through <strong>diagnostic drill-down</strong> (why) to <strong>predictive forecasting</strong> and <strong>prescriptive recommendation</strong>; organisationally it extends from a single department&#39;s reports to enterprise-wide, governed analytics.</p>
-</blockquote><h3 id="a4-quot-what-is-data-analysis-quot-1-1"><a href="#a4-quot-what-is-data-analysis-quot-1-1" class="heading-anchor">#</a>A4 · &quot;What is data analysis?&quot; [1]</h3><blockquote class="custom-blockquote"><p>Data analysis is the process of inspecting, cleaning and modelling data to discover useful information, draw conclusions and support decision-making.</p>
-</blockquote><h3 id="a5-quot-why-is-data-considered-as-important-factor-for-decision-making-quot-1"><a href="#a5-quot-why-is-data-considered-as-important-factor-for-decision-making-quot-1" class="heading-anchor">#</a>A5 · &quot;Why is data considered as important factor for decision making?&quot; [1]</h3><blockquote class="custom-blockquote"><p>Because data-based decisions are evidence-based: data makes a decision traceable to facts, comparable over time, and correctable when outcomes differ — unlike intuition, which cannot be verified or repeated.</p>
-</blockquote><h3 id="b1-quot-discuss-any-three-importance-of-business-intelligence-quot-3"><a href="#b1-quot-discuss-any-three-importance-of-business-intelligence-quot-3" class="heading-anchor">#</a>B1 · &quot;Discuss any three importance of business intelligence.&quot; [3]</h3><blockquote class="custom-blockquote"><p><em>Structure: 1 opening line + three points, each with a consequence + 1 closing line. ~100 words.</em></p>
-<p>Business intelligence matters because it converts scattered operational data into decision-ready evidence. <strong>First, it speeds up decisions</strong> — pre-aggregated warehouse data removes the wait for manual reports, so managers act within the reporting cycle rather than after it. <strong>Second, it improves decision quality</strong> by giving every function a single governed version of the truth, ending the situation where finance and sales quote different revenue figures. <strong>Third, it exposes trends and anomalies</strong> — seasonality, declining products, idle inventory — early enough to act on. Together these shift management from reactive reporting to proactive control.</p>
-</blockquote><hr class="custom-hr"><h2 id="1-6-self-test-answers-collapsed"><a href="#1-6-self-test-answers-collapsed" class="heading-anchor">#</a>1.6 Self-Test (Answers Collapsed)</h2><ol>
-<li>Define BI in one sentence containing the words <em>process</em>, <em>technologies</em> and <em>decision</em>. <em>(1 mark)</em></li><li>Name the four levels of analytical scope and give the question each answers. <em>(3 marks)</em></li><li>Give any three importances of BI, each with a consequence. <em>(3 marks)</em></li><li>What is the difference between data analysis and data mining? <em>(1–3 marks, depending on paper mood)</em></li><li>Name the five stages of the BI stack from source to decision. <em>(3 marks)</em></li><li>🇳🇵 A Kathmandu retail chain has POS data from 40 outlets, one Excel report per outlet, and managers who argue about whose number is right. Name the <em>first</em> BI problem to fix and which stack stage it belongs to. <em>(5 marks — this is a mini case)</em></li></ol>
-<details>
-<summary>Answers</summary>
-
+        <div class="markdown-body doc-body">
+          <h2 id="part-a-very-short-answer-questions"><a href="#part-a-very-short-answer-questions" class="heading-anchor">#</a>Part A: Very Short Answer Questions</h2><h3 id="q1-define-business-intelligence-bi"><a href="#q1-define-business-intelligence-bi" class="heading-anchor">#</a>Q1. Define Business Intelligence (BI).</h3><p>Answer: Business Intelligence (BI) is the process of collecting, integrating, analyzing and presenting business data to support effective decision-making.</p>
+<h3 id="q2-what-is-the-main-objective-of-business-intelligence"><a href="#q2-what-is-the-main-objective-of-business-intelligence" class="heading-anchor">#</a>Q2. What is the main objective of Business Intelligence?</h3><p>Answer: The main objective of BI is to convert raw data into meaningful information to support better business decisions.</p>
+<h3 id="q3-what-is-business-data"><a href="#q3-what-is-business-data" class="heading-anchor">#</a>Q3. What is business data?</h3><p>Answer: Business data refers to facts and figures related to business activities, such as sales, customers, products and transactions.</p>
+<h3 id="q4-what-is-a-bi-tool"><a href="#q4-what-is-a-bi-tool" class="heading-anchor">#</a>Q4. What is a BI tool?</h3><p>Answer: A BI tool is software used to collect, analyze, visualize and report business data.</p>
+<h3 id="q5-name-any-two-popular-bi-tools"><a href="#q5-name-any-two-popular-bi-tools" class="heading-anchor">#</a>Q5. Name any two popular BI tools.</h3><p><strong>Answer:</strong></p>
 <ol>
-<li>&quot;Business Intelligence is the set of processes, technologies and tools that collect data from multiple sources, transform it into reliable, query-ready information, and present it so managers can make faster, better decisions.&quot;</li><li>Descriptive (what happened) · Diagnostic (why it happened) · Predictive (what will happen) · Prescriptive (what should we do).</li><li>Any three of: faster decisions (pre-aggregated data removes report waits) · better quality (single governed version of the truth) · trend/pattern discovery (seasonality and anomalies surface early) · cost/competitive control (loss-making products identified) · single source of truth (consistent definitions across functions).</li><li>Analysis is the broad process of inspecting and modelling data to extract useful information; mining is a specific algorithmic search for hidden patterns (classification, clustering, association rules) in large datasets.</li><li>Sources → ETL/integration → data warehouse (and marts) → OLAP/mining/analysis → visualisation/dashboards → decision.</li><li>The first problem is <strong>inconsistent, ungoverned reporting</strong> — 40 Excel reports produce 40 definitions of &quot;sales&quot;, so the organisation cannot agree on a fact. It belongs to the <strong>integration + storage</strong> stages: standardise the metric definitions and load POS data into a single warehouse/mart with one &quot;sales&quot; definition. Tooling comes later; without this, a dashboard just displays the argument faster.</li></ol>
-</details>
-
-<hr class="custom-hr"><h2 id="1-7-sixty-second-check"><a href="#1-7-sixty-second-check" class="heading-anchor">#</a>1.7 Sixty-Second Check</h2><p>Close this file and, on a blank page:</p>
+<li>Microsoft Power BI</li><li>Tableau</li></ol>
+<h3 id="q6-what-is-data-analysis"><a href="#q6-what-is-data-analysis" class="heading-anchor">#</a>Q6. What is data analysis?</h3><p>Answer: Data analysis is the process of examining and interpreting data to identify useful information, patterns and trends.</p>
+<h3 id="q7-what-is-a-dashboard-in-bi"><a href="#q7-what-is-a-dashboard-in-bi" class="heading-anchor">#</a>Q7. What is a dashboard in BI?</h3><p>Answer: A dashboard is a visual display of important business information using charts, graphs, tables and key performance indicators.</p>
+<h3 id="q8-what-is-a-kpi"><a href="#q8-what-is-a-kpi" class="heading-anchor">#</a>Q8. What is a KPI?</h3><p>Answer: KPI stands for Key Performance Indicator. It is a measurable value used to evaluate the performance of a business or organization.</p>
+<h3 id="q9-what-is-decision-making-in-bi"><a href="#q9-what-is-decision-making-in-bi" class="heading-anchor">#</a>Q9. What is decision-making in BI?</h3><p>Answer: Decision-making in BI refers to using analyzed business information to select the most appropriate business action.</p>
+<h3 id="q10-mention-any-two-benefits-of-business-intelligence"><a href="#q10-mention-any-two-benefits-of-business-intelligence" class="heading-anchor">#</a>Q10. Mention any two benefits of Business Intelligence.</h3><p><strong>Answer:</strong></p>
+<ol>
+<li>Improves decision-making.</li><li>Increases business efficiency.</li></ol>
+<h3 id="q11-what-is-data-visualization"><a href="#q11-what-is-data-visualization" class="heading-anchor">#</a>Q11. What is data visualization?</h3><p>Answer: Data visualization is the graphical representation of data using charts, graphs, maps and dashboards.</p>
+<h3 id="q12-what-is-real-time-bi"><a href="#q12-what-is-real-time-bi" class="heading-anchor">#</a>Q12. What is real-time BI?</h3><p>Answer: Real-time BI is the process of analyzing and presenting business data as soon as it becomes available or with minimal delay.</p>
+<h2 id="part-b-short-answer-questions"><a href="#part-b-short-answer-questions" class="heading-anchor">#</a>Part B: Short Answer Questions</h2><p><em>3 marks each</em></p>
+<p><em>For 3 marks, write a short introduction and explain three or four important points.</em></p>
+<h3 id="q1-explain-the-scope-of-business-intelligence"><a href="#q1-explain-the-scope-of-business-intelligence" class="heading-anchor">#</a>Q1. Explain the scope of Business Intelligence.</h3><p><strong>Answer:</strong></p>
+<p>The scope of Business Intelligence refers to the areas where BI is applied to improve business performance and decision-making.</p>
+<h4 id="the-major-scopes-of-bi-are"><a href="#the-major-scopes-of-bi-are" class="heading-anchor">#</a>The major scopes of BI are</h4><ol>
+<li>Data Collection: Collects business data from different sources, such as databases, websites and applications.</li><li>Data Storage: Stores large amounts of business data for future analysis.</li><li>Data Analysis: Examines data to identify trends, patterns and relationships.</li><li>Data Visualization: Presents information through charts, graphs and dashboards.</li><li>Decision Support: Helps managers make effective business decisions.</li></ol>
+<p>Conclusion: BI covers various business activities, from data collection to analysis and decision-making.</p>
+<h3 id="q2-explain-the-importance-of-business-intelligence-in-decision-making"><a href="#q2-explain-the-importance-of-business-intelligence-in-decision-making" class="heading-anchor">#</a>Q2. Explain the importance of Business Intelligence in decision-making.</h3><p><strong>Answer:</strong></p>
+<p>Business Intelligence plays an important role in helping organizations make accurate and informed decisions.</p>
+<h4 id="its-importance-includes"><a href="#its-importance-includes" class="heading-anchor">#</a>Its importance includes</h4><ol>
+<li>Improved Decision-Making: Provides meaningful information for better decisions.</li><li>Identifying Trends: Helps identify market trends and customer preferences.</li><li>Increased Efficiency: Identifies operational problems and improves business processes.</li><li>Competitive Advantage: Helps organizations understand market conditions and competitors.</li><li>Risk Management: Helps identify potential business risks.</li></ol>
+<p>Example: A retail store uses BI to identify its best-selling products and decide which products need more inventory.</p>
+<h3 id="q3-explain-the-major-characteristics-of-business-intelligence"><a href="#q3-explain-the-major-characteristics-of-business-intelligence" class="heading-anchor">#</a>Q3. Explain the major characteristics of Business Intelligence.</h3><p><strong>Answer:</strong></p>
+<h4 id="the-major-characteristics-of-bi-are"><a href="#the-major-characteristics-of-bi-are" class="heading-anchor">#</a>The major characteristics of BI are</h4><ol>
+<li>Data-Driven: Uses business data to support decisions.</li><li>Analytical: Examines data to discover patterns and trends.</li><li>Interactive: Allows users to explore information using filters and dashboards.</li><li>Visual Representation: Presents data through charts, graphs and reports.</li><li>Decision-Oriented: Helps managers make informed business decisions.</li></ol>
+<h3 id="q4-differentiate-between-data-and-information"><a href="#q4-differentiate-between-data-and-information" class="heading-anchor">#</a>Q4. Differentiate between Data and Information.</h3><p><strong>Answer:</strong></p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Data</th>
+<th>Information</th>
+</tr>
+</thead><tbody><tr>
+<td>Data refers to raw facts and figures.</td>
+<td>Information refers to processed and meaningful data.</td>
+</tr>
+<tr>
+<td>It may not have a clear meaning.</td>
+<td>It has a meaningful context.</td>
+</tr>
+<tr>
+<td>It is used as input for processing.</td>
+<td>It is used for analysis and decision-making.</td>
+</tr>
+<tr>
+<td>Example: 100, 200, 300.</td>
+<td>Example: Monthly sales are increasing.</td>
+</tr>
+</tbody></table></div><h3 id="q5-explain-the-major-components-of-business-intelligence"><a href="#q5-explain-the-major-components-of-business-intelligence" class="heading-anchor">#</a>Q5. Explain the major components of Business Intelligence.</h3><p><strong>Answer:</strong></p>
+<h4 id="the-major-components-of-bi-are"><a href="#the-major-components-of-bi-are" class="heading-anchor">#</a>The major components of BI are</h4><ol>
+<li>Data Sources: Collect data from databases, files and business applications.</li><li>Data Warehouse: Stores integrated and historical business data.</li><li>Data Mining: Discovers useful patterns and relationships from data.</li><li>Data Analysis: Examines data to generate meaningful insights.</li><li>Data Visualization: Presents results using charts, graphs and dashboards.</li><li>Reporting: Generates reports to support business decisions.</li></ol>
+<h3 id="q6-explain-any-three-benefits-of-business-intelligence"><a href="#q6-explain-any-three-benefits-of-business-intelligence" class="heading-anchor">#</a>Q6. Explain any three benefits of Business Intelligence.</h3><p><strong>Answer:</strong></p>
+<ol>
+<li>Better Decision-Making: BI provides accurate and meaningful information to managers.</li><li>Improved Customer Satisfaction: Helps understand customer preferences and requirements.</li><li>Cost Reduction: Identifies unnecessary expenses and improves resource utilization.</li></ol>
+<p>Other benefits include increased productivity, competitive advantage and improved business performance.</p>
+<h3 id="q7-explain-the-role-of-bi-tools-and-technologies-in-business-organizations"><a href="#q7-explain-the-role-of-bi-tools-and-technologies-in-business-organizations" class="heading-anchor">#</a>Q7. Explain the role of BI tools and technologies in business organizations.</h3><p><strong>Answer:</strong></p>
+<p>BI tools and technologies help organizations collect, analyze and present business information.</p>
+<h4 id="their-major-roles-are"><a href="#their-major-roles-are" class="heading-anchor">#</a>Their major roles are</h4><ol>
+<li>Data Integration: Combine data from different sources.</li><li>Data Analysis: Identify useful patterns and trends.</li><li>Reporting: Generate reports about business performance.</li><li>Visualization: Create charts, graphs and dashboards.</li><li>Decision Support: Provide useful information for managerial decisions.</li></ol>
+<h3 id="q8-differentiate-between-traditional-decision-making-and-bi-based-decision-making"><a href="#q8-differentiate-between-traditional-decision-making-and-bi-based-decision-making" class="heading-anchor">#</a>Q8. Differentiate between Traditional Decision-Making and BI-Based Decision-Making.</h3><p><strong>Answer:</strong></p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Traditional Decision-Making</th>
+<th>BI-Based Decision-Making</th>
+</tr>
+</thead><tbody><tr>
+<td>Mainly depends on experience and judgment.</td>
+<td>Depends on analyzed business data.</td>
+</tr>
+<tr>
+<td>Often involves manual reporting.</td>
+<td>Uses automated reporting and dashboards.</td>
+</tr>
+<tr>
+<td>May take more time.</td>
+<td>Can provide faster insights.</td>
+</tr>
+<tr>
+<td>Limited data analysis.</td>
+<td>Supports detailed data analysis.</td>
+</tr>
+<tr>
+<td>Difficult to identify complex trends.</td>
+<td>Helps identify trends and patterns.</td>
+</tr>
+</tbody></table></div><h2 id="part-c-medium-answer-questions"><a href="#part-c-medium-answer-questions" class="heading-anchor">#</a>Part C: Medium Answer Questions</h2><p><em>5 marks each</em></p>
+<p><em>For 5 marks, write an introduction, explain the main points and provide a suitable example.</em></p>
+<h3 id="q1-define-business-intelligence-explain-its-scope-and-importance-in-business-organizations"><a href="#q1-define-business-intelligence-explain-its-scope-and-importance-in-business-organizations" class="heading-anchor">#</a>Q1. Define Business Intelligence. Explain its scope and importance in business organizations.</h3><p><strong>Answer:</strong></p>
+<h4 id="introduction"><a href="#introduction" class="heading-anchor">#</a>Introduction</h4><p>Business Intelligence (BI) refers to the process of collecting, integrating, analyzing and presenting business data to support effective decision-making.</p>
+<p>It helps organizations convert raw data into useful information and improve overall business performance.</p>
+<h4 id="a-scope-of-business-intelligence"><a href="#a-scope-of-business-intelligence" class="heading-anchor">#</a>A. Scope of Business Intelligence</h4><ol>
+<li>Data Collection: Collects data from databases, websites, applications and other sources.</li><li>Data Storage: Stores large amounts of business data for future analysis.</li><li>Data Processing: Cleans and transforms raw data into a suitable format.</li><li>Data Analysis: Identifies patterns, trends and relationships.</li><li>Data Visualization: Presents data using charts, graphs and dashboards.</li><li>Reporting: Generates reports for management and other departments.</li></ol>
+<h4 id="b-importance-of-business-intelligence"><a href="#b-importance-of-business-intelligence" class="heading-anchor">#</a>B. Importance of Business Intelligence</h4><ol>
+<li>Improved Decision-Making: Helps managers make informed decisions.</li><li>Better Customer Understanding: Identifies customer needs and preferences.</li><li>Competitive Advantage: Helps organizations understand market trends.</li><li>Increased Efficiency: Improves business operations and reduces unnecessary costs.</li><li>Risk Management: Helps identify potential business risks.</li></ol>
+<h4 id="example"><a href="#example" class="heading-anchor">#</a>Example</h4><p>A supermarket uses BI to analyze daily sales, identify popular products, understand customer purchasing behavior and manage inventory effectively.</p>
+<h4 id="conclusion"><a href="#conclusion" class="heading-anchor">#</a>Conclusion</h4><p>Business Intelligence is essential for modern organizations because it improves decision-making, increases efficiency and supports business growth.</p>
+<h3 id="q2-explain-the-bi-process-with-a-suitable-diagram"><a href="#q2-explain-the-bi-process-with-a-suitable-diagram" class="heading-anchor">#</a>Q2. Explain the BI process with a suitable diagram.</h3><p><strong>Answer:</strong></p>
+<p>The BI process refers to the systematic steps used to convert raw business data into meaningful information for decision-making.</p>
+<h4 id="steps-of-the-bi-process"><a href="#steps-of-the-bi-process" class="heading-anchor">#</a>Steps of the BI Process</h4><ol>
+<li>Data Collection: Collects data from different sources such as databases, websites and applications.</li><li>Data Integration: Combines data from multiple sources into a unified format.</li><li>Data Storage: Stores processed data in a centralized data warehouse.</li><li>Data Analysis: Analyzes data to discover patterns, trends and relationships.</li><li>Data Visualization: Presents analyzed data through charts, graphs and dashboards.</li><li>Decision-Making: Uses the generated insights to make effective business decisions.</li></ol>
+<h4 id="diagram"><a href="#diagram" class="heading-anchor">#</a>Diagram</h4><ul>
+<li>Data Collection — Collect data from different sources</li><li>Data Integration — Combine data from multiple sources</li><li>Data Storage — Store data in a data warehouse</li><li>Data Analysis — Identify patterns and trends</li><li>Data Visualization — Create reports and dashboards</li><li>Decision-Making — Make informed business decisions</li></ul>
+<h4 id="example-1"><a href="#example-1" class="heading-anchor">#</a>Example</h4><p>A hotel collects customer booking information, analyzes occupancy rates and customer preferences, and uses the results to improve services and pricing decisions.</p>
+<h4 id="conclusion-1"><a href="#conclusion-1" class="heading-anchor">#</a>Conclusion</h4><p>The BI process transforms raw data into useful insights and supports effective organizational decision-making.</p>
+<h3 id="q3-explain-different-types-of-business-intelligence-tools-with-examples"><a href="#q3-explain-different-types-of-business-intelligence-tools-with-examples" class="heading-anchor">#</a>Q3. Explain different types of Business Intelligence tools with examples.</h3><p><strong>Answer:</strong></p>
+<p>BI tools are software applications that help organizations collect, process, analyze and visualize business data.</p>
+<h4 id="major-types-of-bi-tools-are"><a href="#major-types-of-bi-tools-are" class="heading-anchor">#</a>Major types of BI tools are</h4><h4 id="1-reporting-tools"><a href="#1-reporting-tools" class="heading-anchor">#</a>1. Reporting Tools</h4><p>These tools generate reports containing business information.</p>
+<p>Example: Crystal Reports.</p>
+<h4 id="2-data-visualization-tools"><a href="#2-data-visualization-tools" class="heading-anchor">#</a>2. Data Visualization Tools</h4><p>These tools present data through charts, graphs and dashboards.</p>
+<p>Example: Tableau and Power BI.</p>
+<h4 id="3-data-mining-tools"><a href="#3-data-mining-tools" class="heading-anchor">#</a>3. Data Mining Tools</h4><p>These tools identify hidden patterns and relationships in large datasets.</p>
+<p>Example: Weka and RapidMiner.</p>
+<h4 id="4-data-warehousing-tools"><a href="#4-data-warehousing-tools" class="heading-anchor">#</a>4. Data Warehousing Tools</h4><p>These tools help store, organize and manage large amounts of business data.</p>
+<p>Example: Snowflake and Amazon Redshift.</p>
+<h4 id="5-olap-tools"><a href="#5-olap-tools" class="heading-anchor">#</a>5. OLAP Tools</h4><p>These tools help analyze multidimensional data from different perspectives.</p>
+<p>Example: Microsoft SQL Server Analysis Services (SSAS).</p>
+<h4 id="6-predictive-analytics-tools"><a href="#6-predictive-analytics-tools" class="heading-anchor">#</a>6. Predictive Analytics Tools</h4><p>These tools use statistical methods and machine learning to predict future outcomes.</p>
+<p>Example: SAS and IBM SPSS Modeler.</p>
+<h4 id="conclusion-2"><a href="#conclusion-2" class="heading-anchor">#</a>Conclusion</h4><p>Different BI tools perform different functions, but together they help organizations understand data and make better decisions.</p>
+<h3 id="q4-explain-the-applications-of-business-intelligence-in-different-business-sectors"><a href="#q4-explain-the-applications-of-business-intelligence-in-different-business-sectors" class="heading-anchor">#</a>Q4. Explain the applications of Business Intelligence in different business sectors.</h3><p><strong>Answer:</strong></p>
+<p>Business Intelligence is used in different industries to improve performance and decision-making.</p>
+<h4 id="major-applications-include"><a href="#major-applications-include" class="heading-anchor">#</a>Major applications include</h4><ol>
+<li>Banking Sector: Used for fraud detection, loan analysis, risk management and customer analysis.</li><li>Healthcare Sector: Helps analyze patient information, hospital performance and resource utilization.</li><li>Retail Sector: Used for sales analysis, inventory management and customer purchasing behavior.</li><li>Education Sector: Helps analyze student performance, attendance and academic results.</li><li>Hospitality Sector: Used to analyze room occupancy, customer preferences and revenue.</li><li>Manufacturing Sector: Helps monitor production, product quality and supply chain performance.</li></ol>
+<h4 id="conclusion-3"><a href="#conclusion-3" class="heading-anchor">#</a>Conclusion</h4><p>BI has applications in almost every industry because it helps organizations analyze information, solve problems and improve business performance.</p>
+<h2 id="part-d-long-answer-questions"><a href="#part-d-long-answer-questions" class="heading-anchor">#</a>Part D: Long Answer Questions</h2><p><em>10 marks each</em></p>
+<p><em>These answers are structured for long-answer examination questions. Practice the headings, diagrams and examples.</em></p>
+<h3 id="q1-define-business-intelligence-explain-its-scope-importance-characteristics-and-components-in-detail"><a href="#q1-define-business-intelligence-explain-its-scope-importance-characteristics-and-components-in-detail" class="heading-anchor">#</a>Q1. Define Business Intelligence. Explain its scope, importance, characteristics and components in detail.</h3><p><strong>Answer:</strong></p>
+<h4 id="1-introduction-to-business-intelligence"><a href="#1-introduction-to-business-intelligence" class="heading-anchor">#</a>1. Introduction to Business Intelligence</h4><p>Business Intelligence (BI) refers to the process of collecting, integrating, analyzing and presenting business data to support better decision-making.</p>
+<p>BI helps organizations transform raw data into meaningful information. It provides useful insights about business performance, customer behavior, market trends and organizational activities.</p>
+<h4 id="2-scope-of-business-intelligence"><a href="#2-scope-of-business-intelligence" class="heading-anchor">#</a>2. Scope of Business Intelligence</h4><p>The scope of BI covers different activities of business data management and analysis.</p>
+<ol>
+<li>Data Collection: BI collects data from different sources such as databases, websites, spreadsheets and applications.</li><li>Data Storage: It stores large amounts of business data in centralized data repositories.</li><li>Data Processing: It cleans, integrates and transforms raw data into useful formats.</li><li>Data Analysis: It examines business data to identify patterns, trends and relationships.</li><li>Data Visualization: It presents information through charts, graphs, maps and dashboards.</li><li>Reporting: It generates business reports to monitor organizational performance.</li><li>Forecasting: It helps predict future sales, demand and business trends.</li><li>Decision Support: It provides meaningful information to support strategic and operational decisions.</li></ol>
+<h4 id="3-importance-of-business-intelligence"><a href="#3-importance-of-business-intelligence" class="heading-anchor">#</a>3. Importance of Business Intelligence</h4><ol>
+<li>Improved Decision-Making: BI provides accurate and meaningful information for better decisions.</li><li>Competitive Advantage: It helps organizations understand competitors and market trends.</li><li>Customer Satisfaction: It identifies customer needs, preferences and purchasing behavior.</li><li>Cost Reduction: It identifies unnecessary expenses and improves resource utilization.</li><li>Improved Productivity: It helps identify inefficient business processes.</li><li>Risk Management: It helps organizations identify possible risks.</li><li>Performance Monitoring: It measures business performance through KPIs.</li><li>Future Planning: It helps forecast future business opportunities and challenges.</li></ol>
+<h4 id="4-characteristics-of-business-intelligence"><a href="#4-characteristics-of-business-intelligence" class="heading-anchor">#</a>4. Characteristics of Business Intelligence</h4><ol>
+<li>Data-Driven: BI depends on business data for analysis.</li><li>Integrated: It combines data from multiple sources.</li><li>Analytical: It identifies patterns and trends.</li><li>Interactive: It allows users to explore data through filters and reports.</li><li>Visual: It presents information using charts and dashboards.</li><li>Decision-Oriented: It supports managerial decision-making.</li><li>Timely: It helps provide information when required.</li></ol>
+<h4 id="5-major-components-of-business-intelligence"><a href="#5-major-components-of-business-intelligence" class="heading-anchor">#</a>5. Major Components of Business Intelligence</h4><h5 id="a-data-sources"><a href="#a-data-sources" class="heading-anchor">#</a>a. Data Sources</h5><p>Data sources provide raw information for BI systems.</p>
+<p>Examples: Excel files, databases, websites and business applications.</p>
+<h5 id="b-data-warehouse"><a href="#b-data-warehouse" class="heading-anchor">#</a>b. Data Warehouse</h5><p>A data warehouse stores integrated and historical business data for analysis and reporting.</p>
+<h5 id="c-etl-process"><a href="#c-etl-process" class="heading-anchor">#</a>c. ETL Process</h5><p>ETL stands for Extract, Transform and Load. It collects data, cleans it and stores it in the data warehouse.</p>
+<h5 id="d-data-mining"><a href="#d-data-mining" class="heading-anchor">#</a>d. Data Mining</h5><p>Data mining identifies useful patterns and relationships from large datasets.</p>
+<h5 id="e-data-analysis"><a href="#e-data-analysis" class="heading-anchor">#</a>e. Data Analysis</h5><p>It examines data to generate meaningful business insights.</p>
+<h5 id="f-data-visualization"><a href="#f-data-visualization" class="heading-anchor">#</a>f. Data Visualization</h5><p>It presents information through charts, graphs and dashboards.</p>
+<h5 id="g-reporting"><a href="#g-reporting" class="heading-anchor">#</a>g. Reporting</h5><p>It generates reports that help managers monitor business performance.</p>
+<h4 id="6-diagram-of-business-intelligence-system"><a href="#6-diagram-of-business-intelligence-system" class="heading-anchor">#</a>6. Diagram of Business Intelligence System</h4><p><figure><img src="assets/unit-1-figure-1.png" alt="6. Diagram of Business Intelligence System"><figcaption>6. Diagram of Business Intelligence System</figcaption></figure></p>
+<h4 id="7-example-of-business-intelligence"><a href="#7-example-of-business-intelligence" class="heading-anchor">#</a>7. Example of Business Intelligence</h4><p>A retail company uses BI to analyze its sales data.</p>
 <ul>
-<li><input disabled="" type="checkbox"> Write the BI definition from memory (all four parts)</li><li><input disabled="" type="checkbox"> Draw the five-stage BI stack</li><li><input disabled="" type="checkbox"> Name three importance points, each with a consequence</li><li><input disabled="" type="checkbox"> Name two BI tools <strong>and</strong> two ETL tools</li><li><input disabled="" type="checkbox"> Give one line distinguishing data analysis from data mining</li></ul>
-<p>If you can do all five in 60 seconds, this unit is marks-safe. Move to Unit 2 — Data Warehousing, which carries 11 marks and the paper&#39;s most reliable 5-marker.</p>
-<hr class="custom-hr"><p><em>Sources: TU FOM syllabus (IT 249, Unit 1, 5 LHs) · TU 2026 paper (A1, A2, A4, A5, B1) · TU/FOM model Q 2026 (A1, A2, A4, A5, B1) · Inmon&#39;s BI definition · Kimball&#39;s BI stack · standard BI tool categories.</em></p>
+<li>It collects sales data from different branches.</li><li>It stores the data in a centralized system.</li><li>It analyzes customer purchasing behavior.</li><li>It identifies the best-selling products.</li><li>It creates dashboards showing sales and profit.</li><li>Managers use the information to improve inventory and marketing decisions.</li></ul>
+<h4 id="8-conclusion"><a href="#8-conclusion" class="heading-anchor">#</a>8. Conclusion</h4><p>Business Intelligence is an important technology for modern organizations. It helps convert raw data into useful information, improves business performance, supports better decision-making and provides competitive advantages.</p>
+<h3 id="q2-explain-the-importance-of-business-intelligence-in-decision-making-discuss-different-bi-tools-and-technologies-with-their-applications"><a href="#q2-explain-the-importance-of-business-intelligence-in-decision-making-discuss-different-bi-tools-and-technologies-with-their-applications" class="heading-anchor">#</a>Q2. Explain the importance of Business Intelligence in decision-making. Discuss different BI tools and technologies with their applications.</h3><p><strong>Answer:</strong></p>
+<h4 id="1-introduction"><a href="#1-introduction" class="heading-anchor">#</a>1. Introduction</h4><p>Business Intelligence is a technology-driven process that collects, analyzes and presents business information to support effective decision-making.</p>
+<p>It helps organizations understand past performance, monitor current activities and plan future strategies.</p>
+<h4 id="2-importance-of-bi-in-decision-making"><a href="#2-importance-of-bi-in-decision-making" class="heading-anchor">#</a>2. Importance of BI in Decision-Making</h4><ol>
+<li>Provides Accurate Information: BI provides meaningful information based on analyzed business data.</li><li>Improves Decision Quality: Helps managers make informed decisions rather than relying only on assumptions.</li><li>Identifies Market Trends: Helps identify changes in customer preferences and market demand.</li><li>Improves Customer Satisfaction: Helps organizations understand customer needs and provide better services.</li><li>Increases Efficiency: Identifies operational problems and improves business processes.</li><li>Reduces Business Costs: Helps identify unnecessary expenses and optimize resources.</li><li>Supports Risk Management: Helps identify potential business risks.</li><li>Provides Competitive Advantage: Helps organizations understand competitors and market conditions.</li></ol>
+<h4 id="3-bi-tools-and-technologies"><a href="#3-bi-tools-and-technologies" class="heading-anchor">#</a>3. BI Tools and Technologies</h4><p>Different BI tools are used to perform different business analysis activities.</p>
+<h5 id="a-microsoft-power-bi"><a href="#a-microsoft-power-bi" class="heading-anchor">#</a>a. Microsoft Power BI</h5><p><em>Power BI Dashboard Tutorial: Build Your First Dashboard in 60 Minutes</em></p>
+<p><em>skillsyard.com</em></p>
+<p>Power BI is a BI tool developed by Microsoft.</p>
+<h4 id="applications"><a href="#applications" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Creating interactive dashboards.</li><li>Analyzing business data.</li><li>Connecting multiple data sources.</li><li>Generating reports.</li><li>Monitoring business performance.</li></ul>
+<p><em>b. Tableau</em></p>
+<p><em>public.tableau.com</em></p>
+<p>Tableau is a data visualization and business analytics tool.</p>
+<h4 id="applications-1"><a href="#applications-1" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Creating interactive charts and graphs.</li><li>Exploring large datasets.</li><li>Developing business dashboards.</li><li>Identifying trends and patterns.</li><li>Presenting analytical reports.</li></ul>
+<h5 id="c-microsoft-excel"><a href="#c-microsoft-excel" class="heading-anchor">#</a>c. Microsoft Excel</h5><p>Excel is a spreadsheet application widely used for basic data analysis.</p>
+<h4 id="applications-2"><a href="#applications-2" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Data organization.</li><li>Calculations and formulas.</li><li>Pivot tables.</li><li>Charts and graphs.</li><li>Basic business reporting.</li></ul>
+<h5 id="d-sql"><a href="#d-sql" class="heading-anchor">#</a>d. SQL</h5><p>SQL (Structured Query Language) is used to manage and retrieve data from relational databases.</p>
+<h4 id="applications-3"><a href="#applications-3" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Retrieving business data.</li><li>Filtering and sorting records.</li><li>Combining information from multiple tables.</li><li>Generating analytical datasets.</li></ul>
+<h5 id="e-python"><a href="#e-python" class="heading-anchor">#</a>e. Python</h5><p>Python is a programming language used for advanced data analysis and automation.</p>
+<h4 id="applications-4"><a href="#applications-4" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Data cleaning.</li><li>Statistical analysis.</li><li>Predictive analytics.</li><li>Data visualization.</li><li>Machine learning.</li></ul>
+<h5 id="f-olap"><a href="#f-olap" class="heading-anchor">#</a>f. OLAP</h5><p>Online Analytical Processing is a technology used to analyze multidimensional business data.</p>
+<h4 id="applications-5"><a href="#applications-5" class="heading-anchor">#</a>Applications</h4><ul>
+<li>Sales analysis.</li><li>Financial analysis.</li><li>Regional performance analysis.</li><li>Historical business comparisons.</li></ul>
+<h4 id="4-difference-between-bi-tools"><a href="#4-difference-between-bi-tools" class="heading-anchor">#</a>4. Difference Between BI Tools</h4><div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Tool</th>
+<th>Main purpose</th>
+</tr>
+</thead><tbody><tr>
+<td>Power BI</td>
+<td>Business reporting and dashboards</td>
+</tr>
+<tr>
+<td>Tableau</td>
+<td>Advanced data visualization</td>
+</tr>
+<tr>
+<td>Excel</td>
+<td>Spreadsheet-based data analysis</td>
+</tr>
+<tr>
+<td>SQL</td>
+<td>Database querying and management</td>
+</tr>
+<tr>
+<td>Python</td>
+<td>Advanced data analysis and automation</td>
+</tr>
+<tr>
+<td>OLAP</td>
+<td>Multidimensional data analysis</td>
+</tr>
+</tbody></table></div><h4 id="5-applications-of-bi-technologies-in-business"><a href="#5-applications-of-bi-technologies-in-business" class="heading-anchor">#</a>5. Applications of BI Technologies in Business</h4><ul>
+<li>Banking: Fraud detection and risk analysis.</li><li>Retail: Sales and inventory analysis.</li><li>Healthcare: Patient and hospital performance analysis.</li><li>Education: Student performance monitoring.</li><li>Hospitality: Revenue and customer analysis.</li></ul>
+<h4 id="6-conclusion"><a href="#6-conclusion" class="heading-anchor">#</a>6. Conclusion</h4><p>Business Intelligence plays a vital role in modern business organizations. Tools such as Power BI, Tableau, Excel, SQL and Python help organizations analyze data and generate useful insights. These technologies improve decision-making, productivity and overall business performance.</p>
+<h3 id="q-differentiate-between-business-intelligence-and-business-analytics-5-marks"><a href="#q-differentiate-between-business-intelligence-and-business-analytics-5-marks" class="heading-anchor">#</a>Q. Differentiate between Business Intelligence and Business Analytics. (5 Marks)</h3><p><strong>Answer:</strong></p>
+<p>Business Intelligence (BI) and Business Analytics (BA) are techniques used by organizations to analyze business data and support decision-making. However, they differ in their focus, purpose and techniques.</p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Basis</th>
+<th>Business Intelligence (BI)</th>
+<th>Business Analytics (BA)</th>
+</tr>
+</thead><tbody><tr>
+<td>1. Meaning</td>
+<td>BI is the process of collecting, analyzing and presenting business data.</td>
+<td>BA is the process of using analytical techniques to understand business performance and predict future outcomes.</td>
+</tr>
+<tr>
+<td>2. Focus</td>
+<td>Focuses mainly on what happened and what is happening.</td>
+<td>Focuses on why it happened and what may happen in the future.</td>
+</tr>
+<tr>
+<td>3. Purpose</td>
+<td>Helps managers monitor business performance and make informed decisions.</td>
+<td>Helps organizations identify opportunities and make future predictions.</td>
+</tr>
+<tr>
+<td>4. Techniques</td>
+<td>Uses reports, dashboards, data visualization and OLAP.</td>
+<td>Uses statistical analysis, data mining and predictive modeling.</td>
+</tr>
+<tr>
+<td>5. Data</td>
+<td>Mainly uses historical and current business data.</td>
+<td>Uses historical data and analytical models to identify patterns and predict outcomes.</td>
+</tr>
+<tr>
+<td>6. Example</td>
+<td>Showing the monthly sales report of a company.</td>
+<td>Predicting next month&#39;s sales based on previous sales data.</td>
+</tr>
+</tbody></table></div><h4 id="conclusion-4"><a href="#conclusion-4" class="heading-anchor">#</a>Conclusion</h4><p>Business Intelligence helps organizations understand past and present business performance, whereas Business Analytics helps explain patterns and predict future outcomes. Both are important for effective business decision-making.</p>
+<h3 id="q-explain-the-business-intelligence-bi-framework-with-a-suitable-diagram-10-marks"><a href="#q-explain-the-business-intelligence-bi-framework-with-a-suitable-diagram-10-marks" class="heading-anchor">#</a>Q. Explain the Business Intelligence (BI) Framework with a suitable diagram. (10 Marks)</h3><p><strong>Introduction</strong></p>
+<p>A Business Intelligence (BI) Framework is a structured system of processes, technologies and tools used to collect, store, process, analyze and present business data. It converts raw data into meaningful information that helps managers make effective business decisions.</p>
+<p><figure><img src="assets/unit-1-figure-2.png" alt="Q. Explain the Business Intelligence (BI) Framework with a suitable diagram. (10 Marks)"><figcaption>Q. Explain the Business Intelligence (BI) Framework with a suitable diagram. (10 Marks)</figcaption></figure></p>
+<p><strong>Components of the BI Framework</strong></p>
+<h4 id="1-data-sources"><a href="#1-data-sources" class="heading-anchor">#</a>1. Data Sources</h4><ul>
+<li>Data is collected from different internal and external sources.</li><li>Examples include databases, ERP systems, CRM systems, Excel files and websites.</li></ul>
+<h4 id="2-data-integration-etl"><a href="#2-data-integration-etl" class="heading-anchor">#</a>2. Data Integration (ETL)</h4><ul>
+<li>Data from different sources is collected and combined.</li><li>ETL stands for Extract, Transform and Load.</li><li>It helps clean and prepare data for storage and analysis.</li></ul>
+<h4 id="3-data-warehouse"><a href="#3-data-warehouse" class="heading-anchor">#</a>3. Data Warehouse</h4><ul>
+<li>A data warehouse is a central storage system that stores integrated and historical data.</li><li>It provides organized data for business analysis.</li></ul>
+<h4 id="4-data-analysis"><a href="#4-data-analysis" class="heading-anchor">#</a>4. Data Analysis</h4><ul>
+<li>Data is analyzed to identify patterns, trends and relationships.</li><li>Techniques such as OLAP and data mining are used.</li></ul>
+<h4 id="5-information-presentation"><a href="#5-information-presentation" class="heading-anchor">#</a>5. Information Presentation</h4><ul>
+<li>Analyzed information is presented through reports, charts, graphs and dashboards.</li><li>It makes complex information easier to understand.</li></ul>
+<h4 id="6-decision-making"><a href="#6-decision-making" class="heading-anchor">#</a>6. Decision-Making</h4><ul>
+<li>Managers use the analyzed information to make effective business decisions.</li><li>It supports planning, problem-solving and improving business performance.</li></ul>
+<p><strong>Importance of the BI Framework</strong></p>
+<ol>
+<li>Improves the quality of business decisions.</li><li>Helps identify business opportunities and trends.</li><li>Increases organizational efficiency.</li><li>Supports planning and forecasting.</li><li>Helps monitor overall business performance.</li></ol>
+<p><strong>Conclusion</strong></p>
+<p>The BI framework transforms raw business data into meaningful information through different processes. It helps organizations understand business performance, identify opportunities and make accurate and effective decisions.</p>
+<p>Here are the remaining Unit 1 questions arranged according to your examination model, with possible marks and exam-ready answers in simple English.</p>
+<h2 id="unit-1-supplementary-questions-and-answers"><a href="#unit-1-supplementary-questions-and-answers" class="heading-anchor">#</a>Unit 1 – Supplementary Questions and Answers</h2><h3 id="q1-differentiate-between-business-intelligence-and-business-analytics"><a href="#q1-differentiate-between-business-intelligence-and-business-analytics" class="heading-anchor">#</a>Q1. Differentiate between Business Intelligence and Business Analytics.</h3><p><em>Possible marks: 3/5</em></p>
+<p><strong>Answer:</strong></p>
+<p>Business Intelligence (BI) and Business Analytics (BA) are techniques used to analyze business data and support decision-making. However, they differ in their focus and purpose.</p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Basis</th>
+<th>Business Intelligence (BI)</th>
+<th>Business Analytics (BA)</th>
+</tr>
+</thead><tbody><tr>
+<td>Meaning</td>
+<td>BI collects, analyzes and presents business data.</td>
+<td>BA uses analytical techniques to understand and predict business outcomes.</td>
+</tr>
+<tr>
+<td>Focus</td>
+<td>Focuses on what happened and what is happening.</td>
+<td>Focuses on why it happened and what may happen next.</td>
+</tr>
+<tr>
+<td>Purpose</td>
+<td>Helps monitor business performance and make decisions.</td>
+<td>Helps predict future trends and improve strategies.</td>
+</tr>
+<tr>
+<td>Techniques</td>
+<td>Uses reports, dashboards and OLAP.</td>
+<td>Uses statistical analysis, data mining and predictive modeling.</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>Showing monthly sales reports.</td>
+<td>Predicting next month&#39;s sales.</td>
+</tr>
+</tbody></table></div><p>Conclusion: BI helps understand past and present performance, whereas BA helps explain patterns and predict future outcomes.</p>
+<h3 id="q2-explain-the-bi-framework-with-a-suitable-diagram"><a href="#q2-explain-the-bi-framework-with-a-suitable-diagram" class="heading-anchor">#</a>Q2. Explain the BI Framework with a suitable diagram.</h3><p><em>Possible marks: 5/10</em></p>
+<p><strong>Answer:</strong></p>
+<h4 id="introduction-1"><a href="#introduction-1" class="heading-anchor">#</a>Introduction</h4><p>A Business Intelligence (BI) framework is a structured system of processes, technologies and tools used to collect, store, process, analyze and present business data. It converts raw data into meaningful information for effective decision-making.</p>
+<h4 id="diagram-of-bi-framework"><a href="#diagram-of-bi-framework" class="heading-anchor">#</a>Diagram of BI Framework</h4><ul>
+<li><ol>
+<li>Data Sources — Databases, ERP, CRM, Excel and Websites</li></ol>
+</li><li><ol start="2">
+<li>Data Integration (ETL) — Extract, Transform and Load</li></ol>
+</li><li><ol start="3">
+<li>Data Warehouse — Stores organized and historical data</li></ol>
+</li><li><ol start="4">
+<li>Data Analysis — OLAP, Data Mining and Analysis</li></ol>
+</li><li><ol start="5">
+<li>Information Presentation — Reports, Dashboards, Charts and Graphs</li></ol>
+</li><li><ol start="6">
+<li>Decision-Making — Planning, Strategy and Business Improvement</li></ol>
+</li></ul>
+<h4 id="components-of-bi-framework"><a href="#components-of-bi-framework" class="heading-anchor">#</a>Components of BI Framework</h4><ol>
+<li><p>Data Sources: Data is collected from different sources such as databases, ERP, CRM, Excel files and websites.</p>
+</li><li><p>Data Integration: Data from different sources is collected and combined using ETL (Extract, Transform and Load). It also helps clean and prepare data.</p>
+</li><li><p>Data Warehouse: It is a central storage system that stores integrated and historical data for analysis.</p>
+</li><li><p>Data Analysis: Data is analyzed to identify patterns, trends and relationships using OLAP and data mining techniques.</p>
+</li><li><p>Information Presentation: Analyzed information is presented through reports, charts, graphs and dashboards.</p>
+</li><li><p>Decision-Making: Managers use the analyzed information to make effective business decisions and improve performance.</p>
+</li></ol>
+<h4 id="importance-of-bi-framework"><a href="#importance-of-bi-framework" class="heading-anchor">#</a>Importance of BI Framework</h4><ul>
+<li>Improves decision-making.</li><li>Identifies business opportunities.</li><li>Increases organizational efficiency.</li><li>Supports planning and forecasting.</li><li>Helps monitor business performance.</li></ul>
+<h4 id="conclusion-5"><a href="#conclusion-5" class="heading-anchor">#</a>Conclusion</h4><p>The BI framework converts raw data into meaningful information and helps organizations make accurate decisions and achieve business objectives.</p>
+<h3 id="q3-explain-the-different-types-of-business-intelligence-descriptive-diagnostic-predictive-and-prescriptive"><a href="#q3-explain-the-different-types-of-business-intelligence-descriptive-diagnostic-predictive-and-prescriptive" class="heading-anchor">#</a>Q3. Explain the different types of Business Intelligence (Descriptive, Diagnostic, Predictive and Prescriptive).</h3><p><em>Possible marks: 5</em></p>
+<p><strong>Answer:</strong></p>
+<p>Business Intelligence can be classified into four major types based on how organizations analyze data and make decisions.</p>
+<h4 id="1-descriptive-bi"><a href="#1-descriptive-bi" class="heading-anchor">#</a>1. Descriptive BI</h4><ul>
+<li>Explains what happened in the past.</li><li>Uses historical data, reports and dashboards.</li><li>Example: Preparing a monthly sales report.</li></ul>
+<h4 id="2-diagnostic-bi"><a href="#2-diagnostic-bi" class="heading-anchor">#</a>2. Diagnostic BI</h4><ul>
+<li>Explains why something happened.</li><li>Identifies the causes behind business problems.</li><li>Example: Finding the reasons for a decrease in sales.</li></ul>
+<h4 id="3-predictive-bi"><a href="#3-predictive-bi" class="heading-anchor">#</a>3. Predictive BI</h4><ul>
+<li>Predicts what may happen in the future.</li><li>Uses historical data, statistics and predictive models.</li><li>Example: Forecasting next month&#39;s sales.</li></ul>
+<h4 id="4-prescriptive-bi"><a href="#4-prescriptive-bi" class="heading-anchor">#</a>4. Prescriptive BI</h4><ul>
+<li>Suggests what actions should be taken.</li><li>Helps organizations choose the best possible decision.</li><li>Example: Recommending discounts to increase sales.</li></ul>
+<p><em>What is AI Analytics? Definition and Uses (2023) | Visier</em></p>
+<p><em>visier.com</em></p>
+<h4 id="conclusion-6"><a href="#conclusion-6" class="heading-anchor">#</a>Conclusion</h4><p>These four types help organizations understand past performance, identify problems, predict future outcomes and choose appropriate actions for better decision-making.</p>
+<h3 id="q4-differentiate-between-business-intelligence-and-traditional-information-systems"><a href="#q4-differentiate-between-business-intelligence-and-traditional-information-systems" class="heading-anchor">#</a>Q4. Differentiate between Business Intelligence and Traditional Information Systems.</h3><p><em>Possible marks: 3/5</em></p>
+<p><strong>Answer:</strong></p>
+<p>Business Intelligence (BI) is mainly used for data analysis and decision-making, whereas Traditional Information Systems are mainly used to manage daily business operations.</p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Basis</th>
+<th>Business Intelligence</th>
+<th>Traditional Information Systems</th>
+</tr>
+</thead><tbody><tr>
+<td>Purpose</td>
+<td>Supports analysis and decision-making.</td>
+<td>Supports daily business operations.</td>
+</tr>
+<tr>
+<td>Data</td>
+<td>Uses historical and current data from different sources.</td>
+<td>Mainly uses current operational data.</td>
+</tr>
+<tr>
+<td>Processing</td>
+<td>Focuses on analytical processing.</td>
+<td>Focuses on transaction processing.</td>
+</tr>
+<tr>
+<td>Users</td>
+<td>Mainly managers and decision-makers.</td>
+<td>Mainly operational employees.</td>
+</tr>
+<tr>
+<td>Output</td>
+<td>Provides reports, dashboards and trends.</td>
+<td>Provides transaction records and routine reports.</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>Analyzing yearly sales trends.</td>
+<td>Recording daily sales transactions.</td>
+</tr>
+</tbody></table></div><p>Conclusion: BI helps managers analyze business performance and make strategic decisions, whereas traditional information systems help employees perform routine business activities.</p>
+<h3 id="q5-explain-the-limitations-of-business-intelligence"><a href="#q5-explain-the-limitations-of-business-intelligence" class="heading-anchor">#</a>Q5. Explain the limitations of Business Intelligence.</h3><p><em>Possible marks: 5</em></p>
+<p><strong>Answer:</strong></p>
+<p>Although Business Intelligence provides many benefits to organizations, it also has some limitations.</p>
+<h4 id="1-high-implementation-cost"><a href="#1-high-implementation-cost" class="heading-anchor">#</a>1. High Implementation Cost</h4><ul>
+<li>BI tools, software and infrastructure can be expensive.</li><li>Small organizations may find it difficult to afford.</li></ul>
+<h4 id="2-data-quality-problems"><a href="#2-data-quality-problems" class="heading-anchor">#</a>2. Data Quality Problems</h4><ul>
+<li>Incorrect, incomplete or outdated data can produce misleading results.</li><li>Good-quality data is necessary for accurate analysis.</li></ul>
+<h4 id="3-requires-skilled-employees"><a href="#3-requires-skilled-employees" class="heading-anchor">#</a>3. Requires Skilled Employees</h4><ul>
+<li>Organizations need trained professionals to manage BI systems.</li><li>Employees must understand data analysis tools and technologies.</li></ul>
+<h4 id="4-data-security-risks"><a href="#4-data-security-risks" class="heading-anchor">#</a>4. Data Security Risks</h4><ul>
+<li>Business information may be exposed if proper security is not maintained.</li><li>Organizations need appropriate security measures.</li></ul>
+<h4 id="5-complex-implementation"><a href="#5-complex-implementation" class="heading-anchor">#</a>5. Complex Implementation</h4><ul>
+<li>Integrating data from different sources can be difficult.</li><li>Setting up and maintaining BI systems requires proper planning.</li></ul>
+<h4 id="6-time-consuming"><a href="#6-time-consuming" class="heading-anchor">#</a>6. Time-Consuming</h4><ul>
+<li>Collecting, cleaning and analyzing large amounts of data may take time.</li><li>Regular maintenance is also required.</li></ul>
+<h4 id="conclusion-7"><a href="#conclusion-7" class="heading-anchor">#</a>Conclusion</h4><p>Business Intelligence has some limitations related to cost, data quality, security and implementation. Organizations should manage these challenges properly to gain maximum benefits from BI.</p>
+<h2 id="unit-1-supplementary-question-coverage"><a href="#unit-1-supplementary-question-coverage" class="heading-anchor">#</a>Unit 1 – Supplementary question coverage</h2><div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Question</th>
+<th>Possible marks</th>
+<th>Preparation priority</th>
+</tr>
+</thead><tbody><tr>
+<td>BI vs Business Analytics</td>
+<td>3/5</td>
+<td>Important</td>
+</tr>
+<tr>
+<td>BI Framework with diagram</td>
+<td>5/10</td>
+<td>Very important</td>
+</tr>
+<tr>
+<td>Four types of BI</td>
+<td>5</td>
+<td>Important</td>
+</tr>
+<tr>
+<td>BI vs Traditional Information Systems</td>
+<td>3/5</td>
+<td>Important</td>
+</tr>
+<tr>
+<td>Limitations of BI</td>
+<td>5</td>
+<td>Important</td>
+</tr>
+</tbody></table></div><p><em>Exam preparation advice: Prepare the BI framework diagram carefully because it can be asked as a 5-mark or 10-mark question. For 3-mark answers, write at least three clear comparison points or explanations. For 5-mark answers, include an introduction, 5–6 points and a conclusion.</em></p>
 
         </div>
       </article>
