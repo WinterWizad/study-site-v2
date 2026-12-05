@@ -572,7 +572,16 @@ export function isExcludedHeading(headingText) {
   return /coverage map|self-test|sixty-second check|answer skeletons/i.test(headingText);
 }
 
-function makeConcept({ unit, subject, headingText, parts, sourceAnchor, audit, countAsSourceHeading = true }) {
+// A unit that has a converted study .docx renders the document on the unit
+// page and keeps the teaching notes on their own route. Quick Reels still
+// read the notes, so their source links must point at the notes page.
+export function unitSourcePage(unit, subject, rootDir) {
+  const docPath = path.join(rootDir, 'docs', subject.id, `unit-${unit.num}.md`);
+  if (fs.existsSync(docPath)) return `unit-${unit.num}-notes.html`;
+  return `unit-${unit.num}.html`;
+}
+
+function makeConcept({ unit, subject, headingText, parts, sourceAnchor, audit, countAsSourceHeading = true, sourcePage }) {
   const meaningful = meaningfulParts(parts);
   if (!meaningful.length) return null;
 
@@ -587,12 +596,12 @@ function makeConcept({ unit, subject, headingText, parts, sourceAnchor, audit, c
     title: headingText,
     speechTitle: cleanSpeech(headingText),
     sourceAnchor,
-    sourceUrl: `/${subject.id}/unit-${unit.num}.html#${sourceAnchor}`,
+    sourceUrl: `/${subject.id}/${sourcePage || `unit-${unit.num}.html`}#${sourceAnchor}`,
     parts: meaningful.map(part => ({ ...part, section: 'content' }))
   };
 }
 
-function makeQuestion({ unit, subject, headingText, questionInfo, questionOverride, answerParts, sourceAnchor, audit, manifestEntry = null }) {
+function makeQuestion({ unit, subject, headingText, questionInfo, questionOverride, answerParts, sourceAnchor, audit, manifestEntry = null, sourcePage }) {
   const questionText = manifestEntry?.displayQuestion || questionOverride?.text || questionInfo.questionText;
   const code = questionInfo.code;
   const marks = manifestEntry?.marks || questionOverride?.marks || questionInfo.marks;
@@ -617,7 +626,7 @@ function makeQuestion({ unit, subject, headingText, questionInfo, questionOverri
     questionText,
     speechTitle: cleanSpeech(questionText),
     sourceAnchor,
-    sourceUrl: `/${subject.id}/unit-${unit.num}.html#${sourceAnchor}`,
+    sourceUrl: `/${subject.id}/${sourcePage || `unit-${unit.num}.html`}#${sourceAnchor}`,
     parts
   };
 }
@@ -747,6 +756,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
   };
 
   for (const unit of units) {
+    const sourcePage = unitSourcePage(unit, subject, rootDir);
     const filePath = path.join(rootDir, subject.folder, unit.file);
     const originalMarkdown = fs.readFileSync(filePath, 'utf8');
     const markdown = repairMojibake(originalMarkdown);
@@ -802,7 +812,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
         questionOverride: null,
         answerParts: manifestAnswerParts(tokens, manifestEntry),
         sourceAnchor: sourceAnchorAt(headingIndex),
-        audit: unitAudit,
+        audit: unitAudit, sourcePage,
         manifestEntry
       });
 
@@ -835,7 +845,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
         headingText: 'Read this first',
         sourceAnchor: sourceAnchorAt(unitHeadingIndex),
         parts: introParts,
-        audit: unitAudit,
+        audit: unitAudit, sourcePage,
         countAsSourceHeading: false
       });
       if (intro) {
@@ -878,7 +888,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
               questionOverride: null,
               answerParts: childTokens.flatMap(token => tokenParts(token, 'answer')),
               sourceAnchor: sourceAnchorAt(child.index),
-              audit: unitAudit,
+              audit: unitAudit, sourcePage,
               manifestEntry
             });
 
@@ -908,7 +918,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
           headingText,
           sourceAnchor: sourceAnchorAt(index),
           parts: motionParts,
-          audit: unitAudit
+          audit: unitAudit, sourcePage
         });
         if (motion) unitEntries.push(motion);
         index = end;
@@ -931,7 +941,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
           headingText,
           sourceAnchor: sourceAnchorAt(index),
           parts: directParts,
-          audit: unitAudit
+          audit: unitAudit, sourcePage
         });
         if (concept) unitEntries.push(concept);
 
@@ -968,7 +978,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
             headingText: childText,
             sourceAnchor: sourceAnchorAt(child.index),
             parts: meaningfulParts(childTokens.flatMap(token => tokenParts(token, 'content'))),
-            audit: unitAudit
+            audit: unitAudit, sourcePage
           });
           if (concept) unitEntries.push(concept);
           addSectionManifestQuestions(childText, child.index);
@@ -988,7 +998,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
             headingText: childText,
             sourceAnchor: sourceAnchorAt(child.index),
             parts: meaningfulParts(childTokens.flatMap(token => tokenParts(token, 'content'))),
-            audit: unitAudit
+            audit: unitAudit, sourcePage
           });
           if (concept) unitEntries.push(concept);
           addSectionManifestQuestions(childText, child.index);
@@ -1003,7 +1013,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
           questionOverride: questionInfo.code.startsWith('D') ? questionOverride : null,
           answerParts: childTokens.flatMap(token => tokenParts(token, 'answer')),
           sourceAnchor: sourceAnchorAt(child.index),
-          audit: unitAudit,
+          audit: unitAudit, sourcePage,
           manifestEntry
         });
 
@@ -1057,7 +1067,7 @@ export function extractReelContent({ subject, units, rootDir, questionManifest =
     units: units.map(unit => ({
       num: unit.num,
       title: unit.title,
-      sourceUrl: `/${subject.id}/unit-${unit.num}.html`
+      sourceUrl: `/${subject.id}/${unitSourcePage(unit, subject, rootDir)}`
     })),
     entries,
     audit
