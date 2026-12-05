@@ -17,7 +17,7 @@
   <script src="https://cdn.jsdelivr.net/npm/@highlightjs/cdn-assets@11.9.0/highlight.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.0/dist/mermaid.min.js"></script>
 </head>
-<body class="unit-page" data-subject="bi">
+<body class="unit-page reading-page" data-subject="bi">
   <header class="site-header">
     <div class="header-content">
       <a href="../index.html" class="site-title">Worst Generation</a>
@@ -101,519 +101,289 @@
             <span class="subject-name">Business Intelligence</span>
           </div>
           <h1 class="unit-title">BI Tools and Technologies</h1>
-          
-          
-          <p class="exam-date">Exam: Sun, Dec 6, 2026 · <strong>1</strong> day</p>
+          <p class="unit-subtitle">12 Lecture Hours · Exam questions with answers</p>
+          <p class="unit-related"><a href="unit-5-notes.html">Detailed notes version</a></p>
+          <p class="exam-date">Exam: Sun, Dec 6, 2026 · <strong>0</strong> days</p>
         </header>
 
         
+      <nav class="unit-outline" aria-label="In this unit">
+        <h2 class="unit-outline-title">In this unit</h2>
+        <ol class="unit-outline-list">
+        <li>
+          <a href="#unit-5-bi-tools-and-technologies-12-lhs">UNIT 5: BI Tools and Technologies (12 LHs)</a>
+          <span class="unit-outline-count">10 questions</span>
+        </li>
+        <li>
+          <a href="#section-b-short-answer-questions-3-6">Section B: Short Answer Questions (3 × 6)</a>
+          <span class="unit-outline-count">6 questions</span>
+        </li>
+        <li>
+          <a href="#section-c-medium-answer-questions-5-4">Section C: Medium Answer Questions (5 × 4)</a>
+          <span class="unit-outline-count">4 questions</span>
+        </li>
+        <li>
+          <a href="#section-d-long-answer-questions-10-2">Section D: Long Answer Questions (10 × 2)</a>
+          <span class="unit-outline-count">2 questions</span>
+        </li>
+        </ol>
+      </nav>
 
-        <div class="markdown-body">
-          <h1 id="unit-5-bi-tools-and-technologies"><a href="#unit-5-bi-tools-and-technologies" class="heading-anchor">#</a>Unit 5 — BI Tools and Technologies</h1><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th></th>
-<th></th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Lecture hours</strong></td>
-<td>12 — largest unit in the syllabus</td>
-</tr>
-<tr>
-<td><strong>Marks in 2026 paper</strong></td>
-<td>10 — two 1-markers (A9 two BI tools, A10 OLAP limitation), one 3-marker (B5 OLAP vs SQL), one 5-marker (C4 BI vs traditional reporting)</td>
-</tr>
-<tr>
-<td><strong>Marks in model question</strong></td>
-<td>2 — A8 (one popular BI tool), A9 (OLAP purpose). Low in model, high in board paper — prepare for board paper</td>
-</tr>
-<tr>
-<td><strong>Difficulty</strong></td>
-<td>★★★☆☆ — tool names are free marks; OLAP operations and &quot;why BI is more powerful&quot; comparison are where marks are lost</td>
-</tr>
-<tr>
-<td><strong>Exam yield</strong></td>
-<td>🔴 high — 12 hours, 4 questions in 2026, OLAP appears in both official sources</td>
-</tr>
-<tr>
-<td><strong>Prerequisite</strong></td>
-<td>Unit 2 (star schema is what a cube is built from) · Unit 4 (dashboard is the BI tool&#39;s output)</td>
-</tr>
-<tr>
-<td><strong>Syllabus</strong></td>
-<td>Popular BI tools (Tableau, Power BI) · Hands-on experience with BI tools · Introduction to OLAP</td>
-</tr>
-</tbody></table></div><blockquote class="custom-blockquote"><p><strong>Read this first:</strong> This unit has two halves that behave very differently. The <strong>tool half</strong> (5.1–5.2) is name-and-compare — cheap marks, only place in the paper where you must produce proper nouns. The <strong>OLAP half</strong> (5.3–5.6) is conceptual and carries the real weight: it is where the paper asks for a <em>mechanism</em> (B5) and a <em>critique</em> (A10). Students memorise &quot;OLAP is multidimensional&quot; and then lose the 3-marker, because the 3-marker is about <strong>how it differs from a SQL query</strong>, not what the acronym means.</p>
-</blockquote><hr class="custom-hr"><h2 id="coverage-map"><a href="#coverage-map" class="heading-anchor">#</a>Coverage Map</h2><div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text">5.1 What a BI Tool Is 🎯 1-mark
-├── Definition: modelled data, non-programmer, interactive
-├── Stack position: sources → ETL → warehouse/cube → BI tool → decision
-├── 5 tool categories + examples
-└── Hands-on workflow: C-M-V-P-S (Connect, Model, Visualise, Publish, Schedule)
-
-5.2 Tableau vs Power BI 🎯 1-mark
-├── Vendor, deployment, modelling, strengths, weaknesses
-└── Fit argument: governance/integration vs exploration depth
-
-5.3 OLAP 🎯 1-mark / 🎯 3-mark
-├── Definition: multidimensional analysis, analytical counterpart to OLTP
-├── Cube: dimensions, hierarchies, measures, grain
-├── 5 operations: roll-up, drill-down, slice, dice, pivot
-└── Storage: MOLAP, ROLAP, HOLAP
-
-5.4 OLAP vs Traditional SQL Query 🎯 3-mark
-├── Core distinction: exploration vs fetch
-├── Aggregation: pre-computed vs on-demand
-├── Dimensions: hierarchies vs columns
-└── Mechanism: cost moved from query time to load time
-
-5.5 OLAP Limitations 🎯 1-mark
-├── Design-bound, stale, load cost, no discovery
-└── Mining covers what OLAP cannot
-
-5.6 BI Tools vs Traditional Reporting 🎯 5-mark
-├── Comparison: change cost, interaction, data model, latency, reach, governance
-└── 4 reasons BI is more powerful: semantic layer, self-service, interactivity, one model many outputs</code></pre></div><hr class="custom-hr"><h2 id="5-1-what-a-bi-tool-is-and-the-landscape-1-mark"><a href="#5-1-what-a-bi-tool-is-and-the-landscape-1-mark" class="heading-anchor">#</a>5.1 What a BI Tool Is, and the Landscape 🎯 1-mark</h2><blockquote class="custom-blockquote"><p><strong>A BI tool is software that sits on top of modelled data — usually a warehouse or cube — and lets a non-programmer explore, aggregate and visualise it interactively, without writing SQL.</strong></p>
-</blockquote><p>Everything else in this unit follows from that sentence. Three clauses carry it: <strong>modelled data</strong> (the tool assumes a clean star schema, not raw tables), <strong>non-programmer</strong> (that is why it exists — analysts, managers), <strong>interactively</strong> (that is what separates it from a printed report).</p>
-<h3 id="where-it-sits-in-the-stack"><a href="#where-it-sits-in-the-stack" class="heading-anchor">#</a>Where It Sits in the Stack</h3><div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text">SOURCES → ETL → WAREHOUSE / CUBE → [ BI TOOL ] → DECISION
-                        (Unit 2)      (this unit)    (Unit 6)
-                                              │
-                                      connect → model → visualise
-                                      → publish → schedule</code></pre></div><h3 id="the-five-tool-categories-name-the-category-then-an-example"><a href="#the-five-tool-categories-name-the-category-then-an-example" class="heading-anchor">#</a>The Five Tool Categories (Name the Category, Then an Example)</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Category</th>
-<th>What it is for</th>
-<th>Examples</th>
-<th>Exam value</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>BI &amp; analytics platforms</strong></td>
-<td>self-service analysis and dashboards over a warehouse</td>
-<td><strong>Power BI</strong>, <strong>Tableau</strong>, Qlik Sense, Looker, Spotfire</td>
-<td>🔴 the two the syllabus names</td>
-</tr>
-<tr>
-<td><strong>Enterprise reporting tools</strong></td>
-<td>pixel-perfect, scheduled, paginated reports (invoices, statutory returns)</td>
-<td>SSRS, Crystal Reports, JasperReports</td>
-<td>🟡 the &quot;traditional&quot; side of C4</td>
-</tr>
-<tr>
-<td><strong>OLAP / cube engines</strong></td>
-<td>pre-computed multidimensional stores that BI tools query</td>
-<td>SSAS (Tabular/Multidimensional), Oracle Essbase, Mondrian</td>
-<td>🔴 §5.3 builds on this</td>
-</tr>
-<tr>
-<td><strong>Cloud-native BI</strong></td>
-<td>same analysis, no server to run</td>
-<td>Amazon QuickSight, Power BI Service, Looker, Looker Studio</td>
-<td>🟡 cheap example in an answer</td>
-</tr>
-<tr>
-<td><strong>Open-source BI</strong></td>
-<td>low-cost self-service</td>
-<td>Apache Superset, Metabase, Redash</td>
-<td>🟢 one line if asked for alternatives</td>
-</tr>
-<tr>
-<td><strong>Embedded analytics</strong></td>
-<td>dashboards inside another product</td>
-<td>Power BI Embedded, Tableau Embedded</td>
-<td>🟢 recognise the term</td>
-</tr>
-</tbody></table></div><p>⚠ <strong>Trap:</strong> The 1-marker says <em>&quot;List any two BI tools&quot;</em>. &quot;Excel&quot; and &quot;SQL&quot; are not BI tools in this context — Excel is a spreadsheet and SQL is a language. Microsoft Power BI and Tableau are the safe two, every time.</p>
-<h3 id="the-hands-on-workflow-the-quot-hands-on-experience-quot-syllabus-bullet-as-five-steps"><a href="#the-hands-on-workflow-the-quot-hands-on-experience-quot-syllabus-bullet-as-five-steps" class="heading-anchor">#</a>The Hands-On Workflow — The &quot;Hands-On Experience&quot; Syllabus Bullet, As Five Steps</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Step</th>
-<th>What actually happens</th>
-<th>Why the examiner cares</th>
-</tr>
-</thead><tbody><tr>
-<td>1 <strong>Connect</strong></td>
-<td>point the tool at the warehouse/cube/file; choose import (in-memory) or direct query (live)</td>
-<td>import is fast, direct query is fresh — the classic trade-off</td>
-</tr>
-<tr>
-<td>2 <strong>Model</strong></td>
-<td>define relationships (fact → dimensions), create measures and calculated columns</td>
-<td>this is where the star schema from Unit 2 pays off</td>
-</tr>
-<tr>
-<td>3 <strong>Visualise</strong></td>
-<td>drag fields onto a canvas; the tool generates the chart, you choose the type</td>
-<td>Unit 4&#39;s principles apply here, not different ones</td>
-</tr>
-<tr>
-<td>4 <strong>Publish / share</strong></td>
-<td>publish to a workspace or server; set row-level security and permissions</td>
-<td>separates a personal workbook from a governed asset</td>
-</tr>
-<tr>
-<td>5 <strong>Schedule / refresh / govern</strong></td>
-<td>refresh cadence, usage monitoring, certified datasets</td>
-<td>the difference between a demo and a BI implementation (Unit 6)</td>
-</tr>
-</tbody></table></div><p>🧠 <strong>Memory hook: C-M-V-P-S</strong> — <em>Connect, Model, Visualise, Publish, Schedule.</em> Five steps, and they map onto the five clauses of the definition.</p>
-<p>🎯 <strong>Exam hook:</strong> A9 asks for two BI tools. Power BI and Tableau — six words, full mark.</p>
-<hr class="custom-hr"><h3 id="a9-quot-list-any-two-bi-tools-quot-1-1-mark"><a href="#a9-quot-list-any-two-bi-tools-quot-1-1-mark" class="heading-anchor">#</a>A9 · &quot;List any two BI tools.&quot; [1] 🎯 1-mark</h3><blockquote class="custom-blockquote"><p>Microsoft Power BI and Tableau.</p>
-</blockquote><p><em>(6 words. The question says list — do not explain, do not compare. Two proper nouns, then stop.)</em></p>
-<h3 id="a8-model-question-quot-give-one-popular-bi-tool-quot-1-1-mark"><a href="#a8-model-question-quot-give-one-popular-bi-tool-quot-1-1-mark" class="heading-anchor">#</a>A8 · Model Question — &quot;Give one popular BI tool.&quot; [1] 🎯 1-mark</h3><blockquote class="custom-blockquote"><p>Microsoft Power BI.</p>
-</blockquote><p><em>(3 words. &quot;One&quot; means one. Naming three risks looking like you did not read the question.)</em></p>
-<hr class="custom-hr"><h2 id="5-2-tableau-and-power-bi-the-comparison-worth-having-ready-1-mark"><a href="#5-2-tableau-and-power-bi-the-comparison-worth-having-ready-1-mark" class="heading-anchor">#</a>5.2 Tableau and Power BI — The Comparison Worth Having Ready 🎯 1-mark</h2><p>The syllabus names exactly these two, so a comparison question is always possible, and either one is an acceptable answer to &quot;give one popular BI tool&quot;.</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th></th>
-<th><strong>Microsoft Power BI</strong></th>
-<th><strong>Tableau</strong></th>
-</tr>
-</thead><tbody><tr>
-<td>Vendor / lineage</td>
-<td>Microsoft; launched 2015, built on Power Query + Power Pivot</td>
-<td>Tableau Software; owned by Salesforce since 2019</td>
-</tr>
-<tr>
-<td>Deployment</td>
-<td>desktop authoring + cloud service (SaaS) or on-premises report server</td>
-<td>desktop authoring + Tableau Server / Tableau Cloud</td>
-</tr>
-<tr>
-<td>Data modelling</td>
-<td>Power Query (ETL-lite) + a tabular model; <strong>DAX</strong> for measures</td>
-<td>connects live or extracts; lighter modelling, stronger on visual exploration</td>
-</tr>
-<tr>
-<td>Signature strength</td>
-<td>cheap, ubiquitous, tight integration with Excel, Teams and Azure; strong governance</td>
-<td>best-in-class visual exploration and dashboard interactivity; <strong>VizQL</strong></td>
-</tr>
-<tr>
-<td>Weakness</td>
-<td>DAX has a steep learning curve; heavy models need capacity planning</td>
-<td>cost per seat; less natural as an enterprise ETL/modelling layer</td>
-</tr>
-<tr>
-<td>Best fit</td>
-<td>an organisation already on Microsoft 365</td>
-<td>an analytics team that lives in the visuals</td>
-</tr>
-<tr>
-<td>One-line verdict for the exam</td>
-<td><em>the default enterprise choice where Microsoft is already the platform</em></td>
-<td><em>the default choice where visual exploration is the product</em></td>
-</tr>
-</tbody></table></div><p>⚠ <strong>Do not write</strong> &quot;Power BI is better because it is cheaper&quot; as your comparison. Cost is a purchasing criterion, not an analytical one; the mark is for <strong>fit</strong> — governance and integration versus exploration depth.</p>
-<p>🇳🇵 <strong>Nepal anchor:</strong> The pattern visible in Nepali banks, insurers, telecoms and universities is a warehouse or data mart plus <strong>Power BI</strong>, because licences come bundled with the Microsoft estate (Windows, SQL Server, Microsoft 365) already installed. Tableau tends to appear where a dedicated analytics team exists and the deliverable is public-facing or executive visual storytelling. That is a pattern of <em>fit</em>, not a claim about any named institution&#39;s procurement.</p>
-<hr class="custom-hr"><h2 id="5-3-olap-what-it-is-what-it-is-for-and-how-it-works-1-mark-3-mark"><a href="#5-3-olap-what-it-is-what-it-is-for-and-how-it-works-1-mark-3-mark" class="heading-anchor">#</a>5.3 OLAP — What It Is, What It Is For, and How It Works 🎯 1-mark / 🎯 3-mark</h2><blockquote class="custom-blockquote"><p><strong>OLAP (Online Analytical Processing) is the multidimensional analysis of warehouse data: it lets a user summarise, slice and drill through measures along business dimensions, interactively and at speed, instead of writing a new query for every question.</strong></p>
-</blockquote><p>The term was introduced by <strong>E. F. Codd in 1993</strong> as the analytical counterpart to OLTP. That one sentence — <em>the analytical counterpart to OLTP</em> — explains everything below.</p>
-<h3 id="what-olap-is-used-for-model-question-a9-1-mark-1-mark"><a href="#what-olap-is-used-for-model-question-a9-1-mark-1-mark" class="heading-anchor">#</a>What OLAP Is Used For (Model Question A9, 1 Mark) 🎯 1-mark</h3><blockquote class="custom-blockquote"><p>OLAP is used for fast, interactive multidimensional analysis: summarising measures such as sales across dimensions such as time, product and region, and drilling from total to detail.</p>
-</blockquote><p><em>(27 words. The point the examiner wants: <strong>aggregation along business dimensions, interactively</strong>. Not &quot;storing data&quot;, not &quot;reporting&quot;, not &quot;mining&quot;.)</em></p>
-<p>🎯 <strong>Exam hook:</strong> Model question A9 asks &quot;What is OLAP used for?&quot; — this is the answer.</p>
-<h3 id="the-cube-the-mental-model"><a href="#the-cube-the-mental-model" class="heading-anchor">#</a>The Cube — The Mental Model</h3><p>A star schema is a set of tables; a <strong>cube</strong> is the same data reorganised so every combination of dimension values has a pre-computed measure.</p>
-<div class="code-block"><div class="code-header"><span class="code-lang">text</span><button class="copy-btn" onclick="copyCode(this)">Copy</button></div><pre><code class="language-text">              PRODUCT
-                ▲
-       (Laptop) │
-                │
-                │        ┌──────────────┐
-                │        │   MEASURE    │
-                │        │  Sales = 4.2M│
-   TIME ◄───────┼───────►│  Units = 1.9k│
-  (2026-Q3)     │        │  Margin = 31%│
-                │        └──────────────┘
-                │
-                ▼
-              REGION (Kathmandu)
-
-  Three dimensions + one or more measures = a cube.
-  Add a fourth dimension and it is a hypercube — the maths
-  is the same, the picture stops being drawable.</code></pre></div><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Term</th>
-<th>Meaning</th>
-<th>Example</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Dimension</strong></td>
-<td>an axis you analyse <em>by</em></td>
-<td>time, product, region, channel, customer segment</td>
-</tr>
-<tr>
-<td><strong>Hierarchy</strong></td>
-<td>levels inside a dimension</td>
-<td>Year → Quarter → Month → Day; Country → Province → City</td>
-</tr>
-<tr>
-<td><strong>Measure</strong></td>
-<td>the number you aggregate</td>
-<td>revenue, units sold, margin, headcount</td>
-</tr>
-<tr>
-<td><strong>Cube</strong></td>
-<td>dimensions × measures, pre-aggregated</td>
-<td>the object the BI tool queries</td>
-</tr>
-<tr>
-<td><strong>Grain</strong></td>
-<td>the finest level stored</td>
-<td>one row per order line per day</td>
-</tr>
-</tbody></table></div><h3 id="the-five-operations-the-ones-to-name-in-a-3-or-5-marker"><a href="#the-five-operations-the-ones-to-name-in-a-3-or-5-marker" class="heading-anchor">#</a>The Five Operations — The Ones to Name in a 3- or 5-Marker</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Operation</th>
-<th>What it does</th>
-<th>Concrete example</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Roll-up</strong> (drill-up)</td>
-<td>aggregate to a coarser level of a hierarchy</td>
-<td>monthly sales → quarterly sales → annual sales</td>
-</tr>
-<tr>
-<td><strong>Drill-down</strong></td>
-<td>move to a finer level</td>
-<td>annual → quarter → month → the individual invoice</td>
-</tr>
-<tr>
-<td><strong>Slice</strong></td>
-<td>fix <strong>one</strong> dimension, view the rest</td>
-<td>sales in 2026 only</td>
-</tr>
-<tr>
-<td><strong>Dice</strong></td>
-<td>fix <strong>two or more</strong> dimensions — a sub-cube</td>
-<td>2026 × Bagmati × laptops</td>
-</tr>
-<tr>
-<td><strong>Pivot</strong> (rotate)</td>
-<td>swap the axes to see the same numbers from another angle</td>
-<td>products as rows → products as columns</td>
-</tr>
-</tbody></table></div><p>⚠ The examinable difference is <strong>slice vs dice</strong>: slice fixes <em>one</em> dimension, dice fixes <em>two or more</em>. Writing them as synonyms is the most common OLAP error in scripts.</p>
-<h3 id="three-storage-architectures-one-line-each"><a href="#three-storage-architectures-one-line-each" class="heading-anchor">#</a>Three Storage Architectures — One Line Each</h3><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Type</th>
-<th>How it stores</th>
-<th>Speed / freshness trade-off</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>MOLAP</strong></td>
-<td>pre-computed, compressed cube on disk (SSAS Multidimensional, Essbase)</td>
-<td>fastest queries; slow load, storage-hungry, stale until processed</td>
-</tr>
-<tr>
-<td><strong>ROLAP</strong></td>
-<td>no cube — SQL rewritten against the relational star schema (Mondrian)</td>
-<td>always current, scales to huge data; slower aggregation</td>
-</tr>
-<tr>
-<td><strong>HOLAP</strong></td>
-<td>aggregates in the cube, detail left in the relational store</td>
-<td>compromise: fast summaries, detail on demand</td>
-</tr>
-</tbody></table></div><hr class="custom-hr"><h2 id="5-4-olap-versus-a-traditional-database-query-b5-3-mark"><a href="#5-4-olap-versus-a-traditional-database-query-b5-3-mark" class="heading-anchor">#</a>5.4 OLAP Versus a Traditional Database Query — B5 🎯 3-mark</h2><p>The 2026 paper asked: <em>&quot;How does OLAP differ from traditional database queries in terms of analysis capabilities?&quot;</em> Note the phrase <strong>analysis capabilities</strong> — the marks are for what you can <em>do</em>, not for storage.</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th></th>
-<th><strong>Traditional SQL query</strong> (OLTP database)</th>
-<th><strong>OLAP</strong></th>
-</tr>
-</thead><tbody><tr>
-<td>Question shape</td>
-<td>&quot;fetch these rows&quot; — one question, one query</td>
-<td>&quot;let me explore&quot; — many questions from one view</td>
-</tr>
-<tr>
-<td>Aggregation</td>
-<td>you write <code>GROUP BY</code>; the database computes it on demand</td>
-<td>aggregates are pre-computed; the answer is a lookup</td>
-</tr>
-<tr>
-<td>Dimensions</td>
-<td>columns in a table, no concept of a hierarchy</td>
-<td>first-class dimensions with hierarchies, so roll-up/drill-down are one click</td>
-</tr>
-<tr>
-<td>Operations available</td>
-<td>select, join, group, sort</td>
-<td>roll-up, drill-down, slice, dice, pivot</td>
-</tr>
-<tr>
-<td>Response time</td>
-<td>degrades as history and joins grow</td>
-<td>stable and fast, because the work was done at load time</td>
-</tr>
-<tr>
-<td>User</td>
-<td>developer or analyst who writes SQL</td>
-<td>manager or analyst who does not</td>
-</tr>
-<tr>
-<td>Result</td>
-<td>a result set</td>
-<td>an interactive view that can be re-cut without a new query</td>
-</tr>
-<tr>
-<td>Data currency</td>
-<td>live, current</td>
-<td>as of the last cube process / refresh</td>
-</tr>
-<tr>
-<td>Optimised for</td>
-<td><strong>transactions</strong> — many small reads and writes</td>
-<td><strong>analysis</strong> — few large reads over history</td>
-</tr>
-</tbody></table></div><p><strong>The mechanism to state explicitly</strong> (this is the mark most scripts miss): OLAP is fast <em>because the aggregation happens at load time, not at query time</em>, and because dimensions are indexed and pre-joined. A traditional query re-does the work on every execution; a cube does it once.</p>
-<p>⚠ <strong>Honest nuance, worth one line:</strong> the boundary has blurred. A modern columnar warehouse (Redshift, BigQuery, Snowflake) with materialised views answers many &quot;OLAP-style&quot; questions quickly without a cube. Say this only if the question invites evaluation — in a 3-marker it costs time.</p>
-<hr class="custom-hr"><h3 id="a9-model-question-quot-what-is-olap-used-for-quot-1-1-mark"><a href="#a9-model-question-quot-what-is-olap-used-for-quot-1-1-mark" class="heading-anchor">#</a>A9 · Model Question — &quot;What is OLAP used for?&quot; [1] 🎯 1-mark</h3><blockquote class="custom-blockquote"><p>For fast, interactive multidimensional analysis: summarising measures such as sales across dimensions such as time, product and region, and drilling from a total down to the detail behind it.</p>
-</blockquote><p><em>(29 words. Aggregation + dimensions + drilling — the three things the marker looks for.)</em></p>
-<hr class="custom-hr"><h3 id="b5-quot-how-does-olap-differ-from-traditional-database-queries-in-terms-of-analysis-capabilities-quot-3-3-mark"><a href="#b5-quot-how-does-olap-differ-from-traditional-database-queries-in-terms-of-analysis-capabilities-quot-3-3-mark" class="heading-anchor">#</a>B5 · &quot;How does OLAP differ from traditional database queries in terms of analysis capabilities?&quot; [3] 🎯 3-mark</h3><blockquote class="custom-blockquote"><p><em>Shape: the core distinction, then three named differences, then the mechanism that explains the speed. ~110 words.</em></p>
-</blockquote><blockquote class="custom-blockquote"><p>A traditional query fetches rows for one question already written in SQL; OLAP supports exploration, so the user re-cuts one view without writing new queries. Three differences follow. <strong>Aggregation:</strong> SQL computes <code>GROUP BY</code> results on every execution, while a cube&#39;s aggregates are pre-computed at load time. <strong>Dimensions:</strong> a relational table has columns, whereas OLAP has dimensions with hierarchies, so roll-up, drill-down, slice, dice and pivot need no new query. <strong>Time and users:</strong> SQL performance degrades as history and joins grow, and it needs a developer; OLAP stays fast because the work was done at load time, and it is used directly by managers. That is why OLAP is fast — the cost moved from query time to load time.</p>
-</blockquote><hr class="custom-hr"><h2 id="5-5-the-limitations-of-olap-a10-1-mark"><a href="#5-5-the-limitations-of-olap-a10-1-mark" class="heading-anchor">#</a>5.5 The Limitations of OLAP — A10 🎯 1-mark</h2><p>The 1-mark answer:</p>
-<blockquote class="custom-blockquote"><p>OLAP answers only the questions the cube was designed for: it is limited to modelled dimensions and pre-aggregated history, so it goes stale between refreshes and cannot discover unknown patterns.</p>
-</blockquote><p><em>(30 words. Cut &quot;and pre-aggregated history&quot; to land at 26 if the paper&#39;s 1-markers are tight.)</em></p>
-<p>The four limitations worth knowing, in case a 3- or 5-marker appears:</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Limitation</th>
-<th>Why it matters</th>
-<th>Business consequence</th>
-</tr>
-</thead><tbody><tr>
-<td><strong>Design-bound</strong></td>
-<td>only dimensions and measures in the cube are analysable; a new question needs a schema change</td>
-<td>the question you did not anticipate costs weeks, not minutes</td>
-</tr>
-<tr>
-<td><strong>Staleness</strong></td>
-<td>pre-aggregation means the cube is as fresh as its last process</td>
-<td>a decision made at 9 a.m. on yesterday&#39;s numbers</td>
-</tr>
-<tr>
-<td><strong>Load cost and volume</strong></td>
-<td>processing time and storage grow with dimensions and history; sparse cubes waste space</td>
-<td>overnight windows get missed as data grows</td>
-</tr>
-<tr>
-<td><strong>No discovery</strong></td>
-<td>OLAP confirms and cuts known structure; it does not find unknown patterns</td>
-<td>churn drivers and basket affinities need <strong>data mining</strong> (Unit 3), not OLAP</td>
-</tr>
-</tbody></table></div><p>⚠ <strong>The distinction the examiner is testing:</strong> <em>OLAP answers the question you already know how to ask; data mining finds the question you did not know to ask.</em> If a 5-marker asks you to evaluate OLAP, that sentence is the conclusion.</p>
-<hr class="custom-hr"><h3 id="a10-quot-what-is-the-limitation-of-olap-quot-1-1-mark"><a href="#a10-quot-what-is-the-limitation-of-olap-quot-1-1-mark" class="heading-anchor">#</a>A10 · &quot;What is the limitation of OLAP?&quot; [1] 🎯 1-mark</h3><blockquote class="custom-blockquote"><p>OLAP answers only the questions the cube was designed for: it is limited to modelled dimensions and pre-aggregated history, so it goes stale between refreshes and cannot discover unknown patterns.</p>
-</blockquote><p><em>(30 words — delete &quot;and pre-aggregated history&quot; to land at 26.)</em></p>
-<hr class="custom-hr"><h2 id="5-6-bi-tools-versus-traditional-reporting-tools-c4-5-mark"><a href="#5-6-bi-tools-versus-traditional-reporting-tools-c4-5-mark" class="heading-anchor">#</a>5.6 BI Tools Versus Traditional Reporting Tools — C4 🎯 5-mark</h2><p>The 2026 5-marker: <em>&quot;Compare Business Intelligence tools with traditional reporting tools. What makes BI more powerful? Explain.&quot;</em> Two halves — compare, then justify.</p>
-<div class="table-wrapper"><table class="data-table"><thead><tr>
-<th></th>
-<th><strong>Traditional reporting</strong> (SSRS, Crystal, printed packs)</th>
-<th><strong>BI tools</strong> (Power BI, Tableau)</th>
-</tr>
-</thead><tbody><tr>
-<td>Output</td>
-<td>fixed, paginated report — the same layout every time</td>
-<td>interactive dashboard the reader re-cuts</td>
-</tr>
-<tr>
-<td>Who defines the question</td>
-<td>the IT/reporting team, in advance</td>
-<td>the business user, at the moment of need</td>
-</tr>
-<tr>
-<td>Data model</td>
-<td>one report, one query, often one source</td>
-<td>one governed semantic model shared by many reports</td>
-</tr>
-<tr>
-<td>Change cost</td>
-<td>a new requirement means a new report build</td>
-<td>a new filter, or a new visual, in minutes</td>
-</tr>
-<tr>
-<td>Interaction</td>
-<td>none — read-only</td>
-<td>drill-down, filter, cross-highlight, what-if</td>
-</tr>
-<tr>
-<td>Latency</td>
-<td>scheduled batch, often monthly</td>
-<td>scheduled refresh, often daily or hourly</td>
-</tr>
-<tr>
-<td>Reach</td>
-<td>email, print, PDF</td>
-<td>web, mobile, embedded, alerts</td>
-</tr>
-<tr>
-<td>Governance risk</td>
-<td>low — few artefacts, tightly controlled</td>
-<td>higher — needs certified datasets and row-level security, or it becomes &quot;spreadsheet sprawl with nicer charts&quot;</td>
-</tr>
-</tbody></table></div><p><strong>What makes BI more powerful — the four reasons to write:</strong></p>
+        <div class="markdown-body doc-body">
+          <h2 id="unit-5-bi-tools-and-technologies-12-lhs"><a href="#unit-5-bi-tools-and-technologies-12-lhs" class="heading-anchor">#</a>UNIT 5: BI Tools and Technologies (12 LHs)</h2><h3 id="q1-what-is-a-bi-tool"><a href="#q1-what-is-a-bi-tool" class="heading-anchor">#</a>Q1. What is a BI Tool?</h3><p>A BI Tool is software used to collect, analyze, process, and visualize business data to support effective decision-making.</p>
+<h3 id="q2-define-tableau"><a href="#q2-define-tableau" class="heading-anchor">#</a>Q2. Define Tableau.</h3><p>Tableau is a Business Intelligence and Data Visualization tool used to analyze data and create interactive charts, reports, and dashboards.</p>
+<h3 id="q3-what-is-microsoft-power-bi"><a href="#q3-what-is-microsoft-power-bi" class="heading-anchor">#</a>Q3. What is Microsoft Power BI?</h3><p>Microsoft Power BI is a BI tool developed by Microsoft that helps users connect, analyze, and visualize data through interactive reports and dashboards.</p>
+<h3 id="q4-what-is-olap"><a href="#q4-what-is-olap" class="heading-anchor">#</a>Q4. What is OLAP?</h3><p>OLAP (Online Analytical Processing) is a technology used to analyze large amounts of multidimensional data from different perspectives for decision-making.</p>
+<h3 id="q5-what-is-a-data-cube"><a href="#q5-what-is-a-data-cube" class="heading-anchor">#</a>Q5. What is a Data Cube?</h3><p>A Data Cube is a multidimensional data structure used in OLAP to organize and analyze data across dimensions such as time, product, and location.</p>
+<h3 id="q6-what-is-a-bi-report"><a href="#q6-what-is-a-bi-report" class="heading-anchor">#</a>Q6. What is a BI Report?</h3><p>A BI Report is a structured presentation of analyzed business data using tables, charts, graphs, and other visual elements.</p>
+<h3 id="q7-what-is-data-modeling-in-power-bi"><a href="#q7-what-is-data-modeling-in-power-bi" class="heading-anchor">#</a>Q7. What is Data Modeling in Power BI?</h3><p>Data Modeling in Power BI is the process of organizing and connecting different datasets through relationships to support effective data analysis and reporting.</p>
+<h3 id="q8-what-is-dax"><a href="#q8-what-is-dax" class="heading-anchor">#</a>Q8. What is DAX?</h3><p>DAX (Data Analysis Expressions) is a formula language used in Power BI to create calculations, measures, and calculated columns.</p>
+<h3 id="q9-what-is-drill-down-in-olap"><a href="#q9-what-is-drill-down-in-olap" class="heading-anchor">#</a>Q9. What is Drill-Down in OLAP?</h3><p>Drill-Down is an OLAP operation that allows users to move from summarized data to more detailed information.</p>
+<h3 id="q10-what-is-etl-in-bi"><a href="#q10-what-is-etl-in-bi" class="heading-anchor">#</a>Q10. What is ETL in BI?</h3><p>ETL stands for Extract, Transform, and Load. It is a process of collecting data from different sources, transforming it into a suitable format, and loading it into a target system.</p>
+<h2 id="section-b-short-answer-questions-3-6"><a href="#section-b-short-answer-questions-3-6" class="heading-anchor">#</a>Section B: Short Answer Questions (3 × 6)</h2><p><em>As required, each answer contains at least five explained points.</em></p>
+<h3 id="q11-explain-the-major-features-of-business-intelligence-tools"><a href="#q11-explain-the-major-features-of-business-intelligence-tools" class="heading-anchor">#</a>Q11. Explain the major features of Business Intelligence tools.</h3><p>Business Intelligence tools provide different features to analyze business data and support decision-making.</p>
 <ol>
-<li><strong>A semantic layer, defined once.</strong> Measures such as &quot;active customer&quot; or &quot;gross margin&quot; are defined in the model, so every report on it agrees. In traditional reporting, each report re-implements the calculation, and the definitions drift. (This is also why §5.1&#39;s definition insisted on <strong>modelled data</strong> and a <strong>non-programmer</strong>: the semantic layer is what lets the manager explore without SQL.)</li><li><strong>Self-service.</strong> The business user answers the next question without raising a ticket — which removes the reporting backlog that is the real cost of traditional reporting.</li><li><strong>Interactivity converts a number into an investigation.</strong> Drill-down from a bad month to the branch, product and invoice that caused it, inside one screen.</li><li><strong>One model, many outputs.</strong> The same certified dataset serves a dashboard, an alert, a mobile view and an embedded page — plus machine-learning and forecasting features that a paginated report cannot hold.</li></ol>
-<p>⚠ <strong>The balanced close, worth a mark:</strong> Traditional reporting is not obsolete. Statutory returns, invoices and regulator submissions need a <strong>fixed, auditable layout</strong> — exactly what a paginated tool does better. The professional answer is <em>both</em>: BI for exploration, paginated reporting for the record.</p>
-<hr class="custom-hr"><h3 id="c4-quot-compare-business-intelligence-tools-with-traditional-reporting-tools-what-makes-bi-more-powerful-explain-quot-5-5-mark"><a href="#c4-quot-compare-business-intelligence-tools-with-traditional-reporting-tools-what-makes-bi-more-powerful-explain-quot-5-5-mark" class="heading-anchor">#</a>C4 · &quot;Compare Business Intelligence tools with traditional reporting tools. What makes BI more powerful? Explain.&quot; [5] 🎯 5-mark</h3><blockquote class="custom-blockquote"><p><em>Shape: what each is → four comparison dimensions → four reasons BI is more powerful → one balanced caveat. ~230 words.</em></p>
-</blockquote><blockquote class="custom-blockquote"><p>Traditional reporting tools (SSRS, Crystal Reports) produce <strong>fixed, paginated outputs</strong>: the reporting team defines the question in advance, the layout is identical every run, and the reader consumes it. BI tools (Power BI, Tableau) sit on a <strong>governed semantic model</strong> and produce an <strong>interactive view</strong> the business user re-cuts.</p>
-<p><strong>Compare.</strong> <em>Change cost:</em> a new requirement means a new report build in traditional reporting, versus a filter or a new visual in minutes. <em>Interaction:</em> traditional output is read-only; BI supports drill-down, filtering and cross-highlighting. <em>Data model:</em> each traditional report embeds its own query and calculations, while many BI reports share one model. <em>Latency and reach:</em> monthly batch and print versus daily refresh across web, mobile, alerts and embedded pages.</p>
-<p><strong>Why BI is more powerful.</strong> First, <strong>a semantic layer defined once</strong> — &quot;active customer&quot; means the same thing in every report, ending the definition drift of hand-built reports. Second, <strong>self-service</strong>, which removes the reporting backlog. Third, <strong>interactivity turns a number into an investigation</strong>: drill from a bad month to the invoice that caused it. Fourth, <strong>one model, many outputs</strong>, including forecasting and alerts that a paginated report cannot carry.</p>
-<p><strong>The balance:</strong> statutory returns and invoices still need a fixed, auditable layout, which paginated tools do better. Use both — BI to explore, reporting to certify.</p>
-</blockquote><hr class="custom-hr"><h2 id="5-7-traps"><a href="#5-7-traps" class="heading-anchor">#</a>5.7 Traps</h2><div class="table-wrapper"><table class="data-table"><thead><tr>
-<th>Trap</th>
-<th>Why it costs marks</th>
-<th>Fix</th>
+<li><p><strong>Data Integration:</strong> BI tools collect data from different sources, such as databases, spreadsheets, and cloud applications, to provide a centralized view of business information.</p>
+</li><li><p><strong>Data Visualization:</strong> They convert numerical information into charts, graphs, and dashboards, making complex data easier to understand.</p>
+</li><li><p><strong>Data Analysis:</strong> They help users identify patterns, trends, relationships, and useful insights from large datasets.</p>
+</li><li><p><strong>Reporting:</strong> BI tools generate structured reports that communicate business performance and important findings.</p>
+</li><li><p><strong>Dashboard Creation:</strong> They provide features to create interactive dashboards containing important business indicators and visualizations.</p>
+</li><li><p><strong>Data Sharing:</strong> BI tools allow users to share reports and dashboards with authorized employees and managers.</p>
+</li></ol>
+<h3 id="q12-explain-the-major-features-of-tableau"><a href="#q12-explain-the-major-features-of-tableau" class="heading-anchor">#</a>Q12. Explain the major features of Tableau.</h3><p>Tableau is a popular BI and visualization tool used for analyzing business data.</p>
+<ol>
+<li><p><strong>Drag-and-Drop Interface:</strong> Tableau allows users to create visualizations by dragging data fields into the workspace without requiring extensive programming knowledge.</p>
+</li><li><p><strong>Data Connectivity:</strong> It connects with different data sources, including Excel, databases, and cloud platforms.</p>
+</li><li><p><strong>Interactive Dashboards:</strong> It allows users to create dashboards with filters, actions, and interactive charts.</p>
+</li><li><p><strong>Data Visualization:</strong> It provides different visualization options such as bar charts, line charts, maps, and scatter plots.</p>
+</li><li><p><strong>Data Analysis:</strong> It helps identify trends, patterns, relationships, and business insights.</p>
+</li><li><p><strong>Data Sharing:</strong> Tableau supports publishing and sharing dashboards and reports with other users.</p>
+</li></ol>
+<h3 id="q13-explain-the-major-features-of-microsoft-power-bi"><a href="#q13-explain-the-major-features-of-microsoft-power-bi" class="heading-anchor">#</a>Q13. Explain the major features of Microsoft Power BI.</h3><p>Microsoft Power BI is a BI tool used to analyze business data and create interactive reports and dashboards.</p>
+<ol>
+<li><p><strong>Data Connectivity:</strong> Power BI connects with multiple data sources such as Excel, SQL Server, cloud services, and online platforms.</p>
+</li><li><p><strong>Power Query:</strong> It provides data cleaning and transformation features to prepare raw data for analysis.</p>
+</li><li><p><strong>Data Modeling:</strong> It allows users to create relationships between different tables and organize datasets.</p>
+</li><li><p><strong>Data Visualization:</strong> It provides charts, graphs, maps, and other visual elements to represent information.</p>
+</li><li><p><strong>DAX Calculations:</strong> It supports DAX formulas to create calculated columns and measures for advanced analysis.</p>
+</li><li><p><strong>Report Sharing:</strong> It allows users to publish and share reports through Power BI Service with appropriate permissions.</p>
+</li></ol>
+<h3 id="q14-explain-the-different-types-of-olap-operations"><a href="#q14-explain-the-different-types-of-olap-operations" class="heading-anchor">#</a>Q14. Explain the different types of OLAP operations.</h3><p>OLAP provides different operations to analyze multidimensional data.</p>
+<ol>
+<li><p><strong>Roll-Up:</strong> It summarizes detailed data into higher-level information. Example: Converting daily sales into monthly or yearly sales.</p>
+</li><li><p><strong>Drill-Down:</strong> It moves from summarized information to detailed information. Example: Viewing yearly sales in monthly and daily formats.</p>
+</li><li><p><strong>Slice:</strong> It selects one specific value from a dimension to create a smaller view of data. Example: Viewing sales information for the year 2026 only.</p>
+</li><li><p><strong>Dice:</strong> It selects a specific range of values from multiple dimensions. Example: Analyzing selected products in selected cities during a particular period.</p>
+</li><li><p><strong>Pivot:</strong> It rotates the dimensions of a data view to examine information from different perspectives. Example: Changing a report from product-wise sales to region-wise sales.</p>
+</li></ol>
+<h3 id="q15-explain-the-different-types-of-olap-systems"><a href="#q15-explain-the-different-types-of-olap-systems" class="heading-anchor">#</a>Q15. Explain the different types of OLAP systems.</h3><h4 id="the-major-types-of-olap-systems-are"><a href="#the-major-types-of-olap-systems-are" class="heading-anchor">#</a>The major types of OLAP systems are</h4><ol>
+<li><p><strong>MOLAP (Multidimensional OLAP):</strong> It stores data in multidimensional cube structures. It provides fast query performance for multidimensional analysis.</p>
+</li><li><p><strong>ROLAP (Relational OLAP):</strong> It stores data in relational databases and uses SQL queries to perform multidimensional analysis.</p>
+</li><li><p><strong>HOLAP (Hybrid OLAP):</strong> It combines MOLAP and ROLAP approaches. It uses multidimensional storage for summarized data and relational storage for detailed data.</p>
+</li><li><p><strong>DOLAP (Desktop OLAP):</strong> It allows users to download smaller OLAP datasets to desktop systems for local analysis.</p>
+</li><li><p><strong>WOLAP (Web OLAP):</strong> It allows users to access and analyze OLAP data through web browsers.</p>
+</li></ol>
+<h3 id="q16-explain-the-steps-involved-in-creating-a-bi-report"><a href="#q16-explain-the-steps-involved-in-creating-a-bi-report" class="heading-anchor">#</a>Q16. Explain the steps involved in creating a BI report.</h3><h4 id="the-major-steps-involved-in-creating-a-bi-report-are"><a href="#the-major-steps-involved-in-creating-a-bi-report-are" class="heading-anchor">#</a>The major steps involved in creating a BI report are</h4><ol>
+<li><p><strong>Define Objectives:</strong> Identify the purpose of the report and determine what business information needs to be analyzed.</p>
+</li><li><p><strong>Connect Data Sources:</strong> Import data from sources such as Excel files, databases, or cloud applications.</p>
+</li><li><p><strong>Clean and Transform Data:</strong> Remove duplicate records, handle missing values, and convert data into a suitable format.</p>
+</li><li><p><strong>Create Data Models:</strong> Organize datasets and establish relationships between different tables.</p>
+</li><li><p><strong>Create Visualizations:</strong> Use suitable charts, graphs, and tables to represent the analyzed information.</p>
+</li><li><p><strong>Generate and Publish Reports:</strong> Arrange visualizations into meaningful reports, verify their accuracy, and publish them for authorized users.</p>
+</li></ol>
+<h2 id="section-c-medium-answer-questions-5-4"><a href="#section-c-medium-answer-questions-5-4" class="heading-anchor">#</a>Section C: Medium Answer Questions (5 × 4)</h2><h3 id="q17-differentiate-between-tableau-and-microsoft-power-bi"><a href="#q17-differentiate-between-tableau-and-microsoft-power-bi" class="heading-anchor">#</a>Q17. Differentiate between Tableau and Microsoft Power BI.</h3><p>Tableau and Microsoft Power BI are popular Business Intelligence tools used for data analysis, visualization, and reporting.</p>
+<div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Basis</th>
+<th>Tableau</th>
+<th>Microsoft Power BI</th>
 </tr>
 </thead><tbody><tr>
-<td>Naming Excel or SQL as a BI tool</td>
-<td>wrong category — spreadsheet and language</td>
-<td>Power BI, Tableau, Qlik, Looker</td>
+<td>1. Developer</td>
+<td>Tableau, now part of Salesforce</td>
+<td>Microsoft</td>
 </tr>
 <tr>
-<td>Writing &quot;OLAP is a database&quot;</td>
-<td>it is an analytical <em>processing model</em>, often a cube over a warehouse</td>
-<td>&quot;multidimensional analysis of warehouse data&quot;</td>
+<td>2. Interface</td>
+<td>Flexible visual analytics interface</td>
+<td>User-friendly interface</td>
 </tr>
 <tr>
-<td>Confusing slice and dice</td>
-<td>loses the one distinction the marker checks</td>
-<td>slice = one dimension fixed; dice = two or more</td>
+<td>3. Visualization</td>
+<td>Known for advanced visual analytics</td>
+<td>Provides various charts and visualizations</td>
 </tr>
 <tr>
-<td>Describing OLAP operations without examples</td>
-<td>definitions alone read as memorised</td>
-<td>name the hierarchy and the business case in the same breath</td>
+<td>4. Integration</td>
+<td>Connects with different databases and cloud platforms</td>
+<td>Strong integration with Microsoft products</td>
 </tr>
 <tr>
-<td>Saying OLAP is &quot;real-time&quot;</td>
-<td>pre-aggregation makes it as fresh as the last process</td>
-<td>say &quot;stale between refreshes&quot; and gain a mark</td>
+<td>5. Data Modeling</td>
+<td>Supports data relationships and calculations</td>
+<td>Supports data modeling and DAX</td>
 </tr>
 <tr>
-<td>Claiming OLAP finds hidden patterns</td>
-<td>that is data mining (Unit 3)</td>
-<td>OLAP confirms known structure; mining discovers unknown structure</td>
+<td>6. Reporting</td>
+<td>Creates interactive reports and dashboards</td>
+<td>Creates interactive reports and dashboards</td>
 </tr>
 <tr>
-<td>Answering C4 with a feature list</td>
-<td>question asks for a <em>comparison</em> and a <em>justification</em></td>
-<td>compare on change cost, interaction, model, latency; then four reasons</td>
+<td>7. Learning</td>
+<td>Advanced features may require practice</td>
+<td>Familiar to users of Excel and Microsoft tools</td>
 </tr>
 <tr>
-<td>Saying traditional reporting is obsolete</td>
-<td>unearned and wrong; statutory output needs fixed layout</td>
-<td>close with the balanced &quot;both&quot;</td>
+<td>8. Usage</td>
+<td>Visual exploration and analytics</td>
+<td>Business reporting and analytics</td>
 </tr>
-<tr>
-<td>Quoting licence prices or market share</td>
-<td>unverifiable and changes yearly</td>
-<td>compare on fit: integration and governance vs exploration depth</td>
-</tr>
-<tr>
-<td>Writing &quot;Power BI is better than Tableau&quot;</td>
-<td>paper asks for a comparison, not a verdict</td>
-<td>compare on the dimensions; end with fit</td>
-</tr>
-</tbody></table></div><hr class="custom-hr"><h2 id="5-8-self-test-answers-collapsed"><a href="#5-8-self-test-answers-collapsed" class="heading-anchor">#</a>5.8 Self-Test (Answers Collapsed)</h2><ol>
-<li>Define a BI tool in one sentence, naming the three things that make it different from a printed report. <em>(1 mark)</em></li><li>List any two BI tools, and the category each belongs to. <em>(1 mark)</em></li><li>What is OLAP used for? <em>(1 mark — model A9)</em></li><li>Name the five OLAP operations and give an example of each. <em>(3–5 marks)</em></li><li>Distinguish slice from dice in one line. <em>(1 mark)</em></li><li>State the limitation of OLAP, and say which unit&#39;s technique covers what OLAP cannot do. <em>(1 mark)</em></li><li>Explain how OLAP differs from a traditional SQL query in analysis capabilities. <em>(3 marks — B5)</em></li><li>🇳🇵 A Kathmandu retail chain&#39;s board asks for &quot;the same dashboard for 12 branches, each seeing only its own sales&quot;. Name the two BI tool features the answer needs. <em>(3 marks — mini case)</em></li></ol>
-<details>
-<summary>Answers</summary>
-
+</tbody></table></div><p><strong>Conclusion:</strong> Both tools are useful for business analysis. Tableau is popular for flexible visual analytics, while Power BI is widely used for business reporting and Microsoft ecosystem integration.</p>
+<h3 id="q18-explain-the-importance-of-olap-in-business-intelligence"><a href="#q18-explain-the-importance-of-olap-in-business-intelligence" class="heading-anchor">#</a>Q18. Explain the importance of OLAP in Business Intelligence.</h3><p>OLAP (Online Analytical Processing) is a technology used to analyze large amounts of multidimensional business data. Its importance is explained below:</p>
 <ol>
-<li>&quot;A BI tool is software that sits on modelled warehouse data and lets a non-programmer explore, aggregate and visualise it interactively, without writing SQL.&quot; The three differences: modelled data, non-programmer, interactive.</li><li><strong>Power BI</strong> and <strong>Tableau</strong> — both BI and analytics platforms. (Also acceptable: Qlik Sense; Looker. Wrong: Excel, SQL.)</li><li>Aggregation of measures across business dimensions, interactively, with drill-down to detail.</li><li><strong>Roll-up</strong> monthly → quarterly · <strong>drill-down</strong> quarter → the individual invoice · <strong>slice</strong> fix one dimension, e.g. 2026 only · <strong>dice</strong> fix two or more, e.g. 2026 × Bagmati × laptops · <strong>pivot</strong> swap rows and columns.</li><li>Slice fixes <strong>one</strong> dimension and shows the rest; dice fixes <strong>two or more</strong>, producing a sub-cube.</li><li>It only answers questions the cube was designed for, is stale between refreshes, and cannot discover unknown patterns — that is <strong>data mining</strong> (Unit 3). (Also: load time and storage grow with dimensions.)</li><li>SQL fetches rows for a pre-written question and computes aggregates on every run; OLAP pre-computes aggregates at load time and offers hierarchies, so roll-up/drill-down/slice/dice/pivot need no new query. Speed comes from moving the cost to load time.</li><li><strong>Row-level security</strong> (each branch sees only its own rows) and a <strong>shared certified dataset / semantic model</strong> (one definition of revenue, twelve views of it). Bonus: scheduled refresh for a single source of truth.</li></ol>
-</details>
-
-<hr class="custom-hr"><h2 id="5-9-sixty-second-check"><a href="#5-9-sixty-second-check" class="heading-anchor">#</a>5.9 Sixty-Second Check</h2><p>Close this file and, on a blank page:</p>
-<ul>
-<li><input disabled="" type="checkbox"> Define a BI tool with its three distinguishing clauses</li><li><input disabled="" type="checkbox"> Name two BI tools and their category</li><li><input disabled="" type="checkbox"> Say what OLAP is used for in one sentence</li><li><input disabled="" type="checkbox"> Draw a cube: three dimensions and one measure</li><li><input disabled="" type="checkbox"> Name all five OLAP operations with an example each</li><li><input disabled="" type="checkbox"> Say the slice-vs-dice difference in one line</li><li><input disabled="" type="checkbox"> State the limitation of OLAP, and name the unit that covers the gap</li><li><input disabled="" type="checkbox"> Give the mechanism that makes OLAP faster than SQL</li><li><input disabled="" type="checkbox"> Give four reasons BI is more powerful than traditional reporting</li></ul>
-<p>If all nine are there, Unit 5&#39;s 12 marks are secure — A9, A10, B5 and C4 — and you can answer both model-question 1-markers (A8, A9) without a pause.</p>
-<hr class="custom-hr"><p><em>Sources: TU FOM syllabus (IT 249, Unit 5, 12 LHs) · TU 2026 paper (A9, A10, B5, C4) · TU/FOM model question 2026 (A8, A9) · OLAP terminology and the five operations from Codd&#39;s 1993 formulation and standard OLAP literature (Kimball &amp; Ross, <em>The Data Warehouse Toolkit</em> — a syllabus reading; Sherman, <em>Business Intelligence Guidebook</em> — also a syllabus reading). Product facts (vendors, ownership, deployment models) are stated at the level of &quot;who owns it and how it is delivered&quot;, not as current pricing or market share, because both change yearly. The Nepali adoption patterns are described as patterns, not as claims about any named institution&#39;s procurement.</em></p>
+<li><p><strong>Multidimensional Analysis:</strong> OLAP allows users to analyze business data from different dimensions, such as time, product, and location. This provides a broader understanding of business performance.</p>
+</li><li><p><strong>Fast Data Analysis:</strong> It helps users retrieve and analyze summarized business information efficiently, supporting timely decision-making.</p>
+</li><li><p><strong>Trend Identification:</strong> OLAP helps identify historical patterns and changes in business performance. For example, managers can analyze sales growth over several years.</p>
+</li><li><p><strong>Business Performance Evaluation:</strong> It allows organizations to compare performance across different departments, products, and geographical regions.</p>
+</li><li><p><strong>Flexible Reporting:</strong> Users can examine information from different perspectives using operations such as slice, dice, roll-up, and drill-down.</p>
+</li><li><p><strong>Better Decision-Making:</strong> OLAP provides meaningful insights that help managers develop business strategies and make informed decisions.</p>
+</li></ol>
+<p><strong>Conclusion:</strong> OLAP is an important BI technology because it supports multidimensional analysis, improves reporting, and helps organizations make better business decisions.</p>
+<h3 id="q19-explain-the-steps-involved-in-performing-data-analysis-using-power-bi"><a href="#q19-explain-the-steps-involved-in-performing-data-analysis-using-power-bi" class="heading-anchor">#</a>Q19. Explain the steps involved in performing data analysis using Power BI.</h3><p>Power BI provides several features to collect, prepare, analyze, and visualize business data.</p>
+<h4 id="the-major-steps-are"><a href="#the-major-steps-are" class="heading-anchor">#</a>The major steps are</h4><ol>
+<li><p><strong>Import Data:</strong> Open Power BI Desktop and connect to a data source such as Excel, CSV, SQL Server, or another supported source. Import the required dataset.</p>
+</li><li><p><strong>Transform Data:</strong> Use Power Query Editor to clean and prepare the dataset. Remove duplicate records, handle missing values, and correct data formats.</p>
+</li><li><p><strong>Create Data Relationships:</strong> Connect related tables using common fields such as customer ID, product ID, or order ID. This helps combine information for analysis.</p>
+</li><li><p><strong>Create Calculations:</strong> Use DAX formulas to calculate important business measures such as total sales, average revenue, profit, and quantity sold.</p>
+</li><li><p><strong>Create Visualizations:</strong> Select suitable charts, graphs, and tables to represent the analyzed data. For example, use bar charts for product comparisons and line charts for monthly sales trends.</p>
+</li><li><p><strong>Create Reports and Dashboards:</strong> Arrange different visualizations into meaningful report pages. Publish reports to Power BI Service when sharing is required.</p>
+</li><li><p><strong>Analyze and Interpret Results:</strong> Examine the reports to identify patterns, trends, business performance, and important insights.</p>
+</li></ol>
+<p><strong>Example:</strong> A retail business can use Power BI to analyze total sales, monthly revenue, best-selling products, and regional performance.</p>
+<p><strong>Conclusion:</strong> Power BI simplifies business data analysis by providing data preparation, modeling, visualization, and reporting features in one platform.</p>
+<h3 id="q20-explain-the-advantages-and-limitations-of-olap"><a href="#q20-explain-the-advantages-and-limitations-of-olap" class="heading-anchor">#</a>Q20. Explain the advantages and limitations of OLAP.</h3><p>OLAP is a technology used for multidimensional analysis of business data. It provides several advantages but also has certain limitations.</p>
+<h4 id="a-advantages-of-olap"><a href="#a-advantages-of-olap" class="heading-anchor">#</a>A. Advantages of OLAP</h4><ol>
+<li><p><strong>Fast Analysis:</strong> OLAP allows users to analyze summarized business information efficiently, reducing the time required to examine large datasets.</p>
+</li><li><p><strong>Multidimensional View:</strong> It allows users to analyze data from different perspectives, such as product, location, and time.</p>
+</li><li><p><strong>Better Decision-Making:</strong> It provides meaningful information that helps managers make informed business decisions.</p>
+</li><li><p><strong>Trend Analysis:</strong> It helps identify historical trends, patterns, and changes in business performance.</p>
+</li><li><p><strong>Flexible Reporting:</strong> OLAP provides operations such as slice, dice, roll-up, and drill-down for detailed data exploration.</p>
+</li><li><p><strong>Business Performance Monitoring:</strong> It helps organizations compare sales, revenue, costs, and profits across different business units.</p>
+</li></ol>
+<h4 id="b-limitations-of-olap"><a href="#b-limitations-of-olap" class="heading-anchor">#</a>B. Limitations of OLAP</h4><ol>
+<li><p><strong>High Implementation Cost:</strong> Developing and maintaining OLAP systems may require significant investment in software, hardware, and infrastructure.</p>
+</li><li><p><strong>Complexity:</strong> Designing OLAP systems and multidimensional data structures may require specialized technical knowledge.</p>
+</li><li><p><strong>Data Dependency:</strong> OLAP analysis depends on the quality and accuracy of the underlying data.</p>
+</li><li><p><strong>Storage Requirements:</strong> Multidimensional data structures and precomputed summaries may require additional storage.</p>
+</li><li><p><strong>Data Refreshing:</strong> Some OLAP systems require processing or refreshing when source data changes, which may affect the availability of updated information.</p>
+</li><li><p><strong>Maintenance:</strong> OLAP systems require regular maintenance, monitoring, and technical support.</p>
+</li></ol>
+<p><strong>Conclusion:</strong> OLAP provides powerful multidimensional analysis and reporting capabilities. However, organizations must consider its cost, complexity, storage, and maintenance requirements before implementation.</p>
+<h2 id="section-d-long-answer-questions-10-2"><a href="#section-d-long-answer-questions-10-2" class="heading-anchor">#</a>Section D: Long Answer Questions (10 × 2)</h2><h3 id="q21-explain-business-intelligence-tools-in-detail-discuss-the-features-of-tableau-and-microsoft-power-bi"><a href="#q21-explain-business-intelligence-tools-in-detail-discuss-the-features-of-tableau-and-microsoft-power-bi" class="heading-anchor">#</a>Q21. Explain Business Intelligence tools in detail. Discuss the features of Tableau and Microsoft Power BI.</h3><h4 id="introduction"><a href="#introduction" class="heading-anchor">#</a>Introduction:</h4><p>Business Intelligence tools are software applications used to collect, process, analyze, and visualize business data. They help organizations convert raw data into meaningful information for decision-making.</p>
+<p>Popular BI tools include Tableau and Microsoft Power BI.</p>
+<h4 id="a-tableau"><a href="#a-tableau" class="heading-anchor">#</a>A. Tableau</h4><p>Tableau is a popular Business Intelligence and Data Visualization tool developed by Tableau, now part of Salesforce. It helps users analyze data and create interactive reports and dashboards.</p>
+<h4 id="major-features-of-tableau"><a href="#major-features-of-tableau" class="heading-anchor">#</a>Major Features of Tableau:</h4><ol>
+<li><p><strong>Data Connectivity:</strong> Tableau connects with multiple data sources such as Excel, SQL databases, cloud platforms, and other business applications. This allows users to analyze information from different sources.</p>
+</li><li><p><strong>Drag-and-Drop Interface:</strong> Tableau provides an easy drag-and-drop interface that allows users to create charts and graphs without extensive programming knowledge.</p>
+</li><li><p><strong>Data Visualization:</strong> It provides different visualization options, including bar charts, line charts, maps, scatter plots, and heat maps, to represent business information.</p>
+</li><li><p><strong>Interactive Dashboards:</strong> Tableau allows users to create interactive dashboards containing multiple visualizations, filters, and other interactive features.</p>
+</li><li><p><strong>Data Analysis:</strong> It helps users identify trends, patterns, relationships, and business insights from large datasets.</p>
+</li><li><p><strong>Data Sharing:</strong> Tableau supports publishing and sharing dashboards and reports with other authorized users.</p>
+</li></ol>
+<h4 id="b-microsoft-power-bi"><a href="#b-microsoft-power-bi" class="heading-anchor">#</a>B. Microsoft Power BI</h4><p>Microsoft Power BI is a Business Intelligence tool developed by Microsoft. It is used to connect, transform, analyze, and visualize business data through interactive reports and dashboards.</p>
+<h4 id="major-features-of-power-bi"><a href="#major-features-of-power-bi" class="heading-anchor">#</a>Major Features of Power BI:</h4><ol>
+<li><p><strong>Data Connectivity:</strong> Power BI connects with multiple data sources, including Excel, SQL Server, cloud services, and online applications.</p>
+</li><li><p><strong>Power Query:</strong> It provides data cleaning and transformation features. Users can remove duplicates, handle missing values, and prepare datasets for analysis.</p>
+</li><li><p><strong>Data Modeling:</strong> Power BI allows users to create relationships between different tables and organize data for effective analysis.</p>
+</li><li><p><strong>Data Visualization:</strong> It provides charts, graphs, maps, tables, and other visual elements to represent business information.</p>
+</li><li><p><strong>DAX Calculations:</strong> Power BI supports Data Analysis Expressions (DAX), which allows users to create measures and calculated columns for advanced business calculations.</p>
+</li><li><p><strong>Interactive Reports:</strong> Users can create reports with filters, slicers, drill-downs, and other interactive features.</p>
+</li><li><p><strong>Power BI Service:</strong> It allows users to publish, share, and access reports and dashboards through an online platform.</p>
+</li></ol>
+<h4 id="c-comparison-between-tableau-and-power-bi"><a href="#c-comparison-between-tableau-and-power-bi" class="heading-anchor">#</a>C. Comparison between Tableau and Power BI</h4><div class="table-wrapper"><table class="data-table"><thead><tr>
+<th>Basis</th>
+<th>Tableau</th>
+<th>Power BI</th>
+</tr>
+</thead><tbody><tr>
+<td>Developer</td>
+<td>Salesforce</td>
+<td>Microsoft</td>
+</tr>
+<tr>
+<td>Main purpose</td>
+<td>Visual analytics</td>
+<td>Business analytics and reporting</td>
+</tr>
+<tr>
+<td>Interface</td>
+<td>Drag-and-drop</td>
+<td>User-friendly interface</td>
+</tr>
+<tr>
+<td>Data preparation</td>
+<td>Tableau Prep and related features</td>
+<td>Power Query</td>
+</tr>
+<tr>
+<td>Calculations</td>
+<td>Calculated fields and table calculations</td>
+<td>DAX</td>
+</tr>
+<tr>
+<td>Visualization</td>
+<td>Advanced visual analytics</td>
+<td>Interactive visualizations</td>
+</tr>
+<tr>
+<td>Integration</td>
+<td>Multiple data platforms</td>
+<td>Strong Microsoft integration</td>
+</tr>
+<tr>
+<td>Reporting</td>
+<td>Interactive reports and dashboards</td>
+<td>Interactive reports and dashboards</td>
+</tr>
+</tbody></table></div><h4 id="d-applications-of-bi-tools"><a href="#d-applications-of-bi-tools" class="heading-anchor">#</a>D. Applications of BI Tools</h4><ol>
+<li><p><strong>Sales Analysis:</strong> Organizations use BI tools to analyze sales performance, identify best-selling products, and compare monthly revenue.</p>
+</li><li><p><strong>Financial Analysis:</strong> They help monitor expenses, profits, budgets, and financial performance.</p>
+</li><li><p><strong>Customer Analysis:</strong> They help understand customer behavior, preferences, and purchasing patterns.</p>
+</li><li><p><strong>Inventory Management:</strong> They help monitor stock levels, product demand, and inventory movement.</p>
+</li><li><p><strong>Performance Monitoring:</strong> Managers use dashboards to monitor business performance through KPIs and reports.</p>
+</li></ol>
+<h4 id="conclusion"><a href="#conclusion" class="heading-anchor">#</a>Conclusion:</h4><p>Tableau and Power BI are important BI tools that help organizations analyze data, create reports, and visualize business performance. They improve data understanding and support effective decision-making.</p>
+<h3 id="q22-what-is-olap-explain-its-types-characteristics-and-major-olap-operations-with-suitable-examples"><a href="#q22-what-is-olap-explain-its-types-characteristics-and-major-olap-operations-with-suitable-examples" class="heading-anchor">#</a>Q22. What is OLAP? Explain its types, characteristics, and major OLAP operations with suitable examples.</h3><h4 id="introduction-1"><a href="#introduction-1" class="heading-anchor">#</a>Introduction:</h4><p>OLAP stands for Online Analytical Processing. It is a technology used to analyze large amounts of business data from multiple dimensions. It helps managers and analysts examine business information from different perspectives and make better decisions.</p>
+<p>For example, a retail company can use OLAP to analyze sales based on product, location, and time.</p>
+<h4 id="a-characteristics-of-olap"><a href="#a-characteristics-of-olap" class="heading-anchor">#</a>A. Characteristics of OLAP</h4><ol>
+<li><p><strong>Multidimensional View:</strong> OLAP organizes data across multiple dimensions, such as product, time, customer, and location. This allows users to examine information from different perspectives.</p>
+</li><li><p><strong>Fast Query Processing:</strong> OLAP helps users retrieve and analyze summarized business information efficiently.</p>
+</li><li><p><strong>Complex Data Analysis:</strong> It supports complex calculations, comparisons, and analysis of large amounts of historical data.</p>
+</li><li><p><strong>Historical Data Analysis:</strong> It allows organizations to compare current business performance with previous periods.</p>
+</li><li><p><strong>Interactive Analysis:</strong> Users can explore data by applying different operations such as drill-down, roll-up, slice, and dice.</p>
+</li><li><p><strong>Decision Support:</strong> OLAP provides useful insights that help managers develop strategies and make informed decisions.</p>
+</li></ol>
+<h4 id="b-types-of-olap"><a href="#b-types-of-olap" class="heading-anchor">#</a>B. Types of OLAP</h4><h4 id="there-are-three-major-types-of-olap-systems"><a href="#there-are-three-major-types-of-olap-systems" class="heading-anchor">#</a>There are three major types of OLAP systems</h4><h4 id="1-molap-multidimensional-olap"><a href="#1-molap-multidimensional-olap" class="heading-anchor">#</a>1. MOLAP (Multidimensional OLAP)</h4><ul>
+<li>MOLAP stores data in multidimensional cube structures.</li><li>It provides fast query performance for multidimensional analysis.</li><li>It is suitable for applications requiring frequent analysis of summarized information.</li><li>It may require additional storage for cube structures and precomputed summaries.</li></ul>
+<p><em>Example:</em> A retail company stores summarized sales data in a cube to analyze yearly sales by product and region.</p>
+<h4 id="2-rolap-relational-olap"><a href="#2-rolap-relational-olap" class="heading-anchor">#</a>2. ROLAP (Relational OLAP)</h4><ul>
+<li>ROLAP stores data in relational databases.</li><li>It uses SQL queries to retrieve and analyze information.</li><li>It can work with large amounts of detailed data.</li><li>Its query performance depends on database design, indexing, and optimization.</li></ul>
+<p><em>Example:</em> A bank uses a relational database to analyze customer transactions across different branches and time periods.</p>
+<h4 id="3-holap-hybrid-olap"><a href="#3-holap-hybrid-olap" class="heading-anchor">#</a>3. HOLAP (Hybrid OLAP)</h4><ul>
+<li>HOLAP combines the features of MOLAP and ROLAP.</li><li>It uses multidimensional storage for summarized data.</li><li>It uses relational databases for detailed data.</li><li>It provides a balance between analytical performance and detailed data access.</li></ul>
+<p><em>Example:</em> A retail company stores summarized monthly sales in a cube while keeping individual transaction details in a relational database.</p>
+<h4 id="c-major-olap-operations"><a href="#c-major-olap-operations" class="heading-anchor">#</a>C. Major OLAP Operations</h4><h4 id="1-roll-up"><a href="#1-roll-up" class="heading-anchor">#</a>1. Roll-Up</h4><p>Roll-up summarizes detailed data into higher-level information.</p>
+<p><em>Example:</em> Daily sales → Monthly sales → Yearly sales.</p>
+<h4 id="2-drill-down"><a href="#2-drill-down" class="heading-anchor">#</a>2. Drill-Down</h4><p>Drill-down moves from summarized information to more detailed information.</p>
+<p><em>Example:</em> Yearly sales → Monthly sales → Daily sales.</p>
+<h4 id="3-slice"><a href="#3-slice" class="heading-anchor">#</a>3. Slice</h4><p>Slice selects one specific value from a dimension to create a smaller view of data.</p>
+<p><em>Example:</em> Viewing sales data for 2026 only.</p>
+<h4 id="4-dice"><a href="#4-dice" class="heading-anchor">#</a>4. Dice</h4><p>Dice selects a specific range of values from multiple dimensions.</p>
+<p><em>Example:</em> Analyzing selected products in selected cities during a particular period.</p>
+<h4 id="5-pivot"><a href="#5-pivot" class="heading-anchor">#</a>5. Pivot</h4><p>Pivot rotates the dimensions of a data view to examine information from different perspectives.</p>
+<p><em>Example:</em> Changing a report from product-wise sales to region-wise sales.</p>
+<h4 id="d-advantages-of-olap"><a href="#d-advantages-of-olap" class="heading-anchor">#</a>D. Advantages of OLAP</h4><ol>
+<li>Helps analyze multidimensional business data.</li><li>Supports fast analysis of summarized information.</li><li>Helps identify trends and patterns.</li><li>Improves business reporting.</li><li>Supports better managerial decision-making.</li></ol>
+<h4 id="conclusion-1"><a href="#conclusion-1" class="heading-anchor">#</a>Conclusion:</h4><p>OLAP is an important technology in Business Intelligence because it allows organizations to analyze business data from different dimensions. Its types and operations make complex data analysis easier and more effective.</p>
 
         </div>
       </article>
