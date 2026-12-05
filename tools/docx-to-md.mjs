@@ -64,6 +64,8 @@ const inline = runs => runs.map(run => {
 // carries that weight, so the emphasis markers are dropped.
 const headingText = body => body.replace(/^\*\*(.+)\*\*$/s, '$1').replace(/\*\*/g, '');
 
+const normalizeHeadingText = text => String(text || '').replace(/\s+/g, ' ').trim().toLowerCase();
+
 const escapeCell = text => text.replace(/\|/g, '\\|').replace(/\r?\n/g, '<br>');
 
 const PART_RE = /^(part|section)\s+[A-D]\b/i;
@@ -72,6 +74,7 @@ const MARKS_RE = /^(\d+\s*(?:x|×)\s*\d+\s*=\s*\d+\s*marks?|\d+\s*questions?\s*(
 const ADVICE_RE = /^(for\s+\d+\s+marks?,|these\s+answers?\s+(are|is)\b|the\s+answers?\s+(are|is)\b|exam\s+preparation\s+advice\b)/i;
 const POSSIBLE_MARKS_RE = /^possible\s+marks?\s*:/i;
 const UNIT_SECTION_RE = /^unit\s+\d+\s*[-–—:]/i;
+const SECTION_RE = /^(?:additional|supplementary)\s+questions?\b|^important\s+topics?$/i;
 const LABEL_ONLY_RE = /^[^.!?]{1,60}:\s*$/;
 const SHORT_HEADING_RE = /^(?:\d+\.|[A-Z]\.|[a-z]\.)\s+\S[^.!?]{0,60}$/;
 const LOWER_LABEL_RE = /^[a-z]\.\s+\S[^.!?]{0,60}$/;
@@ -93,20 +96,28 @@ function isDescriptionLike(block) {
   return true;
 }
 
+// A heading is never a diagram label.
+function isHeadingText(text) {
+  return PART_RE.test(text)
+    || SECTION_RE.test(text)
+    || UNIT_SECTION_RE.test(text)
+    || QUESTION_RE.test(text);
+}
+
 // The document draws several flow diagrams as alternating label/description
 // lines. Three consecutive pairs means it is a diagram, not prose.
 function findDiagramRuns(blocks) {
   const runs = [];
   let i = 0;
   while (i < blocks.length) {
-    if (isLabelLike(blocks[i]) && isDescriptionLike(blocks[i + 1])) {
+    if (isLabelLike(blocks[i]) && !isHeadingText(blocks[i].text) && isDescriptionLike(blocks[i + 1])) {
       const pairs = [];
       let j = i;
-      while (isLabelLike(blocks[j]) && isDescriptionLike(blocks[j + 1])) {
+      while (isLabelLike(blocks[j]) && !isHeadingText(blocks[j].text) && isDescriptionLike(blocks[j + 1])) {
         pairs.push([blocks[j].text, blocks[j + 1].text]);
         j += 2;
       }
-      if (pairs.length >= 3) {
+      if (pairs.length >= 5) {
         runs.push({ start: i, end: j, pairs });
         i = j;
         continue;
@@ -132,6 +143,7 @@ const stats = { h2: 0, h3: 0, h4: 0, h5: 0, paragraphs: 0, listItems: 0, tables:
 let docTitle = '';
 let figureIndex = 0;
 let lastHeading = '';
+let lastQuestion = '';
 
 function addFigure(relId) {
   const target = doc.rels.get(relId);
@@ -205,7 +217,13 @@ for (let i = 0; i < blocks.length; i++) {
     if (block.image) {
       const src = addFigure(block.image);
       if (src) {
-        lines.push(`![${lastHeading || 'Diagram'}](${src})`);
+        // A diagram that follows a bare "Introduction:" is named after the
+        // question it answers.
+        const bareLabel = normalizeHeadingText(lastHeading).replace(/:$/, '');
+        const alt = ['introduction', 'conclusion', 'answer'].includes(bareLabel) && lastQuestion
+          ? lastQuestion
+          : (lastHeading || 'Diagram');
+        lines.push(`![${alt}](${src})`);
         lines.push('');
       }
     }
@@ -214,6 +232,12 @@ for (let i = 0; i < blocks.length; i++) {
 
   if (!docTitle) {
     docTitle = text;
+    continue;
+  }
+
+  // Some documents repeat their own title before a later section. That is a
+  // running header, not content.
+  if (normalizeHeadingText(text) === normalizeHeadingText(docTitle)) {
     continue;
   }
 
@@ -249,10 +273,19 @@ for (let i = 0; i < blocks.length; i++) {
     continue;
   }
 
+  if (SECTION_RE.test(text)) {
+    lines.push(`## ${headingText(body)}`);
+    lines.push('');
+    lastHeading = text;
+    stats.h2 += 1;
+    continue;
+  }
+
   if (QUESTION_RE.test(text)) {
     lines.push(`### ${headingText(body)}`);
     lines.push('');
     lastHeading = text;
+    lastQuestion = headingText(body);
     stats.h3 += 1;
     continue;
   }
@@ -342,11 +375,15 @@ function normalizeMarkdown(input) {
 
 // ---------------------------------------------------------------- output
 
+// YAML values are quoted: a title such as "Unit 2: Data Warehousing" would
+// otherwise break the front matter.
+const yamlValue = value => `"${String(value ?? '').replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
+
 const frontMatter = [
   '---',
-  `source: ${path.basename(zipPath)}`,
-  `entry: ${args.entry}`,
-  `doc_title: ${docTitle}`,
+  `source: ${yamlValue(path.basename(zipPath))}`,
+  `entry: ${yamlValue(args.entry)}`,
+  `doc_title: ${yamlValue(docTitle)}`,
   `converted: ${new Date().toISOString().slice(0, 10)}`,
   '---',
   ''

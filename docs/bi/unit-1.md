@@ -1,7 +1,7 @@
 ---
-source: bi zip.zip
-entry: unit 1.docx
-doc_title: Business Intelligence – Unit 1
+source: "bi zip.zip"
+entry: "unit 1.docx"
+doc_title: "Business Intelligence – Unit 1"
 converted: 2026-12-05
 ---
 ## Part A: Very Short Answer Questions

@@ -1,13 +1,18 @@
-// Fidelity check: every heading, table and figure in the converted markdown
+// Fidelity check: every heading, table and figure in a converted markdown
 // must survive into the built reading page, and every outline anchor must
 // resolve to a heading that exists.
+//
+//   node tools/check-reading-page.mjs bi 2
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const md = fs.readFileSync(path.join(ROOT, 'docs', 'bi', 'unit-1.md'), 'utf8');
-const html = fs.readFileSync(path.join(ROOT, 'dist', 'bi', 'unit-1.html'), 'utf8');
+const subject = process.argv[2] || 'bi';
+const unit = process.argv[3] || '1';
+
+const md = fs.readFileSync(path.join(ROOT, 'docs', subject, `unit-${unit}.md`), 'utf8');
+const html = fs.readFileSync(path.join(ROOT, 'dist', subject, `unit-${unit}.html`), 'utf8');
 
 const stripTags = s => s.replace(/<[^>]+>/g, '').replace(/&/g, '&').replace(/</g, '<').replace(/>/g, '>').replace(/"/g, '"').trim();
 
@@ -27,6 +32,7 @@ const forbidden = ['Learn in Motion', 'Memory hook', 'Trap:', 'Coverage Map', 'S
 const present = forbidden.filter(f => html.includes(f));
 
 console.log(JSON.stringify({
+  subject, unit,
   headingsInMd: headings.length,
   headingsMissingFromPage: missingHeadings.map(h => h.text),
   tablesMd, tablesHtml,
